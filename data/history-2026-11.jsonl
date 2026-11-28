@@ -1947,3 +1947,4 @@
 {"ts":"2026-11-28T11:13:39.891Z","bot":"playtest-qa-bot","state":"done","text":"Nightly CL done; idle, nothing queued"}
 {"ts":"2026-11-28T11:35:03.988Z","bot":"concept-art-bot","state":"working","text":"Pier Plaza photo research","project":"Bus Ninja 3D"}
 {"ts":"2026-11-28T11:49:48.321Z","bot":"concept-art-bot","needId":"n202611281149-c21f","state":"needs-alex","text":"Pier Plaza: Mapillary token? list ok?","project":"Bus Ninja 3D","needs":"question"}
+{"ts":"2026-11-28T11:54:01.344Z","bot":"concept-art-bot","state":"working","text":"Pier Plaza photo research","project":"Bus Ninja 3D","handled":"n202611281149-c21f"}

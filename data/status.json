@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T11:49:48.321Z",
+  "updatedAt": "2026-11-28T11:54:01.344Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,16 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Pier Plaza: Mapillary token? list ok?",
+      "state": "working",
+      "text": "Pier Plaza photo research",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202611281149-c21f",
-        "kind": "question"
-      },
-      "ts": "2026-11-28T11:49:48.321Z",
-      "since": "2026-11-28T11:49:48.321Z"
+      "needs": null,
+      "ts": "2026-11-28T11:54:01.344Z",
+      "since": "2026-11-28T11:54:01.344Z"
     },
     "garage-sale-bot": {
       "state": "done",
