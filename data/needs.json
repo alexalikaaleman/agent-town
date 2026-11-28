@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:22:46.653Z",
+  "updatedAt": "2026-11-28T20:25:33.634Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3779,6 +3779,16 @@
       "text": "Income session; need your yes",
       "project": null,
       "ts": "2026-11-28T20:22:46.653Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202611282025-122f",
+      "bot": "chief-of-staff",
+      "kind": "urgent",
+      "text": "Weekly usage going fast",
+      "project": null,
+      "ts": "2026-11-28T20:25:33.634Z",
       "handled": false,
       "handledAt": null
     }
