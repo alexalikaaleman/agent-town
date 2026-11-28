@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:10:32.690Z",
+  "updatedAt": "2026-11-28T14:10:54.960Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3751,6 +3751,16 @@
       "ts": "2026-11-28T14:07:56.995Z",
       "handled": true,
       "handledAt": "2026-11-28T14:10:32.690Z"
+    },
+    {
+      "id": "n202611281410-38a5",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Bus Ninja: build budget past 19%?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-11-28T14:10:54.960Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
