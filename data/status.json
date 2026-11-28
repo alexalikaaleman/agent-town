@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T11:13:39.891Z",
+  "updatedAt": "2026-11-28T11:35:03.988Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,16 +73,16 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Ped 09 rescale done; idle, nothing queu…",
+      "state": "working",
+      "text": "Pier Plaza photo research",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202611220309-9ce4",
         "kind": "question"
       },
-      "ts": "2026-11-24T11:04:52.171Z",
-      "since": "2026-11-24T11:04:52.171Z"
+      "ts": "2026-11-28T11:35:03.988Z",
+      "since": "2026-11-28T11:35:03.988Z"
     },
     "garage-sale-bot": {
       "state": "done",
