@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:18:39.785Z",
+  "updatedAt": "2026-11-28T14:19:19.105Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,16 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Confirm v28 job cap",
+      "state": "working",
+      "text": "Find 5 faces by 14%",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202611281418-203d",
-        "kind": "urgent"
-      },
-      "ts": "2026-11-28T14:18:39.785Z",
-      "since": "2026-11-28T14:18:39.785Z"
+      "needs": null,
+      "ts": "2026-11-28T14:19:19.105Z",
+      "since": "2026-11-28T14:19:19.105Z"
     },
     "garage-sale-bot": {
       "state": "done",
