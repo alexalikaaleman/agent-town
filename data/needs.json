@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:10:54.960Z",
+  "updatedAt": "2026-11-28T14:18:35.403Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3759,8 +3759,8 @@
       "text": "Bus Ninja: build budget past 19%?",
       "project": "Bus Ninja 3D",
       "ts": "2026-11-28T14:10:54.960Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-11-28T14:18:35.403Z"
     }
   ]
 }
