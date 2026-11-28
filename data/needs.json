@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T12:37:01.974Z",
+  "updatedAt": "2026-11-28T14:05:40.432Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3731,6 +3731,16 @@
       "ts": "2026-11-28T12:05:53.901Z",
       "handled": true,
       "handledAt": "2026-11-28T12:37:01.974Z"
+    },
+    {
+      "id": "n202611281405-d8ff",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Pier Plaza: which meter cap?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-11-28T14:05:40.432Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
