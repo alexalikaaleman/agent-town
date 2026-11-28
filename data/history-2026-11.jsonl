@@ -1950,3 +1950,4 @@
 {"ts":"2026-11-28T11:54:01.344Z","bot":"concept-art-bot","state":"working","text":"Pier Plaza photo research","project":"Bus Ninja 3D","handled":"n202611281149-c21f"}
 {"ts":"2026-11-28T12:05:53.901Z","bot":"concept-art-bot","needId":"n202611281205-a8c5","state":"needs-alex","text":"Pier Plaza: review 4 saved videos?","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-11-28T12:06:34.659Z","bot":"concept-art-bot","state":"blocked","text":"Pier Plaza: waiting on video yes/no","project":"Bus Ninja 3D"}
+{"ts":"2026-11-28T12:37:01.974Z","bot":"concept-art-bot","state":"working","text":"Pier Plaza: video frames + logging","project":"Bus Ninja 3D","handled":"n202611281205-a8c5"}

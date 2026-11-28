@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T12:05:53.901Z",
+  "updatedAt": "2026-11-28T12:37:01.974Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3729,8 +3729,8 @@
       "text": "Pier Plaza: review 4 saved videos?",
       "project": "Bus Ninja 3D",
       "ts": "2026-11-28T12:05:53.901Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-11-28T12:37:01.974Z"
     }
   ]
 }
