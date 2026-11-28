@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:18:35.403Z",
+  "updatedAt": "2026-11-28T14:18:39.785Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3761,6 +3761,16 @@
       "ts": "2026-11-28T14:10:54.960Z",
       "handled": true,
       "handledAt": "2026-11-28T14:18:35.403Z"
+    },
+    {
+      "id": "n202611281418-203d",
+      "bot": "concept-art-bot",
+      "kind": "urgent",
+      "text": "Confirm v28 job cap",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-11-28T14:18:39.785Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
