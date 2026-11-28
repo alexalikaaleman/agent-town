@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:09:27.218Z",
+  "updatedAt": "2026-11-28T16:35:29.164Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Pier research done; next: idle",
+      "state": "working",
+      "text": "Pier Mapillary photo sweep",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-11-28T15:09:00.682Z",
-      "since": "2026-11-28T15:09:00.682Z"
+      "ts": "2026-11-28T16:35:29.164Z",
+      "since": "2026-11-28T16:35:29.164Z"
     },
     "garage-sale-bot": {
       "state": "done",
