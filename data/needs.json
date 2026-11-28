@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:07:37.901Z",
+  "updatedAt": "2026-11-28T14:07:56.995Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3741,6 +3741,16 @@
       "ts": "2026-11-28T14:05:40.432Z",
       "handled": true,
       "handledAt": "2026-11-28T14:07:37.901Z"
+    },
+    {
+      "id": "n202611281407-7749",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Pier Plaza: research stop point?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-11-28T14:07:56.995Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
