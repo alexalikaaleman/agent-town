@@ -1971,3 +1971,4 @@
 {"ts":"2026-11-28T16:50:00.733Z","bot":"concept-art-bot","state":"done","text":"Pier research done; next: idle","project":"Bus Ninja 3D"}
 {"ts":"2026-11-28T20:20:39.451Z","bot":"hustle-bot","state":"working","text":"Income strategy session","project":"Income"}
 {"ts":"2026-11-28T20:21:51.413Z","bot":"hustle-bot","state":"done","text":"Income session done; next: Alex picks","project":"Income"}
+{"ts":"2026-11-28T20:22:46.653Z","bot":"hustle-bot","needId":"n202611282022-e91d","state":"needs-alex","text":"Income session; need your yes","needs":"question"}

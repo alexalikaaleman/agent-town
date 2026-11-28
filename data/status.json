@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:21:51.413Z",
+  "updatedAt": "2026-11-28T20:22:46.653Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -169,16 +169,16 @@
       "since": "2026-11-28T06:04:53.779Z"
     },
     "hustle-bot": {
-      "state": "done",
-      "text": "Income session done; next: Alex picks",
-      "project": "Income",
+      "state": "needs-alex",
+      "text": "Income session; need your yes",
+      "project": null,
       "with": [],
       "needs": {
-        "id": "n202611252021-c1bf",
+        "id": "n202611282022-e91d",
         "kind": "question"
       },
-      "ts": "2026-11-28T20:21:51.413Z",
-      "since": "2026-11-28T20:21:51.413Z"
+      "ts": "2026-11-28T20:22:46.653Z",
+      "since": "2026-11-28T20:22:46.653Z"
     },
     "larry-h-robot": {
       "state": "done",
