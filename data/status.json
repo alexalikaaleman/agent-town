@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:07:37.901Z",
+  "updatedAt": "2026-11-28T14:07:42.098Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Pier Plaza: which meter cap?",
+      "state": "working",
+      "text": "Pier Plaza: plates + faces",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-11-28T14:05:40.432Z",
-      "since": "2026-11-28T14:05:40.432Z"
+      "ts": "2026-11-28T14:07:42.098Z",
+      "since": "2026-11-28T14:07:42.098Z"
     },
     "garage-sale-bot": {
       "state": "done",
