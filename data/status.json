@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:50:00.733Z",
+  "updatedAt": "2026-11-28T20:20:39.451Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -169,16 +169,16 @@
       "since": "2026-11-28T06:04:53.779Z"
     },
     "hustle-bot": {
-      "state": "done",
-      "text": "Resumed; next: income session Nov 28",
-      "project": null,
+      "state": "working",
+      "text": "Income strategy session",
+      "project": "Income",
       "with": [],
       "needs": {
         "id": "n202611252021-c1bf",
         "kind": "question"
       },
-      "ts": "2026-11-28T06:05:10.727Z",
-      "since": "2026-11-28T06:05:10.727Z"
+      "ts": "2026-11-28T20:20:39.451Z",
+      "since": "2026-11-28T20:20:39.451Z"
     },
     "larry-h-robot": {
       "state": "done",
