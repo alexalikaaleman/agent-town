@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T14:10:32.690Z",
+  "updatedAt": "2026-11-28T14:10:37.253Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Pier Plaza: research stop point?",
+      "state": "working",
+      "text": "Pier Plaza: research to 17.1%",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-11-28T14:07:56.995Z",
-      "since": "2026-11-28T14:07:56.995Z"
+      "ts": "2026-11-28T14:10:37.253Z",
+      "since": "2026-11-28T14:10:37.253Z"
     },
     "garage-sale-bot": {
       "state": "done",
