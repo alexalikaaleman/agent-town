@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:32:24.657Z",
+  "updatedAt": "2026-11-29T10:32:33.485Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -344,6 +344,15 @@
       "needs": null,
       "ts": "2026-11-22T05:12:12.165Z",
       "since": "2026-11-22T05:12:12.165Z"
+    },
+    "job-lander-resume-bot": {
+      "state": "blocked",
+      "text": "Paused by Alex's stop order",
+      "project": null,
+      "with": [],
+      "needs": null,
+      "ts": "2026-11-29T10:32:33.485Z",
+      "since": "2026-11-29T10:32:33.485Z"
     }
   }
 }
