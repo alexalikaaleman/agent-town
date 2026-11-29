@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T03:22:58.257Z",
+  "updatedAt": "2026-11-29T03:23:06.089Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Lagoon sweep needs cap room",
+      "state": "working",
+      "text": "Seaside Lagoon photo sweep",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-11-29T03:15:31.437Z",
-      "since": "2026-11-29T03:15:31.437Z"
+      "ts": "2026-11-29T03:23:06.089Z",
+      "since": "2026-11-29T03:23:06.089Z"
     },
     "garage-sale-bot": {
       "state": "done",
