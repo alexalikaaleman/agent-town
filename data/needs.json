@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T11:47:32.738Z",
+  "updatedAt": "2026-11-29T11:49:24.130Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3849,8 +3849,8 @@
       "text": "GitWriter cap-fit rule yes?",
       "project": null,
       "ts": "2026-11-29T11:47:32.738Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-11-29T11:49:24.130Z"
     }
   ]
 }
