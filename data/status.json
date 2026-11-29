@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:32:51.107Z",
+  "updatedAt": "2026-11-29T10:33:11.342Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -136,13 +136,13 @@
       "since": "2026-11-22T05:11:50.365Z"
     },
     "google-drive-manager": {
-      "state": "done",
-      "text": "BN3D debate done; idle, nothing queued",
+      "state": "blocked",
+      "text": "Paused by Alex; waiting to resume",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-22T05:11:16.020Z",
-      "since": "2026-11-22T05:11:16.020Z"
+      "ts": "2026-11-29T10:33:11.342Z",
+      "since": "2026-11-29T10:33:11.342Z"
     },
     "alika-treed-business-bot": {
       "state": "done",
