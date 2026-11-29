@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T20:46:21.795Z",
+  "updatedAt": "2026-11-29T20:48:13.196Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3859,8 +3859,8 @@
       "text": "Item 1 photos: cap room or photos?",
       "project": "Bus Ninja 3D",
       "ts": "2026-11-29T20:46:21.795Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-11-29T20:48:13.196Z"
     }
   ]
 }
