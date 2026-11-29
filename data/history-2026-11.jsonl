@@ -1987,3 +1987,4 @@
 {"ts":"2026-11-29T01:37:32.568Z","bot":"concept-art-bot","state":"working","text":"v28 wall rebuild check","project":"Bus Ninja 3D","handled":"n202611290135-06b4"}
 {"ts":"2026-11-29T02:09:11.295Z","bot":"concept-art-bot","state":"working","text":"Redondo pier photo research","project":"Bus Ninja 3D"}
 {"ts":"2026-11-29T03:15:23.551Z","bot":"concept-art-bot","state":"done","text":"Redondo photos done; next: Lagoon sweep","project":"Bus Ninja 3D"}
+{"ts":"2026-11-29T03:15:31.437Z","bot":"concept-art-bot","needId":"n202611290315-0ac6","state":"needs-alex","text":"Lagoon sweep needs cap room","project":"Bus Ninja 3D","needs":"question"}

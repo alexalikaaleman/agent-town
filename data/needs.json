@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T01:37:32.568Z",
+  "updatedAt": "2026-11-29T03:15:31.437Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3811,6 +3811,16 @@
       "ts": "2026-11-29T01:35:47.737Z",
       "handled": true,
       "handledAt": "2026-11-29T01:37:32.568Z"
+    },
+    {
+      "id": "n202611290315-0ac6",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Lagoon sweep needs cap room",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-11-29T03:15:31.437Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
