@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T11:49:24.130Z",
+  "updatedAt": "2026-11-29T20:46:21.795Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3851,6 +3851,16 @@
       "ts": "2026-11-29T11:47:32.738Z",
       "handled": true,
       "handledAt": "2026-11-29T11:49:24.130Z"
+    },
+    {
+      "id": "n202611292046-da0f",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Item 1 photos: cap room or photos?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-11-29T20:46:21.795Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
