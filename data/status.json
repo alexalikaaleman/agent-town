@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:13:32.736Z",
+  "updatedAt": "2026-11-29T20:21:40.571Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Pier shore photos done; next: match che…",
+      "state": "working",
+      "text": "Pier landing photo gap fill",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-11-29T09:35:30.949Z",
-      "since": "2026-11-29T09:35:30.949Z"
+      "ts": "2026-11-29T20:21:40.571Z",
+      "since": "2026-11-29T20:21:40.571Z"
     },
     "garage-sale-bot": {
       "state": "done",
