@@ -2003,3 +2003,4 @@
 {"ts":"2026-11-29T10:32:24.657Z","bot":"help-bot","state":"blocked","text":"Paused by Alex's stop order"}
 {"ts":"2026-11-29T10:32:33.485Z","bot":"job-lander-resume-bot","state":"blocked","text":"Paused by Alex's stop order"}
 {"ts":"2026-11-29T10:32:41.835Z","bot":"budget-bot","state":"blocked","text":"Stopped by Alex; waiting to resume"}
+{"ts":"2026-11-29T10:32:51.107Z","bot":"cutscene-bot","state":"blocked","text":"Paused by Alex until resume"}
