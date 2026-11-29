@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T11:49:31.754Z",
+  "updatedAt": "2026-11-29T12:13:32.736Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -19,13 +19,13 @@
       "since": "2026-11-17T01:27:25.803Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "GitWriter 24h review and fix",
+      "state": "done",
+      "text": "GitWriter fix done; idle, nothing queued",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-29T11:49:31.754Z",
-      "since": "2026-11-29T11:49:31.754Z"
+      "ts": "2026-11-29T12:13:32.736Z",
+      "since": "2026-11-29T12:13:32.736Z"
     },
     "game-revision-logger": {
       "state": "done",
