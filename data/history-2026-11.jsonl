@@ -2019,3 +2019,4 @@
 {"ts":"2026-11-29T20:58:46.949Z","bot":"concept-art-bot","state":"done","text":"Item 1 photos done; next: match check","project":"Bus Ninja 3D"}
 {"ts":"2026-11-29T21:21:52.160Z","bot":"concept-art-bot","state":"working","text":"Item 1 G1 match check","project":"Bus Ninja 3D"}
 {"ts":"2026-11-29T21:22:34.157Z","bot":"concept-art-bot","state":"done","text":"G1 match done; next: re-check fixes","project":"Bus Ninja 3D"}
+{"ts":"2026-11-29T22:59:43.760Z","bot":"concept-art-bot","needId":"n202611292259-59cc","state":"needs-alex","text":"KH photos: cap raise or own pics?","project":"Bus Ninja 3D","needs":"question"}
