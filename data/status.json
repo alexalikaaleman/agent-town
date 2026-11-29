@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T02:09:11.295Z",
+  "updatedAt": "2026-11-29T03:15:23.551Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Redondo pier photo research",
+      "state": "done",
+      "text": "Redondo photos done; next: Lagoon sweep",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-11-29T02:09:11.295Z",
-      "since": "2026-11-29T01:37:32.568Z"
+      "ts": "2026-11-29T03:15:23.551Z",
+      "since": "2026-11-29T03:15:23.551Z"
     },
     "garage-sale-bot": {
       "state": "done",
