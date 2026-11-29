@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:36:33.143Z",
+  "updatedAt": "2026-11-29T10:38:49.968Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -23,10 +23,7 @@
       "text": "GitWriter cap: raise or wait?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202611291036-d124",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-11-29T10:36:33.143Z",
       "since": "2026-11-29T10:36:33.143Z"
     },

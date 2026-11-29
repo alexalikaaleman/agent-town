@@ -2007,3 +2007,4 @@
 {"ts":"2026-11-29T10:33:11.342Z","bot":"google-drive-manager","state":"blocked","text":"Paused by Alex; waiting to resume"}
 {"ts":"2026-11-29T10:35:33.792Z","bot":"masterbot","state":"done","text":"GitWriter rewire done; next: watch build","project":"Bus Ninja 3D"}
 {"ts":"2026-11-29T10:36:33.143Z","bot":"masterbot","needId":"n202611291036-d124","state":"needs-alex","text":"GitWriter cap: raise or wait?","project":"Bus Ninja 3D","needs":"question"}
+{"ts":"2026-11-29T10:38:49.968Z","bot":"masterbot","handled":"n202611291036-d124"}
