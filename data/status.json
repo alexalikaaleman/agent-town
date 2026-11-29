@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:38:49.968Z",
+  "updatedAt": "2026-11-29T11:47:32.738Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -20,12 +20,15 @@
     },
     "masterbot": {
       "state": "needs-alex",
-      "text": "GitWriter cap: raise or wait?",
-      "project": "Bus Ninja 3D",
+      "text": "GitWriter cap-fit rule yes?",
+      "project": null,
       "with": [],
-      "needs": null,
-      "ts": "2026-11-29T10:36:33.143Z",
-      "since": "2026-11-29T10:36:33.143Z"
+      "needs": {
+        "id": "n202611291147-4807",
+        "kind": "question"
+      },
+      "ts": "2026-11-29T11:47:32.738Z",
+      "since": "2026-11-29T11:47:32.738Z"
     },
     "game-revision-logger": {
       "state": "done",

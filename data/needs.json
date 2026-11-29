@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:38:49.968Z",
+  "updatedAt": "2026-11-29T11:47:32.738Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3841,6 +3841,16 @@
       "ts": "2026-11-29T10:36:33.143Z",
       "handled": true,
       "handledAt": "2026-11-29T10:38:49.968Z"
+    },
+    {
+      "id": "n202611291147-4807",
+      "bot": "masterbot",
+      "kind": "question",
+      "text": "GitWriter cap-fit rule yes?",
+      "project": null,
+      "ts": "2026-11-29T11:47:32.738Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
