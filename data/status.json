@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:24:24.582Z",
+  "updatedAt": "2026-11-29T10:30:39.816Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -19,13 +19,16 @@
       "since": "2026-11-17T01:27:25.803Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "GitWriter rewire analysis",
+      "state": "needs-alex",
+      "text": "OK GitWriter rewire?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-11-29T10:24:24.582Z",
-      "since": "2026-11-29T10:24:24.582Z"
+      "needs": {
+        "id": "n202611291030-9065",
+        "kind": "question"
+      },
+      "ts": "2026-11-29T10:30:39.816Z",
+      "since": "2026-11-29T10:30:39.816Z"
     },
     "game-revision-logger": {
       "state": "done",
