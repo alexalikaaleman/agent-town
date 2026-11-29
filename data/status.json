@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T04:23:37.335Z",
+  "updatedAt": "2026-11-29T08:54:44.100Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Ruby's list done; next: match check",
+      "state": "working",
+      "text": "Pier shore photos",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-11-29T04:23:37.335Z",
-      "since": "2026-11-29T04:23:37.335Z"
+      "ts": "2026-11-29T08:54:44.100Z",
+      "since": "2026-11-29T08:54:44.100Z"
     },
     "garage-sale-bot": {
       "state": "done",
