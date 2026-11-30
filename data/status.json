@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:06:13.464Z",
+  "updatedAt": "2026-11-30T01:30:52.460Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -223,16 +223,16 @@
       "since": "2026-11-28T06:05:30.967Z"
     },
     "website-builder-bot": {
-      "state": "blocked",
-      "text": "Paused by Alex; awaiting resume",
+      "state": "needs-alex",
+      "text": "Bus Ninja Progress: need yes",
       "project": "alikatreed",
       "with": [],
       "needs": {
-        "id": "n202611121220-7314",
+        "id": "n202611300130-06b2",
         "kind": "question"
       },
-      "ts": "2026-11-29T10:32:14.718Z",
-      "since": "2026-11-29T10:32:14.718Z"
+      "ts": "2026-11-30T01:30:52.460Z",
+      "since": "2026-11-30T01:30:52.460Z"
     },
     "release-marketing-bot": {
       "state": "done",
