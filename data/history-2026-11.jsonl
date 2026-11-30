@@ -2021,3 +2021,4 @@
 {"ts":"2026-11-29T21:22:34.157Z","bot":"concept-art-bot","state":"done","text":"G1 match done; next: re-check fixes","project":"Bus Ninja 3D"}
 {"ts":"2026-11-29T22:59:43.760Z","bot":"concept-art-bot","needId":"n202611292259-59cc","state":"needs-alex","text":"KH photos: cap raise or own pics?","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-11-30T00:58:30.805Z","bot":"masterbot","state":"working","text":"GitWriter photo-match rule"}
+{"ts":"2026-11-30T00:59:03.161Z","bot":"masterbot","state":"done","text":"Photo rule done; idle, nothing queued"}
