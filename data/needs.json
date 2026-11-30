@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:32:40.842Z",
+  "updatedAt": "2026-11-30T01:41:34.927Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3889,6 +3889,16 @@
       "text": "Midwalk: Street View OK this once?",
       "project": "Bus Ninja 3D",
       "ts": "2026-11-30T01:32:17.079Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202611300141-29cf",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Midwalk: pick YouTube Street View?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-11-30T01:41:34.927Z",
       "handled": false,
       "handledAt": null
     }

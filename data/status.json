@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:32:49.864Z",
+  "updatedAt": "2026-11-30T01:41:34.927Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -74,15 +74,15 @@
     },
     "concept-art-bot": {
       "state": "needs-alex",
-      "text": "Midwalk: Street View OK this once?",
+      "text": "Midwalk: pick YouTube Street View?",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
-        "id": "n202611300132-c679",
+        "id": "n202611300141-29cf",
         "kind": "question"
       },
-      "ts": "2026-11-30T01:32:17.079Z",
-      "since": "2026-11-30T01:32:17.079Z"
+      "ts": "2026-11-30T01:41:34.927Z",
+      "since": "2026-11-30T01:41:34.927Z"
     },
     "garage-sale-bot": {
       "state": "done",
