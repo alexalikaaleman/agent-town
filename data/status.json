@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T02:37:28.573Z",
+  "updatedAt": "2026-11-30T02:40:08.407Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -23,10 +23,7 @@
       "text": "OK to wire photo section E?",
       "project": null,
       "with": [],
-      "needs": {
-        "id": "n202611300237-6bd6",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-11-30T02:37:28.573Z",
       "since": "2026-11-30T02:37:28.573Z"
     },
