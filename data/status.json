@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T02:29:01.256Z",
+  "updatedAt": "2026-11-30T02:29:34.124Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -19,13 +19,13 @@
       "since": "2026-11-17T01:27:25.803Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Wiring BN3D photo method",
+      "state": "done",
+      "text": "Photo method wired; idle",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-30T02:29:01.256Z",
-      "since": "2026-11-30T02:29:01.256Z"
+      "ts": "2026-11-30T02:29:34.124Z",
+      "since": "2026-11-30T02:29:34.124Z"
     },
     "game-revision-logger": {
       "state": "done",
