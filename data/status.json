@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T00:59:03.161Z",
+  "updatedAt": "2026-11-30T01:00:28.512Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -20,12 +20,12 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "Photo rule done; idle, nothing queued",
+      "text": "Photo rule scope done; idle",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-30T00:59:03.161Z",
-      "since": "2026-11-30T00:59:03.161Z"
+      "ts": "2026-11-30T01:00:28.512Z",
+      "since": "2026-11-30T01:00:28.512Z"
     },
     "game-revision-logger": {
       "state": "done",
