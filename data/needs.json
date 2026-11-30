@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:30:52.460Z",
+  "updatedAt": "2026-11-30T01:32:17.079Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3879,6 +3879,16 @@
       "text": "Bus Ninja Progress: need yes",
       "project": "alikatreed",
       "ts": "2026-11-30T01:30:52.460Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202611300132-c679",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Midwalk: Street View OK this once?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-11-30T01:32:17.079Z",
       "handled": false,
       "handledAt": null
     }

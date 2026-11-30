@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:30:52.460Z",
+  "updatedAt": "2026-11-30T01:32:17.079Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -74,15 +74,15 @@
     },
     "concept-art-bot": {
       "state": "needs-alex",
-      "text": "KH photos: cap raise or own pics?",
+      "text": "Midwalk: Street View OK this once?",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
-        "id": "n202611292259-59cc",
+        "id": "n202611300132-c679",
         "kind": "question"
       },
-      "ts": "2026-11-29T22:59:43.760Z",
-      "since": "2026-11-29T22:59:43.760Z"
+      "ts": "2026-11-30T01:32:17.079Z",
+      "since": "2026-11-30T01:32:17.079Z"
     },
     "garage-sale-bot": {
       "state": "done",
