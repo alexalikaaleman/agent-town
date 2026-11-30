@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T02:18:52.353Z",
+  "updatedAt": "2026-11-30T02:22:03.526Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -77,15 +77,15 @@
     },
     "concept-art-bot": {
       "state": "needs-alex",
-      "text": "Midwalk: pick YouTube Street View?",
+      "text": "Photo method: fix rounds rule?",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
-        "id": "n202611300141-29cf",
+        "id": "n202611300222-c343",
         "kind": "question"
       },
-      "ts": "2026-11-30T01:41:34.927Z",
-      "since": "2026-11-30T01:41:34.927Z"
+      "ts": "2026-11-30T02:22:03.526Z",
+      "since": "2026-11-30T02:22:03.526Z"
     },
     "garage-sale-bot": {
       "state": "done",
