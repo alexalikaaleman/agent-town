@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:41:34.927Z",
+  "updatedAt": "2026-11-30T01:56:19.676Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -223,13 +223,13 @@
       "since": "2026-11-28T06:05:30.967Z"
     },
     "website-builder-bot": {
-      "state": "working",
-      "text": "Bus Ninja Progress gallery",
+      "state": "done",
+      "text": "BN progress live; next: sync batches",
       "project": "alikatreed",
       "with": [],
       "needs": null,
-      "ts": "2026-11-30T01:32:49.864Z",
-      "since": "2026-11-30T01:32:49.864Z"
+      "ts": "2026-11-30T01:56:19.676Z",
+      "since": "2026-11-30T01:56:19.676Z"
     },
     "release-marketing-bot": {
       "state": "done",
