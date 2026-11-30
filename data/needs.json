@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T02:28:52.819Z",
+  "updatedAt": "2026-11-30T02:29:57.376Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3919,8 +3919,8 @@
       "text": "Photo method: fix rounds rule?",
       "project": "Bus Ninja 3D",
       "ts": "2026-11-30T02:22:03.526Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-11-30T02:29:57.376Z"
     }
   ]
 }
