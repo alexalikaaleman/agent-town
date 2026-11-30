@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:32:17.079Z",
+  "updatedAt": "2026-11-30T01:32:40.842Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -227,10 +227,7 @@
       "text": "Bus Ninja Progress: need yes",
       "project": "alikatreed",
       "with": [],
-      "needs": {
-        "id": "n202611300130-06b2",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-11-30T01:30:52.460Z",
       "since": "2026-11-30T01:30:52.460Z"
     },
