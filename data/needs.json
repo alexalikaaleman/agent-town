@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T04:36:13.590Z",
+  "updatedAt": "2026-11-30T05:25:29.911Z",
   "items": [
     {
       "id": "n202611020715-e42e",
@@ -3949,8 +3949,8 @@
       "text": "R10E photo spot question",
       "project": "Bus Ninja 3D",
       "ts": "2026-11-30T04:36:13.590Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-11-30T05:25:29.911Z"
     }
   ]
 }
