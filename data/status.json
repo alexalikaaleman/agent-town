@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T05:41:44.125Z",
+  "updatedAt": "2026-12-03T01:51:27.225Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -19,13 +19,16 @@
       "since": "2026-11-17T01:27:25.803Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "Section E wired; idle",
-      "project": null,
+      "state": "needs-alex",
+      "text": "Zone rules plan: talk it through",
+      "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-11-30T02:41:32.530Z",
-      "since": "2026-11-30T02:41:32.530Z"
+      "needs": {
+        "id": "n202612030151-7040",
+        "kind": "question"
+      },
+      "ts": "2026-12-03T01:51:27.225Z",
+      "since": "2026-12-03T01:51:27.225Z"
     },
     "game-revision-logger": {
       "state": "done",
