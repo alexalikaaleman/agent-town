@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T01:51:27.225Z",
+  "updatedAt": "2026-12-03T01:54:18.236Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -23,10 +23,7 @@
       "text": "Zone rules plan: talk it through",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612030151-7040",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-12-03T01:51:27.225Z",
       "since": "2026-12-03T01:51:27.225Z"
     },

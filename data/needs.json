@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T01:51:27.225Z",
+  "updatedAt": "2026-12-03T01:54:18.236Z",
   "items": [
     {
       "id": "n202611030308-99ee",
@@ -3899,8 +3899,8 @@
       "text": "Zone rules plan: talk it through",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-03T01:51:27.225Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-03T01:54:18.236Z"
     }
   ]
 }
