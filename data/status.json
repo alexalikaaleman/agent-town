@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T02:22:39.825Z",
+  "updatedAt": "2026-12-03T02:25:44.302Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -19,13 +19,13 @@
       "since": "2026-11-17T01:27:25.803Z"
     },
     "masterbot": {
-      "state": "blocked",
-      "text": "Zone plan paused: usage out",
+      "state": "working",
+      "text": "Reviewing zone plan drafts",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-03T02:22:39.825Z",
-      "since": "2026-12-03T02:22:39.825Z"
+      "ts": "2026-12-03T02:25:44.302Z",
+      "since": "2026-12-03T02:25:44.302Z"
     },
     "game-revision-logger": {
       "state": "done",
