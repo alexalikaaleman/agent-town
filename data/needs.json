@@ -1,17 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T03:17:07.872Z",
+  "updatedAt": "2026-12-03T04:09:14.980Z",
   "items": [
-    {
-      "id": "n202611030317-65a1",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "Usage cap hit; needs new cap from Alex",
-      "project": "Agent Town",
-      "ts": "2026-11-03T03:17:26.660Z",
-      "handled": true,
-      "handledAt": "2026-11-03T03:22:21.182Z"
-    },
     {
       "id": "n202611030950-f6be",
       "bot": "robotemplate",
@@ -3919,8 +3909,8 @@
       "text": "Zone plan walkthrough, item 1",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-03T03:17:07.872Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-03T04:09:14.980Z"
     }
   ]
 }
