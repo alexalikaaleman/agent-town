@@ -1,17 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T02:26:36.981Z",
+  "updatedAt": "2026-12-03T03:17:07.872Z",
   "items": [
-    {
-      "id": "n202611030308-99ee",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Confirm castle package for GitWriter",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T03:08:17.074Z",
-      "handled": true,
-      "handledAt": "2026-11-03T03:16:53.804Z"
-    },
     {
       "id": "n202611030317-65a1",
       "bot": "gitwriter-3d-bot",
@@ -3919,6 +3909,16 @@
       "text": "Zone plan ready; awaiting pick",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-03T02:26:36.981Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612030317-8460",
+      "bot": "masterbot",
+      "kind": "question",
+      "text": "Zone plan walkthrough, item 1",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-03T03:17:07.872Z",
       "handled": false,
       "handledAt": null
     }
