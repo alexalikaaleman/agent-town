@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:36:13.394Z",
+  "updatedAt": "2026-12-05T22:38:49.288Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -20,11 +20,11 @@
     },
     "masterbot": {
       "state": "working",
-      "text": "Support report on bot failures",
-      "project": null,
+      "text": "PM v0.5 skill drafts",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T22:32:29.652Z",
+      "ts": "2026-12-05T22:38:49.288Z",
       "since": "2026-12-05T22:32:29.652Z"
     },
     "game-revision-logger": {
