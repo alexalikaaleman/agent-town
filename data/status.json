@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:41:59.021Z",
+  "updatedAt": "2026-12-05T19:43:13.743Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,16 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pick Up Stix camera fix",
+      "state": "needs-alex",
+      "text": "Meter past stop; need next step",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-05T19:41:59.021Z",
-      "since": "2026-12-05T19:41:59.021Z"
+      "needs": {
+        "id": "n202612051943-7adf",
+        "kind": "urgent"
+      },
+      "ts": "2026-12-05T19:43:13.743Z",
+      "since": "2026-12-05T19:43:13.743Z"
     },
     "garage-sale-bot": {
       "state": "done",

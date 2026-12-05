@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T04:09:14.980Z",
+  "updatedAt": "2026-12-05T19:43:13.743Z",
   "items": [
-    {
-      "id": "n202611030950-f6be",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Speed-up choice for castle batch",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T09:50:37.345Z",
-      "handled": true,
-      "handledAt": "2026-11-03T09:52:00.807Z"
-    },
-    {
-      "id": "n202611030952-992c",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "GitWriter cap: raise or wait?",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T09:52:54.009Z",
-      "handled": true,
-      "handledAt": "2026-11-03T09:54:52.221Z"
-    },
-    {
-      "id": "n202611031005-80b4",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Load screen for Wonkavator trip?",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T10:05:32.486Z",
-      "handled": true,
-      "handledAt": "2026-11-03T10:06:54.535Z"
-    },
     {
       "id": "n202611031031-b755",
       "bot": "alika-treed-business-bot",
@@ -41,76 +11,6 @@
       "ts": "2026-11-03T10:31:24.321Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611031037-c024",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Etsy link for Wonkavator",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T10:37:19.202Z",
-      "handled": true,
-      "handledAt": "2026-11-03T10:37:38.463Z"
-    },
-    {
-      "id": "n202611031110-7418",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Castle art swap: tonight or Friday?",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T11:10:14.862Z",
-      "handled": true,
-      "handledAt": "2026-11-03T11:12:24.378Z"
-    },
-    {
-      "id": "n202611031113-9b36",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "OK to push room art live?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T11:13:47.056Z",
-      "handled": true,
-      "handledAt": "2026-11-03T11:15:48.723Z"
-    },
-    {
-      "id": "n202611031129-2fa2",
-      "bot": "robotemplate",
-      "kind": "urgent",
-      "text": "Vault fit: yes in GitWriter chat",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T11:29:09.758Z",
-      "handled": true,
-      "handledAt": "2026-11-03T11:31:11.070Z"
-    },
-    {
-      "id": "n202611031132-6c92",
-      "bot": "robotemplate",
-      "kind": "urgent",
-      "text": "Door+throne: yes and cap for GitWriter",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T11:32:32.720Z",
-      "handled": true,
-      "handledAt": "2026-11-03T11:32:58.595Z"
-    },
-    {
-      "id": "n202611031132-c6e8",
-      "bot": "gitwriter-3d-bot",
-      "kind": "urgent",
-      "text": "Cap hit: OK to fix door+throne?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T11:32:39.405Z",
-      "handled": true,
-      "handledAt": "2026-11-03T11:33:12.777Z"
-    },
-    {
-      "id": "n202611031137-7ff3",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "OK to push HUD search removal?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T11:37:03.379Z",
-      "handled": true,
-      "handledAt": "2026-11-03T11:44:09.344Z"
     },
     {
       "id": "n202611031138-b94c",
@@ -123,136 +23,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611031145-7c5c",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "HUD live; OK to push Bus Ninja art?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T11:45:55.102Z",
-      "handled": true,
-      "handledAt": "2026-11-03T11:46:27.265Z"
-    },
-    {
-      "id": "n202611031153-1b7d",
-      "bot": "gitwriter-3d-bot",
-      "kind": "urgent",
-      "text": "Ninja sprite fix: OK to push?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T11:53:27.631Z",
-      "handled": true,
-      "handledAt": "2026-11-03T11:54:02.389Z"
-    },
-    {
-      "id": "n202611031157-c858",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "OK to push vault-door hint text?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T11:57:22.724Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:10:12.957Z"
-    },
-    {
-      "id": "n202611031157-f05a",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Hint text push yes",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T11:57:52.148Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:12:11.431Z"
-    },
-    {
-      "id": "n202611031207-c529",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Welcome banner: send now?",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T12:07:31.808Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:08:20.650Z"
-    },
-    {
-      "id": "n202611031209-7858",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Yes for hint + welcome push",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T12:09:00.648Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:12:04.941Z"
-    },
-    {
-      "id": "n202611031212-25ed",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "OK to push Wonkavator label fix?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T12:12:37.878Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:13:01.642Z"
-    },
-    {
-      "id": "n202611031212-3f6f",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Yes for Wonkavator label push",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T12:12:44.592Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:15:29.047Z"
-    },
-    {
-      "id": "n202611031215-5b63",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "OK to push welcome tap fix?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T12:15:22.457Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:25:58.566Z"
-    },
-    {
-      "id": "n202611031215-f6fc",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Yes for welcome fix push",
-      "project": "Agent Town castle",
-      "ts": "2026-11-03T12:15:52.590Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:26:26.840Z"
-    },
-    {
-      "id": "n202611031217-48d8",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "OK to push welcome fixes live?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T12:17:59.647Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:25:51.093Z"
-    },
-    {
-      "id": "n202611031240-c7f5",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "Cap raise for chip follow?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T12:40:01.186Z",
-      "handled": true,
-      "handledAt": "2026-11-03T12:44:33.962Z"
-    },
-    {
-      "id": "n202611031245-23f1",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "OK to push chip camera follow?",
-      "project": "Agent Town",
-      "ts": "2026-11-03T12:45:15.381Z",
-      "handled": true,
-      "handledAt": "2026-11-04T06:19:47.781Z"
-    },
-    {
       "id": "n202611031819-53b0",
       "bot": "bot-scout",
       "kind": "question",
@@ -261,16 +31,6 @@
       "ts": "2026-11-03T18:19:24.847Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611040619-0aa4",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "Bowl ring v04: past usage cap, need go",
-      "project": "Alika TreeD",
-      "ts": "2026-11-04T06:19:10.379Z",
-      "handled": true,
-      "handledAt": "2026-11-04T06:19:40.470Z"
     },
     {
       "id": "n202611041908-10bf",
@@ -3911,6 +3671,16 @@
       "ts": "2026-12-03T03:17:07.872Z",
       "handled": true,
       "handledAt": "2026-12-03T04:09:14.980Z"
+    },
+    {
+      "id": "n202612051943-7adf",
+      "bot": "concept-art-bot",
+      "kind": "urgent",
+      "text": "Meter past stop; need next step",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-05T19:43:13.743Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
