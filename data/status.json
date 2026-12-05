@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:08:57.074Z",
+  "updatedAt": "2026-12-05T13:10:14.800Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Stars re-look done; houses next",
+      "state": "done",
+      "text": "N1E2 round 3 done; idle, nothing queued",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T13:08:57.074Z",
-      "since": "2026-12-05T13:00:25.492Z"
+      "ts": "2026-12-05T13:10:14.800Z",
+      "since": "2026-12-05T13:10:14.800Z"
     },
     "garage-sale-bot": {
       "state": "done",
