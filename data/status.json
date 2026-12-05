@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:53:12.369Z",
+  "updatedAt": "2026-12-05T22:53:37.226Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "N1C look checks to 41% cap",
+      "state": "done",
+      "text": "N1C 41% done; idle, none queued",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T22:53:12.369Z",
-      "since": "2026-12-05T22:53:12.369Z"
+      "ts": "2026-12-05T22:53:37.226Z",
+      "since": "2026-12-05T22:53:37.226Z"
     },
     "garage-sale-bot": {
       "state": "done",
