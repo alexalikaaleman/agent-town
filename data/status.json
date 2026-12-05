@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:43:13.743Z",
+  "updatedAt": "2026-12-05T19:45:03.620Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -19,13 +19,13 @@
       "since": "2026-11-17T01:27:25.803Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Reviewing GW zone build calls",
-      "project": "Bus Ninja 3D",
+      "state": "blocked",
+      "text": "Leadership challenged; awaiting orders",
+      "project": "Dragon Game linear",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T11:11:59.990Z",
-      "since": "2026-12-05T11:11:59.990Z"
+      "ts": "2026-12-05T19:45:03.620Z",
+      "since": "2026-12-05T19:45:03.620Z"
     },
     "game-revision-logger": {
       "state": "done",

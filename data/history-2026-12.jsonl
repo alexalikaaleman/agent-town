@@ -38,3 +38,4 @@
 {"ts":"2026-12-05T19:32:07.968Z","bot":"concept-art-bot","state":"done","text":"Camfix done; next: GitWriter r0 retry","project":"Bus Ninja 3D"}
 {"ts":"2026-12-05T19:41:59.021Z","bot":"concept-art-bot","state":"working","text":"Pick Up Stix camera fix","project":"Bus Ninja 3D"}
 {"ts":"2026-12-05T19:43:13.743Z","bot":"concept-art-bot","needId":"n202612051943-7adf","state":"needs-alex","text":"Meter past stop; need next step","project":"Bus Ninja 3D","needs":"urgent"}
+{"ts":"2026-12-05T19:45:03.620Z","bot":"masterbot","state":"blocked","text":"Leadership challenged; awaiting orders","project":"Dragon Game linear"}
