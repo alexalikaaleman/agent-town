@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:07:54.194Z",
+  "updatedAt": "2026-12-05T22:11:36.433Z",
   "usage": {
-    "weeklyPct": 59,
-    "ts": "2026-11-02T06:03:13.301Z"
+    "weeklyPct": 28.4,
+    "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "Hermosa road PARTIAL; next 3 roads",
+      "state": "done",
+      "text": "Z_N1C 15th St r0 PARTIAL; next: r1",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202611161311-e78f",
         "kind": "question"
       },
-      "ts": "2026-12-05T21:51:37.711Z",
-      "since": "2026-11-17T01:27:25.803Z"
+      "ts": "2026-12-05T22:11:36.433Z",
+      "since": "2026-12-05T22:11:36.433Z"
     },
     "masterbot": {
       "state": "blocked",
