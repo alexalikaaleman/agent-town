@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:45:03.620Z",
+  "updatedAt": "2026-12-05T21:07:55.868Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,16 +73,16 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Meter past stop; need next step",
+      "state": "working",
+      "text": "Z_N1C zone photos",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612051943-7adf",
         "kind": "urgent"
       },
-      "ts": "2026-12-05T19:43:13.743Z",
-      "since": "2026-12-05T19:43:13.743Z"
+      "ts": "2026-12-05T21:07:55.868Z",
+      "since": "2026-12-05T21:07:55.868Z"
     },
     "garage-sale-bot": {
       "state": "done",
