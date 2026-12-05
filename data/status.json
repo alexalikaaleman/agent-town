@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:23:28.102Z",
+  "updatedAt": "2026-12-05T13:26:10.208Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Stars r2 partial; next: wait on builds",
+      "state": "working",
+      "text": "Camera angle check, 87 frames",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T13:23:28.102Z",
-      "since": "2026-12-05T13:23:28.102Z"
+      "ts": "2026-12-05T13:26:10.208Z",
+      "since": "2026-12-05T13:26:10.208Z"
     },
     "garage-sale-bot": {
       "state": "done",
