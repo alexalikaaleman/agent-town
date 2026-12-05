@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T12:44:08.815Z",
+  "updatedAt": "2026-12-05T12:51:51.109Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Z_N1E2 Pier Ave photo checks",
+      "state": "done",
+      "text": "Pier Ave checks done; next: Ardmore",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T12:44:08.815Z",
-      "since": "2026-12-05T12:44:08.815Z"
+      "ts": "2026-12-05T12:51:51.109Z",
+      "since": "2026-12-05T12:51:51.109Z"
     },
     "garage-sale-bot": {
       "state": "done",
