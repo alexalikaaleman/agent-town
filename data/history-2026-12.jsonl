@@ -65,3 +65,4 @@
 {"ts":"2026-12-05T22:40:29.194Z","bot":"concept-art-bot","state":"done","text":"N1C checks done; idle, none queued","project":"Bus Ninja 3D"}
 {"ts":"2026-12-05T22:40:58.523Z","bot":"concept-art-bot","state":"done","text":"N1C looks caught up; next: wait on PM","project":"Bus Ninja 3D"}
 {"ts":"2026-12-05T22:41:31.105Z","bot":"masterbot","state":"done","text":"PM v0.5 drafts done; next: install","project":"Bus Ninja 3D"}
+{"ts":"2026-12-05T22:52:59.863Z","bot":"gitwriter-3d-bot","needId":"n202612052252-75a1","state":"needs-alex","text":"Z_N1C: OK look-only merge?","project":"Bus Ninja 3D","needs":"question"}
