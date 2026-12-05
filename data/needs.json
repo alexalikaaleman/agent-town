@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:52:59.863Z",
+  "updatedAt": "2026-12-05T23:10:24.008Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -3699,8 +3699,8 @@
       "text": "Z_N1C: OK look-only merge?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-05T22:52:59.863Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-05T23:10:24.008Z"
     }
   ]
 }

@@ -1,22 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:53:37.226Z",
+  "updatedAt": "2026-12-05T23:10:24.008Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "needs-alex",
-      "text": "Z_N1C: OK look-only merge?",
+      "state": "blocked",
+      "text": "Z_N1C: waiting on PM buildings",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612052252-75a1",
-        "kind": "question"
-      },
-      "ts": "2026-12-05T22:52:59.863Z",
-      "since": "2026-12-05T22:52:59.863Z"
+      "needs": null,
+      "ts": "2026-12-05T23:10:24.008Z",
+      "since": "2026-12-05T23:10:24.008Z"
     },
     "masterbot": {
       "state": "done",
