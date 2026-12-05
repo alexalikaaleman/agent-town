@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:30:12.859Z",
+  "updatedAt": "2026-12-05T19:32:07.968Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Buzzer Beater camera fix",
+      "state": "done",
+      "text": "Camfix done; next: GitWriter r0 retry",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T19:30:12.859Z",
-      "since": "2026-12-05T19:30:12.859Z"
+      "ts": "2026-12-05T19:32:07.968Z",
+      "since": "2026-12-05T19:32:07.968Z"
     },
     "garage-sale-bot": {
       "state": "done",
