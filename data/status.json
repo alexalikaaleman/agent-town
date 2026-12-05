@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:10:57.443Z",
+  "updatedAt": "2026-12-05T13:20:06.387Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Hermosa checks done; next: Stars r2 look",
+      "state": "working",
+      "text": "Stars r2 re-look",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T13:10:57.443Z",
-      "since": "2026-12-05T13:10:57.443Z"
+      "ts": "2026-12-05T13:20:06.387Z",
+      "since": "2026-12-05T13:20:06.387Z"
     },
     "garage-sale-bot": {
       "state": "done",
