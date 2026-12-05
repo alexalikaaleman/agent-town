@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:35:02.889Z",
+  "updatedAt": "2026-12-05T13:36:16.898Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -74,12 +74,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Yaw check done; idle, nothing queued",
+      "text": "Yaw check done; next: wait helpers",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T13:35:02.889Z",
-      "since": "2026-12-05T13:35:02.889Z"
+      "ts": "2026-12-05T13:36:16.898Z",
+      "since": "2026-12-05T13:36:16.898Z"
     },
     "garage-sale-bot": {
       "state": "done",
