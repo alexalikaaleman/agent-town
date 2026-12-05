@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:29:07.180Z",
+  "updatedAt": "2026-12-05T22:32:29.652Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -19,13 +19,13 @@
       "since": "2026-12-05T22:21:48.558Z"
     },
     "masterbot": {
-      "state": "blocked",
-      "text": "Leadership challenged; awaiting orders",
-      "project": "Dragon Game linear",
+      "state": "working",
+      "text": "Support report on bot failures",
+      "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T19:45:03.620Z",
-      "since": "2026-12-05T19:45:03.620Z"
+      "ts": "2026-12-05T22:32:29.652Z",
+      "since": "2026-12-05T22:32:29.652Z"
     },
     "game-revision-logger": {
       "state": "done",
