@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:07:55.868Z",
+  "updatedAt": "2026-12-05T21:19:52.977Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -74,14 +74,14 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Z_N1C zone photos",
+      "text": "Z_N1C photos: QC and face rows",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612051943-7adf",
         "kind": "urgent"
       },
-      "ts": "2026-12-05T21:07:55.868Z",
+      "ts": "2026-12-05T21:19:52.977Z",
       "since": "2026-12-05T21:07:55.868Z"
     },
     "garage-sale-bot": {
