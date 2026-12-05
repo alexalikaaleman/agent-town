@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:43:13.743Z",
+  "updatedAt": "2026-12-05T21:26:47.400Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -3679,8 +3679,8 @@
       "text": "Meter past stop; need next step",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-05T19:43:13.743Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-05T21:26:47.400Z"
     }
   ]
 }
