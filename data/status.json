@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:40:48.964Z",
+  "updatedAt": "2026-12-05T21:48:57.160Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Z_N1C hidden face aerial check",
+      "state": "done",
+      "text": "Z_N1C hidden check done; next: batch 13",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T21:40:48.964Z",
-      "since": "2026-12-05T21:40:48.964Z"
+      "ts": "2026-12-05T21:48:57.160Z",
+      "since": "2026-12-05T21:48:57.160Z"
     },
     "garage-sale-bot": {
       "state": "done",
