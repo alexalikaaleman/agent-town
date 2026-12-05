@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:34:54.638Z",
+  "updatedAt": "2026-12-05T21:37:21.300Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -3689,8 +3689,8 @@
       "text": "Z_N1C: videos, photo walk",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-05T21:34:54.638Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-05T21:37:21.300Z"
     }
   ]
 }

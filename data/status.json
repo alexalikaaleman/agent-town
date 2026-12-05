@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:34:54.638Z",
+  "updatedAt": "2026-12-05T21:37:21.300Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,16 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Z_N1C: videos, photo walk",
+      "state": "done",
+      "text": "Z_N1C photos done; next: check GW builds",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612052134-22cf",
-        "kind": "question"
-      },
-      "ts": "2026-12-05T21:34:54.638Z",
-      "since": "2026-12-05T21:34:54.638Z"
+      "needs": null,
+      "ts": "2026-12-05T21:37:21.300Z",
+      "since": "2026-12-05T21:37:21.300Z"
     },
     "garage-sale-bot": {
       "state": "done",
