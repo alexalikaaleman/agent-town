@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T12:59:34.134Z",
+  "updatedAt": "2026-12-05T13:00:25.492Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "N1E2 round 2 done; next: houses/sides",
+      "state": "working",
+      "text": "House and side street checks",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T12:59:34.134Z",
-      "since": "2026-12-05T12:59:34.134Z"
+      "ts": "2026-12-05T13:00:25.492Z",
+      "since": "2026-12-05T13:00:25.492Z"
     },
     "garage-sale-bot": {
       "state": "done",
