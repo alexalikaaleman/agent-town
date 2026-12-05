@@ -44,3 +44,4 @@
 {"ts":"2026-12-05T21:20:57.787Z","bot":"gitwriter-3d-bot","state":"working","text":"Fair ground test done; waiting CAB","project":"Bus Ninja 3D"}
 {"ts":"2026-12-05T21:26:47.400Z","bot":"concept-art-bot","state":"working","text":"N1E2 camera re-checks","project":"Bus Ninja 3D","handled":"n202612051943-7adf"}
 {"ts":"2026-12-05T21:34:05.373Z","bot":"concept-art-bot","state":"done","text":"Z_N1C photos done; next: GW cam checks","project":"Bus Ninja 3D"}
+{"ts":"2026-12-05T21:34:54.638Z","bot":"concept-art-bot","needId":"n202612052134-22cf","state":"needs-alex","text":"Z_N1C: videos, photo walk","project":"Bus Ninja 3D","needs":"question"}
