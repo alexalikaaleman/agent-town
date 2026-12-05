@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T12:31:31.103Z",
+  "updatedAt": "2026-12-05T12:32:19.391Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Harbor zone: roads checked, plant next",
+      "state": "done",
+      "text": "Harbor zone parked; next: Hermosa zone",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T12:31:31.103Z",
-      "since": "2026-12-05T12:16:55.558Z"
+      "ts": "2026-12-05T12:32:19.391Z",
+      "since": "2026-12-05T12:32:19.391Z"
     },
     "garage-sale-bot": {
       "state": "done",
