@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:26:47.400Z",
+  "updatedAt": "2026-12-05T21:34:05.373Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -73,13 +73,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "N1E2 camera re-checks",
+      "state": "done",
+      "text": "Z_N1C photos done; next: GW cam checks",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T21:26:47.400Z",
-      "since": "2026-12-05T21:07:55.868Z"
+      "ts": "2026-12-05T21:34:05.373Z",
+      "since": "2026-12-05T21:34:05.373Z"
     },
     "garage-sale-bot": {
       "state": "done",
