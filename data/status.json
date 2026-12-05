@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:08:51.465Z",
+  "updatedAt": "2026-12-05T08:41:03.603Z",
   "usage": {
     "weeklyPct": 59,
     "ts": "2026-11-02T06:03:13.301Z"
@@ -74,12 +74,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Naja's S re-look done; next: Alex report",
-      "project": "Bus Ninja 3D",
+      "text": "Core update done; idle, nothing queued",
+      "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-30T05:41:44.125Z",
-      "since": "2026-11-30T05:41:44.125Z"
+      "ts": "2026-12-05T08:41:03.603Z",
+      "since": "2026-12-05T08:41:03.603Z"
     },
     "garage-sale-bot": {
       "state": "done",
