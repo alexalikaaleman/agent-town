@@ -160,3 +160,4 @@
 {"ts":"2026-12-06T19:01:15.376Z","bot":"concept-art-bot","needId":"n202612061901-bfd3","state":"needs-alex","text":"Arcade art v01, waiting on pick","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-06T19:20:50.067Z","bot":"masterbot","state":"done","text":"Support said no; next: draft reply"}
 {"ts":"2026-12-06T19:36:11.446Z","bot":"gitwriter-3d-bot","state":"done","text":"v41 full shipped; idle, nothing queued","project":"Bus Ninja 3D"}
+{"ts":"2026-12-06T20:14:07.567Z","bot":"gitwriter-3d-bot","state":"working","text":"v41.1 smoke to head height","project":"Bus Ninja 3D"}
