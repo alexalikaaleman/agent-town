@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T23:25:55.272Z",
+  "updatedAt": "2026-12-06T23:31:20.595Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "plaza back-wall audit start",
-      "project": "BN3D v41.2",
+      "state": "done",
+      "text": "plaza wall audit done; next: restore #2…",
+      "project": "BN3D plaza walls",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T23:21:32.078Z",
-      "since": "2026-12-06T23:10:07.677Z"
+      "ts": "2026-12-06T23:31:20.595Z",
+      "since": "2026-12-06T23:31:20.595Z"
     },
     "masterbot": {
       "state": "done",
