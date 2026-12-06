@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:28:31.122Z",
+  "updatedAt": "2026-12-06T12:09:55.009Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -3731,6 +3731,16 @@
       "ts": "2026-12-06T09:27:58.428Z",
       "handled": true,
       "handledAt": "2026-12-06T09:28:31.122Z"
+    },
+    {
+      "id": "n202612061209-c76c",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Run old-name photo search?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-06T12:09:55.009Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
