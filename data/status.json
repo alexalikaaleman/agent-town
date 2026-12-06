@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:41:39.406Z",
+  "updatedAt": "2026-12-06T03:13:53.904Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "CAB-16 photos done; idle, none queued",
+      "state": "working",
+      "text": "CAB-17 photos, 2 pieces",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T02:14:51.665Z",
-      "since": "2026-12-06T02:14:51.665Z"
+      "ts": "2026-12-06T03:13:53.904Z",
+      "since": "2026-12-06T03:13:53.904Z"
     },
     "garage-sale-bot": {
       "state": "done",
