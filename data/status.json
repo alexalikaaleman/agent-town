@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:27:58.428Z",
+  "updatedAt": "2026-12-06T09:28:31.122Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,10 +74,7 @@
       "text": "Index: split into quarters?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612060927-40a6",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-12-06T09:27:58.428Z",
       "since": "2026-12-06T09:27:58.428Z"
     },

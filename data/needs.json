@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:27:58.428Z",
+  "updatedAt": "2026-12-06T09:28:31.122Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -3729,8 +3729,8 @@
       "text": "Index: split into quarters?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-06T09:27:58.428Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-06T09:28:31.122Z"
     }
   ]
 }
