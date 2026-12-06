@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T23:21:32.078Z",
+  "updatedAt": "2026-12-06T23:25:55.272Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,16 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "MF endings done; idle, nothing queued",
+      "state": "working",
+      "text": "Pier surfer statue cut-outs",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612061901-bfd3",
         "kind": "question"
       },
-      "ts": "2026-12-06T20:42:07.887Z",
-      "since": "2026-12-06T20:42:07.887Z"
+      "ts": "2026-12-06T23:25:55.272Z",
+      "since": "2026-12-06T23:25:55.272Z"
     },
     "garage-sale-bot": {
       "state": "done",
