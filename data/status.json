@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:24:55.175Z",
+  "updatedAt": "2026-12-06T00:26:50.849Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -20,10 +20,7 @@
       "text": "GitWriter building helpers OK?",
       "project": null,
       "with": [],
-      "needs": {
-        "id": "n202612060024-8546",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-12-06T00:24:55.175Z",
       "since": "2026-12-06T00:24:55.175Z"
     },
