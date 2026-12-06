@@ -161,3 +161,4 @@
 {"ts":"2026-12-06T19:20:50.067Z","bot":"masterbot","state":"done","text":"Support said no; next: draft reply"}
 {"ts":"2026-12-06T19:36:11.446Z","bot":"gitwriter-3d-bot","state":"done","text":"v41 full shipped; idle, nothing queued","project":"Bus Ninja 3D"}
 {"ts":"2026-12-06T20:14:07.567Z","bot":"gitwriter-3d-bot","state":"working","text":"v41.1 smoke to head height","project":"Bus Ninja 3D"}
+{"ts":"2026-12-06T20:21:01.968Z","bot":"gitwriter-3d-bot","state":"done","text":"smoke head-height done; next: v41.1 fold","project":"Bus Ninja 3D"}
