@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:59:18.429Z",
+  "updatedAt": "2026-12-06T10:00:31.627Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "SW index done; next: SE after build",
+      "state": "working",
+      "text": "Photo index SE quarter",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T09:59:18.429Z",
-      "since": "2026-12-06T09:59:18.429Z"
+      "ts": "2026-12-06T10:00:31.627Z",
+      "since": "2026-12-06T10:00:31.627Z"
     },
     "garage-sale-bot": {
       "state": "done",
