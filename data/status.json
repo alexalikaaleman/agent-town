@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T08:18:54.335Z",
+  "updatedAt": "2026-12-06T08:19:02.386Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Photo tools: pick next steps",
+      "state": "done",
+      "text": "Tools Q done; idle, nothing queued",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T08:17:12.194Z",
-      "since": "2026-12-06T08:17:12.194Z"
+      "ts": "2026-12-06T08:19:02.386Z",
+      "since": "2026-12-06T08:19:02.386Z"
     },
     "garage-sale-bot": {
       "state": "done",
