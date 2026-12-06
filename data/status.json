@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T12:57:33.599Z",
+  "updatedAt": "2026-12-06T14:19:53.200Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "BN3D v39: 20 biz + ground",
+      "state": "done",
+      "text": "v39 done; next: v40 when sent",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T12:40:01.480Z",
-      "since": "2026-12-06T12:40:01.480Z"
+      "ts": "2026-12-06T14:19:53.200Z",
+      "since": "2026-12-06T14:19:53.200Z"
     },
     "masterbot": {
       "state": "done",
