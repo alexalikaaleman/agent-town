@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T12:31:53.026Z",
+  "updatedAt": "2026-12-06T12:38:43.787Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "v38 grid v02 + #326 base check",
+      "state": "done",
+      "text": "v38 grids v02 done; idle",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T12:31:53.026Z",
-      "since": "2026-12-06T12:31:53.026Z"
+      "ts": "2026-12-06T12:38:43.787Z",
+      "since": "2026-12-06T12:38:43.787Z"
     },
     "garage-sale-bot": {
       "state": "done",
