@@ -97,7 +97,7 @@ The clock and the day, dawn, dusk and night tint use `Pacific/Honolulu`.
 node export-static.js
 ```
 
-This copies `index.html`, `style.css`, `js/`, `data/bots.json` and `data/cabinets.json` into `dist/` and `docs/` (plus `docs/.nojekyll`), and stamps `?v=<build hash>` on the JS and CSS links so browsers load the new build. No status data is baked in. It then runs a leak check: the build may contain no Drive links or ids except the chest links in `data/bots.json`, and no emails or tokens. If the check fails, `docs/` is not written.
+This copies `index.html`, `style.css`, `js/`, `data/bots.json`, `data/cabinets.json` and `data/graves.json` into `dist/` and `docs/` (plus `docs/.nojekyll`), and stamps `?v=<build hash>` on the JS and CSS links so browsers load the new build. No status data is baked in. It then runs a leak check: the build may contain no Drive links or ids except the chest links in `data/bots.json`, and no emails or tokens. If the check fails, `docs/` is not written.
 
 The page is plain HTML, CSS and classic JavaScript with no install step. Scripts share one `window.AgentTown` namespace and load from `index.html` in order. To try it locally, serve the folder (for example `python3 -m http.server`) and open `index.html`. It still reads the live `status` branch.
 

@@ -133,6 +133,7 @@ function toSnapshot(roster, status, now) {
  * Returns { roster, refresh(), stop() }.
  */
 async function connectFeed({ onSnapshot, onStatus, onRoster, onNeeds }) {
+  if (window.AgentTown.gravesReady) await window.AgentTown.gravesReady;
   const roster = await loadRoster();
   if (onRoster) onRoster(roster);
   let last = null;

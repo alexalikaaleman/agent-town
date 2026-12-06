@@ -37,6 +37,7 @@ function buildHash() {
   add(path.join(ROOT, "data", "bots.json"));
   add(path.join(ROOT, "data", "cabinets.json"));
   add(path.join(ROOT, "data", "art.json"));
+  add(path.join(ROOT, "data", "graves.json"));
   for (const a of artList()) add(path.join(ROOT, "art", a.file));
   return h.digest("hex").slice(0, 10);
 }
@@ -58,6 +59,8 @@ function build(out) {
     if (name.endsWith(".js")) copyFile(path.join(ROOT, "js", name), path.join(out, "js", name));
   }
   copyFile(path.join(ROOT, "data", "bots.json"), path.join(out, "data", "bots.json"));
+  const graves = path.join(ROOT, "data", "graves.json");
+  if (fs.existsSync(graves)) copyFile(graves, path.join(out, "data", "graves.json"));
   // Arcade cabinet list for the treasure vault (titles and grok.me game names only).
   const cabinets = path.join(ROOT, "data", "cabinets.json");
   if (fs.existsSync(cabinets)) copyFile(cabinets, path.join(out, "data", "cabinets.json"));
