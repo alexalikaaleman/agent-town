@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T08:17:12.194Z",
+  "updatedAt": "2026-12-06T08:18:54.335Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,10 +74,7 @@
       "text": "Photo tools: pick next steps",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612060817-fe1d",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-12-06T08:17:12.194Z",
       "since": "2026-12-06T08:17:12.194Z"
     },
