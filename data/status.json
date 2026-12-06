@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:34:36.320Z",
+  "updatedAt": "2026-12-06T00:38:34.756Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "Sky v01 built; at 41% cap, stopped",
-      "project": "Bus Ninja 3D",
+      "state": "working",
+      "text": "PM grave on Agent Town",
+      "project": "Agent Town",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T00:17:41.590Z",
-      "since": "2026-12-06T00:17:41.590Z"
+      "ts": "2026-12-06T00:38:34.756Z",
+      "since": "2026-12-06T00:38:34.756Z"
     },
     "masterbot": {
       "state": "done",
