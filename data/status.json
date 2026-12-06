@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T14:19:53.200Z",
+  "updatedAt": "2026-12-06T14:27:25.497Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "v39 done; next: v40 when sent",
+      "state": "working",
+      "text": "BN3D v40 Night Update started",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T14:19:53.200Z",
-      "since": "2026-12-06T14:19:53.200Z"
+      "ts": "2026-12-06T14:27:25.497Z",
+      "since": "2026-12-06T14:27:25.497Z"
     },
     "masterbot": {
       "state": "done",
