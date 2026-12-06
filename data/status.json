@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T10:02:57.174Z",
+  "updatedAt": "2026-12-06T11:44:52.560Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "Index files done; next: hand off to CAB",
+      "state": "working",
+      "text": "v38: 2 bugs + 10 businesses",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T09:14:47.743Z",
-      "since": "2026-12-06T09:14:47.743Z"
+      "ts": "2026-12-06T11:44:52.560Z",
+      "since": "2026-12-06T11:44:52.560Z"
     },
     "masterbot": {
       "state": "done",
