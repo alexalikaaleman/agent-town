@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T10:02:30.795Z",
+  "updatedAt": "2026-12-06T10:02:57.174Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,12 +71,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Photo index done; next: wait on GW",
+      "text": "Photo index done; idle, waiting on GW",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T10:02:30.795Z",
-      "since": "2026-12-06T10:02:30.795Z"
+      "ts": "2026-12-06T10:02:57.174Z",
+      "since": "2026-12-06T10:02:57.174Z"
     },
     "garage-sale-bot": {
       "state": "done",
