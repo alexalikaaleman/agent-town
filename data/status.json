@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T18:59:49.737Z",
+  "updatedAt": "2026-12-06T19:01:15.376Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,16 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Arcade cab art done; next: idle",
+      "state": "needs-alex",
+      "text": "Arcade art v01, waiting on pick",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-06T18:59:49.737Z",
-      "since": "2026-12-06T18:59:49.737Z"
+      "needs": {
+        "id": "n202612061901-bfd3",
+        "kind": "question"
+      },
+      "ts": "2026-12-06T19:01:15.376Z",
+      "since": "2026-12-06T19:01:15.376Z"
     },
     "garage-sale-bot": {
       "state": "done",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T12:10:57.445Z",
+  "updatedAt": "2026-12-06T19:01:15.376Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -3741,6 +3741,16 @@
       "ts": "2026-12-06T12:09:55.009Z",
       "handled": true,
       "handledAt": "2026-12-06T12:10:57.445Z"
+    },
+    {
+      "id": "n202612061901-bfd3",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Arcade art v01, waiting on pick",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-06T19:01:15.376Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
