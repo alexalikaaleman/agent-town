@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:40:15.573Z",
+  "updatedAt": "2026-12-06T09:40:57.276Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,12 +71,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Photo index NE done; next: SW quarter",
+      "text": "NE quarter done; next: SW after build",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T09:40:15.573Z",
-      "since": "2026-12-06T09:40:15.573Z"
+      "ts": "2026-12-06T09:40:57.276Z",
+      "since": "2026-12-06T09:40:57.276Z"
     },
     "garage-sale-bot": {
       "state": "done",
