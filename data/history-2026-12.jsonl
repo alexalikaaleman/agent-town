@@ -108,3 +108,4 @@
 {"ts":"2026-12-06T09:14:47.743Z","bot":"gitwriter-3d-bot","state":"done","text":"Index files done; next: hand off to CAB","project":"Bus Ninja 3D"}
 {"ts":"2026-12-06T09:15:14.176Z","bot":"concept-art-bot","state":"done","text":"327/328 refile done; next: idle","project":"Bus Ninja 3D"}
 {"ts":"2026-12-06T09:15:59.910Z","bot":"concept-art-bot","state":"working","text":"Photo index build","project":"Bus Ninja 3D"}
+{"ts":"2026-12-06T09:27:58.428Z","bot":"concept-art-bot","needId":"n202612060927-40a6","state":"needs-alex","text":"Index: split into quarters?","project":"Bus Ninja 3D","needs":"question"}
