@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T16:46:13.499Z",
+  "updatedAt": "2026-12-06T16:47:00.684Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,12 +71,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Camspot fix done; next: idle",
+      "text": "Cam spots done; idle, nothing queued",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T16:46:13.499Z",
-      "since": "2026-12-06T16:46:13.499Z"
+      "ts": "2026-12-06T16:47:00.684Z",
+      "since": "2026-12-06T16:47:00.684Z"
     },
     "garage-sale-bot": {
       "state": "done",
