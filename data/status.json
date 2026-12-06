@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:38:34.756Z",
+  "updatedAt": "2026-12-06T00:50:27.170Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "PM grave on Agent Town",
+      "state": "done",
+      "text": "Grave live; next: one building",
       "project": "Agent Town",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T00:38:34.756Z",
-      "since": "2026-12-06T00:38:34.756Z"
+      "ts": "2026-12-06T00:50:27.170Z",
+      "since": "2026-12-06T00:50:27.170Z"
     },
     "masterbot": {
       "state": "done",
