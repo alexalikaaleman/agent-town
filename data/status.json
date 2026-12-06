@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:04:14.685Z",
+  "updatedAt": "2026-12-06T09:05:38.389Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "v37 built; next: Alex loads, Pier Ave",
+      "state": "working",
+      "text": "Making whole-map index files",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T09:04:14.685Z",
-      "since": "2026-12-06T09:04:14.685Z"
+      "ts": "2026-12-06T09:05:38.389Z",
+      "since": "2026-12-06T09:05:38.389Z"
     },
     "masterbot": {
       "state": "done",
