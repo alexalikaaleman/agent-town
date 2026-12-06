@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:05:38.389Z",
+  "updatedAt": "2026-12-06T09:05:53.615Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Tools Q done; idle, nothing queued",
+      "state": "working",
+      "text": "v37 #327 #328 refile",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T08:19:02.386Z",
-      "since": "2026-12-06T08:19:02.386Z"
+      "ts": "2026-12-06T09:05:53.615Z",
+      "since": "2026-12-06T09:05:53.615Z"
     },
     "garage-sale-bot": {
       "state": "done",
