@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T20:21:01.968Z",
+  "updatedAt": "2026-12-06T20:27:12.911Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,16 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Arcade art v01, waiting on pick",
+      "state": "working",
+      "text": "Mortal Fighter 25 endings",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612061901-bfd3",
         "kind": "question"
       },
-      "ts": "2026-12-06T19:01:15.376Z",
-      "since": "2026-12-06T19:01:15.376Z"
+      "ts": "2026-12-06T20:27:12.911Z",
+      "since": "2026-12-06T20:27:12.911Z"
     },
     "garage-sale-bot": {
       "state": "done",
