@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T19:01:15.376Z",
+  "updatedAt": "2026-12-06T19:20:50.067Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,12 +17,12 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "Support email sent; idle, nothing queued",
+      "text": "Support said no; next: draft reply",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T00:34:36.320Z",
-      "since": "2026-12-06T00:34:36.320Z"
+      "ts": "2026-12-06T19:20:50.067Z",
+      "since": "2026-12-06T19:20:50.067Z"
     },
     "game-revision-logger": {
       "state": "done",
