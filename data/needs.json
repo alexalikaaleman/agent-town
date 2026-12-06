@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T12:09:55.009Z",
+  "updatedAt": "2026-12-06T12:10:57.445Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -3739,8 +3739,8 @@
       "text": "Run old-name photo search?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-06T12:09:55.009Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-06T12:10:57.445Z"
     }
   ]
 }
