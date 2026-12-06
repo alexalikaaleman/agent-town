@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T19:20:50.067Z",
+  "updatedAt": "2026-12-06T19:36:11.446Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "blocked",
-      "text": "Cam fix parked at meter 72.4%",
+      "state": "done",
+      "text": "v41 full shipped; idle, nothing queued",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T18:57:43.942Z",
-      "since": "2026-12-06T18:57:43.942Z"
+      "ts": "2026-12-06T19:36:11.446Z",
+      "since": "2026-12-06T19:36:11.446Z"
     },
     "masterbot": {
       "state": "done",
