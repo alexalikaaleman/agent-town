@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:50:33.954Z",
+  "updatedAt": "2026-12-06T00:14:30.571Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,12 +17,12 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "PM v0.5 drafts done; next: install",
-      "project": "Bus Ninja 3D",
+      "text": "PM bot backup done; idle, nothing queued",
+      "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-05T22:41:31.105Z",
-      "since": "2026-12-05T22:41:31.105Z"
+      "ts": "2026-12-06T00:14:30.571Z",
+      "since": "2026-12-06T00:14:30.571Z"
     },
     "game-revision-logger": {
       "state": "done",
