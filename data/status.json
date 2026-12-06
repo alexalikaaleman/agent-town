@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T18:32:18.130Z",
+  "updatedAt": "2026-12-06T18:48:40.758Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "v41 night fixes: clouds, windows",
+      "state": "done",
+      "text": "v41 shipped NOT READY; next: cam fix",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T18:32:18.130Z",
-      "since": "2026-12-06T18:32:18.130Z"
+      "ts": "2026-12-06T18:48:40.758Z",
+      "since": "2026-12-06T18:48:40.758Z"
     },
     "masterbot": {
       "state": "done",
