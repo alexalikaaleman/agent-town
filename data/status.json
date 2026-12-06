@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:17:41.590Z",
+  "updatedAt": "2026-12-06T00:24:55.175Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,16 @@
       "since": "2026-12-06T00:17:41.590Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "PM bot backup done; idle, nothing queued",
+      "state": "needs-alex",
+      "text": "GitWriter building helpers OK?",
       "project": null,
       "with": [],
-      "needs": null,
-      "ts": "2026-12-06T00:14:30.571Z",
-      "since": "2026-12-06T00:14:30.571Z"
+      "needs": {
+        "id": "n202612060024-8546",
+        "kind": "question"
+      },
+      "ts": "2026-12-06T00:24:55.175Z",
+      "since": "2026-12-06T00:24:55.175Z"
     },
     "game-revision-logger": {
       "state": "done",
