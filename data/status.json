@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T18:57:43.942Z",
+  "updatedAt": "2026-12-06T18:59:49.737Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Arcade cabinet art, 2 games",
+      "state": "done",
+      "text": "Arcade cab art done; next: idle",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-06T18:55:37.199Z",
-      "since": "2026-12-06T18:55:37.199Z"
+      "ts": "2026-12-06T18:59:49.737Z",
+      "since": "2026-12-06T18:59:49.737Z"
     },
     "garage-sale-bot": {
       "state": "done",
