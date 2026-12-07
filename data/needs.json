@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:35:41.642Z",
+  "updatedAt": "2026-12-07T11:37:35.869Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -3729,8 +3729,8 @@
       "text": "RUBBAH art pick",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-07T11:35:41.642Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-07T11:37:35.869Z"
     }
   ]
 }

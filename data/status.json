@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:35:41.642Z",
+  "updatedAt": "2026-12-07T11:37:35.869Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,10 +74,7 @@
       "text": "RUBBAH art pick",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612071135-23a7",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-12-07T11:35:41.642Z",
       "since": "2026-12-07T11:35:41.642Z"
     },
