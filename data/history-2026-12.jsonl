@@ -188,3 +188,4 @@
 {"ts":"2026-12-07T05:01:14.510Z","bot":"gitwriter-3d-bot","state":"working","text":"Checking live v41.4 publish","project":"Bus Ninja 3D"}
 {"ts":"2026-12-07T05:09:38.084Z","bot":"gitwriter-3d-bot","state":"done","text":"live check done; next: phone refresh","project":"Bus Ninja 3D"}
 {"ts":"2026-12-07T06:04:54.419Z","bot":"gitwriter-3d-bot","state":"working","text":"Building v41.5 phone crash fix","project":"Bus Ninja 3D"}
+{"ts":"2026-12-07T06:24:16.298Z","bot":"gitwriter-3d-bot","state":"done","text":"v41.5 built, not published; idle","project":"Bus Ninja 3D"}

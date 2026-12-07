@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T06:04:54.419Z",
+  "updatedAt": "2026-12-07T06:24:16.298Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "Building v41.5 phone crash fix",
+      "state": "done",
+      "text": "v41.5 built, not published; idle",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-07T06:04:54.419Z",
-      "since": "2026-12-07T06:04:54.419Z"
+      "ts": "2026-12-07T06:24:16.298Z",
+      "since": "2026-12-07T06:24:16.298Z"
     },
     "masterbot": {
       "state": "done",
