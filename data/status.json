@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:10:34.351Z",
+  "updatedAt": "2026-12-07T11:16:37.436Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,16 @@
       "since": "2026-11-28T06:05:16.879Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "RUBBAH cabinet art",
+      "state": "done",
+      "text": "RUBBAH art done; next: Alex picks",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612061901-bfd3",
         "kind": "question"
       },
-      "ts": "2026-12-07T11:10:34.351Z",
-      "since": "2026-12-07T11:10:34.351Z"
+      "ts": "2026-12-07T11:16:37.436Z",
+      "since": "2026-12-07T11:16:37.436Z"
     },
     "garage-sale-bot": {
       "state": "done",
