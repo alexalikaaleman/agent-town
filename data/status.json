@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:02:29.595Z",
+  "updatedAt": "2026-12-12T06:02:32.119Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -109,16 +109,16 @@
       "since": "2026-11-28T16:09:27.218Z"
     },
     "chief-of-staff": {
-      "state": "needs-alex",
-      "text": "Weekly usage going fast",
+      "state": "done",
+      "text": "Routines resumed; next: daily check",
       "project": null,
       "with": [],
       "needs": {
         "id": "n202611282025-122f",
         "kind": "urgent"
       },
-      "ts": "2026-11-28T20:25:33.634Z",
-      "since": "2026-11-28T20:25:33.634Z"
+      "ts": "2026-12-12T06:02:32.119Z",
+      "since": "2026-12-12T06:02:32.119Z"
     },
     "brainstorm-bot": {
       "state": "done",
