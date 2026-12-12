@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T20:38:59.988Z",
+  "updatedAt": "2026-12-12T20:39:26.466Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "All WTF kits done; idle, nothing queued",
+      "state": "working",
+      "text": "Packing Dragon Cave with gold hoard",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T20:38:59.988Z",
-      "since": "2026-12-12T20:38:59.988Z"
+      "ts": "2026-12-12T20:39:26.466Z",
+      "since": "2026-12-12T20:39:26.466Z"
     },
     "garage-sale-bot": {
       "state": "done",
