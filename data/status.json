@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T12:25:46.094Z",
+  "updatedAt": "2026-12-12T12:28:59.599Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "v45 arcade cabinet art (2 cabs)",
+      "state": "done",
+      "text": "Cave cabinet art done; next: Puzzle Gun",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T12:25:46.094Z",
-      "since": "2026-12-12T12:25:46.094Z"
+      "ts": "2026-12-12T12:28:59.599Z",
+      "since": "2026-12-12T12:28:59.599Z"
     },
     "garage-sale-bot": {
       "state": "done",
