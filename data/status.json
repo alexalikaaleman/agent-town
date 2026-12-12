@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T19:59:20.288Z",
+  "updatedAt": "2026-12-12T20:00:15.665Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Village 3D kit done; next: report back",
+      "state": "working",
+      "text": "Village 3D done; finishing Castle 3D",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T19:59:20.288Z",
-      "since": "2026-12-12T19:59:20.288Z"
+      "ts": "2026-12-12T20:00:15.665Z",
+      "since": "2026-12-12T20:00:15.665Z"
     },
     "garage-sale-bot": {
       "state": "done",
