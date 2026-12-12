@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T21:15:17.551Z",
+  "updatedAt": "2026-12-12T21:56:06.376Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Hawaiian island kit done; next: AT revi…",
+      "state": "working",
+      "text": "Cave Gun 2D top-down arcade sprites",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T21:07:48.950Z",
-      "since": "2026-12-12T21:07:48.950Z"
+      "ts": "2026-12-12T21:56:06.376Z",
+      "since": "2026-12-12T21:56:06.376Z"
     },
     "garage-sale-bot": {
       "state": "done",
