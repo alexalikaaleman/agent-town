@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T14:10:36.269Z",
+  "updatedAt": "2026-12-12T18:56:54.624Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Z_N1C s02 re-look done; next: idle",
+      "state": "working",
+      "text": "WTF Land concept art previews",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T12:50:50.861Z",
-      "since": "2026-12-12T12:50:50.861Z"
+      "ts": "2026-12-12T18:56:54.624Z",
+      "since": "2026-12-12T18:56:54.624Z"
     },
     "garage-sale-bot": {
       "state": "done",
