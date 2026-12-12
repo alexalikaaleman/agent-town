@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:02:25.403Z",
+  "updatedAt": "2026-12-12T06:02:29.595Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -43,13 +43,13 @@
       "since": "2026-11-28T09:09:31.085Z"
     },
     "cutscene-bot": {
-      "state": "blocked",
-      "text": "Paused by Alex until resume",
+      "state": "done",
+      "text": "Pause done; idle, nothing queued",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-29T10:32:51.107Z",
-      "since": "2026-11-29T10:32:51.107Z"
+      "ts": "2026-12-12T06:02:29.595Z",
+      "since": "2026-12-12T06:02:29.595Z"
     },
     "robotemplate": {
       "state": "done",
