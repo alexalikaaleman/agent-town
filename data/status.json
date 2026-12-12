@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:02:32.119Z",
+  "updatedAt": "2026-12-12T09:41:04.184Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "v41.5 built, not published; idle",
+      "state": "working",
+      "text": "RUBBAH fixes + frogs (7% cap)",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-07T06:24:16.298Z",
-      "since": "2026-12-07T06:24:16.298Z"
+      "ts": "2026-12-12T09:41:04.184Z",
+      "since": "2026-12-12T09:41:04.184Z"
     },
     "masterbot": {
       "state": "done",
