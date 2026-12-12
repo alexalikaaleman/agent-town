@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T21:10:16.795Z",
+  "updatedAt": "2026-12-12T21:15:17.551Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "NPC placeholders N01-N08 building",
+      "state": "done",
+      "text": "NPC previews N01-N08 done; next: Alex r…",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T21:10:16.795Z",
-      "since": "2026-12-12T21:10:16.795Z"
+      "ts": "2026-12-12T21:15:17.551Z",
+      "since": "2026-12-12T21:15:17.551Z"
     },
     "masterbot": {
       "state": "done",
