@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T20:48:15.260Z",
+  "updatedAt": "2026-12-12T20:51:08.777Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "T-pose sheets done; next: report to lead",
+      "state": "working",
+      "text": "Redo #08 medieval fisherman T-pose",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T20:48:15.260Z",
-      "since": "2026-12-12T20:48:15.260Z"
+      "ts": "2026-12-12T20:51:08.777Z",
+      "since": "2026-12-12T20:51:08.777Z"
     },
     "garage-sale-bot": {
       "state": "done",
