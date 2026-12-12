@@ -218,3 +218,4 @@
 {"ts":"2026-12-12T11:13:19.785Z","bot":"playtest-qa-bot","state":"done","text":"Nightly changelog done; idle, nothing q…"}
 {"ts":"2026-12-12T11:22:54.158Z","bot":"masterbot","state":"working","text":"Pausing 36 bots for the week"}
 {"ts":"2026-12-12T11:23:44.968Z","bot":"cutscene-bot","state":"blocked","text":"Paused by Alex until Dec 18"}
+{"ts":"2026-12-12T11:24:05.257Z","bot":"garage-sale-bot","state":"done","text":"Paused; next: resume Dec 18 reset"}
