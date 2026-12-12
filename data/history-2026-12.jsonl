@@ -205,3 +205,4 @@
 {"ts":"2026-12-12T06:02:06.060Z","bot":"masterbot","state":"done","text":"Resume done; idle, nothing queued"}
 {"ts":"2026-12-12T06:02:09.913Z","bot":"robo-helper-bot","state":"done","text":"Resumed; idle, waiting on Alex's picks"}
 {"ts":"2026-12-12T06:02:13.316Z","bot":"garage-sale-bot","state":"done","text":"Resume done; next: Sat 4am search"}
+{"ts":"2026-12-12T06:02:16.859Z","bot":"accounting-bot","state":"done","text":"Resumed; next: Sun receipt check-in"}
