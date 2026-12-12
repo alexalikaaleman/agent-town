@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T14:09:19.983Z",
+  "updatedAt": "2026-12-12T14:10:36.269Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,12 +17,12 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "30m check set; next: monitor overnight",
+      "text": "Overnight check off; idle until Dec 18",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T12:42:25.809Z",
-      "since": "2026-12-12T12:42:25.809Z"
+      "ts": "2026-12-12T14:10:36.269Z",
+      "since": "2026-12-12T14:10:36.269Z"
     },
     "game-revision-logger": {
       "state": "done",
