@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T12:28:59.599Z",
+  "updatedAt": "2026-12-12T12:29:29.476Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,12 +71,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Cave cabinet art done; next: Puzzle Gun",
+      "text": "Puzzle Gun art done; idle, nothing queu…",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T12:28:59.599Z",
-      "since": "2026-12-12T12:28:59.599Z"
+      "ts": "2026-12-12T12:29:29.476Z",
+      "since": "2026-12-12T12:29:29.476Z"
     },
     "garage-sale-bot": {
       "state": "done",
