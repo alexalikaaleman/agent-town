@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:01:11.562Z",
+  "updatedAt": "2026-12-12T06:01:36.556Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -274,13 +274,13 @@
       "since": "2026-11-22T05:11:01.178Z"
     },
     "help-bot": {
-      "state": "blocked",
-      "text": "Paused by Alex's stop order",
+      "state": "done",
+      "text": "Pause lifted; idle, nothing queued",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-29T10:32:24.657Z",
-      "since": "2026-11-29T10:32:24.657Z"
+      "ts": "2026-12-12T06:01:36.556Z",
+      "since": "2026-12-12T06:01:36.556Z"
     },
     "budget-bot": {
       "state": "blocked",
