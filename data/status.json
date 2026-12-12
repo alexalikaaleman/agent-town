@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T11:24:05.257Z",
+  "updatedAt": "2026-12-12T11:24:25.813Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-12T09:41:04.184Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Pausing 36 bots for the week",
+      "state": "done",
+      "text": "36 bots paused; next: Dec 18 resume",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T11:22:54.158Z",
-      "since": "2026-12-12T11:22:54.158Z"
+      "ts": "2026-12-12T11:24:25.813Z",
+      "since": "2026-12-12T11:24:25.813Z"
     },
     "game-revision-logger": {
       "state": "done",
