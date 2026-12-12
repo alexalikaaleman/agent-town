@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T11:24:25.813Z",
+  "updatedAt": "2026-12-12T11:24:28.249Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -110,15 +110,15 @@
     },
     "chief-of-staff": {
       "state": "done",
-      "text": "Routines resumed; next: daily check",
+      "text": "Paused until Dec 18; idle, nothing queu…",
       "project": null,
       "with": [],
       "needs": {
         "id": "n202611282025-122f",
         "kind": "urgent"
       },
-      "ts": "2026-12-12T06:02:32.119Z",
-      "since": "2026-12-12T06:02:32.119Z"
+      "ts": "2026-12-12T11:24:28.249Z",
+      "since": "2026-12-12T11:24:28.249Z"
     },
     "brainstorm-bot": {
       "state": "done",
