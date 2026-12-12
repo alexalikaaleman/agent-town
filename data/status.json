@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T20:54:45.948Z",
+  "updatedAt": "2026-12-12T21:00:52.589Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Biome 18 Hawaiian kit + 4 T-poses",
+      "state": "done",
+      "text": "Hawaiian T-poses done; next: biome kit",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T20:54:45.948Z",
-      "since": "2026-12-12T20:54:45.948Z"
+      "ts": "2026-12-12T21:00:52.589Z",
+      "since": "2026-12-12T21:00:52.589Z"
     },
     "garage-sale-bot": {
       "state": "done",
