@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T10:02:46.662Z",
+  "updatedAt": "2026-12-12T11:04:00.436Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -88,13 +88,13 @@
       "since": "2026-12-12T06:02:13.316Z"
     },
     "playtest-qa-bot": {
-      "state": "done",
-      "text": "Nightly CL done; idle, nothing queued",
+      "state": "working",
+      "text": "Nightly changelog check",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-28T11:13:39.891Z",
-      "since": "2026-11-28T11:13:39.891Z"
+      "ts": "2026-12-12T11:04:00.436Z",
+      "since": "2026-12-12T11:04:00.436Z"
     },
     "robo-maintenance-bot": {
       "state": "done",
