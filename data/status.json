@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T20:52:32.851Z",
+  "updatedAt": "2026-12-12T20:54:45.948Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Fisherman v2 done; next: send",
+      "state": "working",
+      "text": "Biome 18 Hawaiian kit + 4 T-poses",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T20:52:32.851Z",
-      "since": "2026-12-12T20:52:32.851Z"
+      "ts": "2026-12-12T20:54:45.948Z",
+      "since": "2026-12-12T20:54:45.948Z"
     },
     "garage-sale-bot": {
       "state": "done",
