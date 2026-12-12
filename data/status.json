@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:01:29.665Z",
+  "updatedAt": "2026-12-12T22:03:10.369Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "Puzzle Gun controls rework",
+      "state": "done",
+      "text": "Puzzle Gun rework done; next: v45 r3",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T21:56:43.788Z",
-      "since": "2026-12-12T21:56:43.788Z"
+      "ts": "2026-12-12T22:03:10.369Z",
+      "since": "2026-12-12T22:03:10.369Z"
     },
     "masterbot": {
       "state": "done",
