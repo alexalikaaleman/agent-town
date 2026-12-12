@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T20:15:26.872Z",
+  "updatedAt": "2026-12-12T20:18:58.926Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,12 +71,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Pirate Port kit done; next: report back",
+      "text": "Castle 3D kit done; next: report to lead",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T20:15:26.872Z",
-      "since": "2026-12-12T20:15:26.872Z"
+      "ts": "2026-12-12T20:18:58.926Z",
+      "since": "2026-12-12T20:18:58.926Z"
     },
     "garage-sale-bot": {
       "state": "done",
