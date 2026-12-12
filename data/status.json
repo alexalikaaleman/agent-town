@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T19:06:17.800Z",
+  "updatedAt": "2026-12-12T19:09:06.626Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "WTF Land batch 2 (6 biomes)",
+      "state": "done",
+      "text": "WTF Land batch 2 done; next: GW",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T19:06:17.800Z",
-      "since": "2026-12-12T19:06:17.800Z"
+      "ts": "2026-12-12T19:09:06.626Z",
+      "since": "2026-12-12T19:09:06.626Z"
     },
     "garage-sale-bot": {
       "state": "done",
