@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:37:35.869Z",
+  "updatedAt": "2026-12-12T06:02:25.403Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -153,106 +153,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611082026-2ac6",
-      "bot": "accounting-bot",
-      "kind": "question",
-      "text": "Weekly check-in; need businesses",
-      "project": "Accounting",
-      "ts": "2026-11-08T20:26:17.049Z",
-      "handled": true,
-      "handledAt": "2026-11-08T20:27:41.545Z"
-    },
-    {
-      "id": "n202611082211-af2e",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Clarify website video reference",
-      "project": null,
-      "ts": "2026-11-08T22:11:57.150Z",
-      "handled": true,
-      "handledAt": "2026-11-08T22:12:26.288Z"
-    },
-    {
-      "id": "n202611082233-db0b",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Bot permission protocol set; awaiting",
-      "project": null,
-      "ts": "2026-11-08T22:33:31.447Z",
-      "handled": true,
-      "handledAt": "2026-11-08T22:46:05.709Z"
-    },
-    {
-      "id": "n202611082236-4d7b",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Site art ready; OK to save to Drive?",
-      "project": "Alika TreeD site",
-      "ts": "2026-11-08T22:36:51.842Z",
-      "handled": true,
-      "handledAt": "2026-11-08T22:37:35.385Z"
-    },
-    {
-      "id": "n202611090023-4bb7",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Resume after usage checkpoint",
-      "project": null,
-      "ts": "2026-11-09T00:23:12.349Z",
-      "handled": true,
-      "handledAt": "2026-11-09T00:24:34.334Z"
-    },
-    {
-      "id": "n202611090042-6a18",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Build bot text formatting approval",
-      "project": null,
-      "ts": "2026-11-09T00:42:28.575Z",
-      "handled": true,
-      "handledAt": "2026-11-09T00:46:26.120Z"
-    },
-    {
-      "id": "n202611090046-698b",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Banner art budget decision",
-      "project": "Alika TreeD Website",
-      "ts": "2026-11-09T00:46:35.904Z",
-      "handled": true,
-      "handledAt": "2026-11-09T00:57:48.047Z"
-    },
-    {
-      "id": "n202611090058-b030",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Banner publication approval",
-      "project": null,
-      "ts": "2026-11-09T00:58:15.509Z",
-      "handled": true,
-      "handledAt": "2026-11-09T01:00:02.095Z"
-    },
-    {
-      "id": "n202611090112-b65e",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Banner upload computer update",
-      "project": null,
-      "ts": "2026-11-09T01:12:37.013Z",
-      "handled": true,
-      "handledAt": "2026-11-09T01:25:51.918Z"
-    },
-    {
-      "id": "n202611090248-0fca",
-      "bot": "release-marketing-bot",
-      "kind": "question",
-      "text": "Approve site review list",
-      "project": "Alika TreeD",
-      "ts": "2026-11-09T02:48:29.312Z",
-      "handled": true,
-      "handledAt": "2026-11-09T04:09:24.404Z"
-    },
-    {
       "id": "n202611090405-9975",
       "bot": "robo-helper-bot",
       "kind": "question",
@@ -261,36 +161,6 @@
       "ts": "2026-11-09T04:05:03.313Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611090409-1e8a",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Confirm site improvements scope",
-      "project": null,
-      "ts": "2026-11-09T04:09:55.245Z",
-      "handled": true,
-      "handledAt": "2026-11-09T04:12:22.284Z"
-    },
-    {
-      "id": "n202611090410-0166",
-      "bot": "release-marketing-bot",
-      "kind": "question",
-      "text": "Site build questions",
-      "project": "Alika TreeD",
-      "ts": "2026-11-09T04:10:32.964Z",
-      "handled": true,
-      "handledAt": "2026-11-09T04:10:50.090Z"
-    },
-    {
-      "id": "n202611090814-ad92",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Turn on Cloudflare storage",
-      "project": null,
-      "ts": "2026-11-09T08:14:16.001Z",
-      "handled": true,
-      "handledAt": "2026-11-09T08:21:47.759Z"
     },
     {
       "id": "n202611091806-815a",
@@ -303,26 +173,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611091811-f677",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Item 6 preview budget",
-      "project": null,
-      "ts": "2026-11-09T18:11:47.933Z",
-      "handled": true,
-      "handledAt": "2026-11-09T21:22:42.804Z"
-    },
-    {
-      "id": "n202611091812-5eda",
-      "bot": "release-marketing-bot",
-      "kind": "question",
-      "text": "SEO preview budget and favicon",
-      "project": "Alika TreeD",
-      "ts": "2026-11-09T18:12:33.743Z",
-      "handled": true,
-      "handledAt": "2026-11-09T21:22:34.394Z"
-    },
-    {
       "id": "n202611091817-5a5d",
       "bot": "masterbot",
       "kind": "question",
@@ -333,16 +183,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611092133-4f9a",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Item 6 preview: publish?",
-      "project": null,
-      "ts": "2026-11-09T21:33:18.068Z",
-      "handled": true,
-      "handledAt": "2026-11-11T02:38:14.340Z"
-    },
-    {
       "id": "n202611100136-cc6a",
       "bot": "masterbot",
       "kind": "question",
@@ -351,26 +191,6 @@
       "ts": "2026-11-10T01:36:44.657Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611100519-0982",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "OK to send dragon status?",
-      "project": null,
-      "ts": "2026-11-10T05:19:26.132Z",
-      "handled": true,
-      "handledAt": "2026-11-10T05:51:26.895Z"
-    },
-    {
-      "id": "n202611100951-a3dd",
-      "bot": "cutscene-bot",
-      "kind": "question",
-      "text": "3D teaser storyboard OK?",
-      "project": "Dragon revamp",
-      "ts": "2026-11-10T09:51:56.737Z",
-      "handled": true,
-      "handledAt": "2026-11-10T10:02:55.569Z"
     },
     {
       "id": "n202611101818-ab7d",
@@ -393,106 +213,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611110523-f688",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Dragon cutscene v05 fix list",
-      "project": "Dragon game",
-      "ts": "2026-11-11T05:23:24.984Z",
-      "handled": true,
-      "handledAt": "2026-11-11T05:25:44.275Z"
-    },
-    {
-      "id": "n202611110830-52f2",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Name changes preview: publish?",
-      "project": null,
-      "ts": "2026-11-11T08:30:29.877Z",
-      "handled": true,
-      "handledAt": "2026-11-11T08:32:08.346Z"
-    },
-    {
-      "id": "n202611110833-4848",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Etsy shop link",
-      "project": null,
-      "ts": "2026-11-11T08:33:21.700Z",
-      "handled": true,
-      "handledAt": "2026-11-11T08:36:12.289Z"
-    },
-    {
-      "id": "n202611110842-dff3",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Rev25 preview ready for review",
-      "project": null,
-      "ts": "2026-11-11T08:42:33.189Z",
-      "handled": true,
-      "handledAt": "2026-11-11T08:43:00.846Z"
-    },
-    {
-      "id": "n202611110843-a0d6",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Rev25 yes; link",
-      "project": null,
-      "ts": "2026-11-11T08:43:05.046Z",
-      "handled": true,
-      "handledAt": "2026-11-11T08:44:56.761Z"
-    },
-    {
-      "id": "n202611110846-f358",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Placeholders preview: go live?",
-      "project": null,
-      "ts": "2026-11-11T08:46:27.260Z",
-      "handled": true,
-      "handledAt": "2026-11-11T08:51:55.579Z"
-    },
-    {
-      "id": "n202611110905-acce",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Set studio log password",
-      "project": "alikatreed",
-      "ts": "2026-11-11T09:05:06.597Z",
-      "handled": true,
-      "handledAt": "2026-11-11T09:06:47.671Z"
-    },
-    {
-      "id": "n202611110907-2321",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Music section: approve in chat",
-      "project": "alikatreed",
-      "ts": "2026-11-11T09:07:20.655Z",
-      "handled": true,
-      "handledAt": "2026-11-11T09:26:47.018Z"
-    },
-    {
-      "id": "n202611110910-0f2c",
-      "bot": "game-design-document-bot",
-      "kind": "question",
-      "text": "OK to send game list to Website Bot?",
-      "project": null,
-      "ts": "2026-11-11T09:10:25.697Z",
-      "handled": true,
-      "handledAt": "2026-11-11T10:38:48.196Z"
-    },
-    {
-      "id": "n202611110918-a872",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Publish?",
-      "project": "alikatreed",
-      "ts": "2026-11-11T09:18:34.111Z",
-      "handled": true,
-      "handledAt": "2026-11-11T09:20:39.092Z"
-    },
-    {
       "id": "n202611110923-0954",
       "bot": "website-builder-bot",
       "kind": "question",
@@ -503,76 +223,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611110939-91fd",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Delete old guide copies?",
-      "project": "alikatreed",
-      "ts": "2026-11-11T09:39:52.174Z",
-      "handled": true,
-      "handledAt": "2026-11-11T09:40:57.489Z"
-    },
-    {
-      "id": "n202611111039-0667",
-      "bot": "game-design-document-bot",
-      "kind": "question",
-      "text": "Add more games to website?",
-      "project": null,
-      "ts": "2026-11-11T10:39:29.501Z",
-      "handled": true,
-      "handledAt": "2026-11-11T10:44:46.041Z"
-    },
-    {
-      "id": "n202611111050-de96",
-      "bot": "game-design-document-bot",
-      "kind": "question",
-      "text": "Ask GitWriter for game links?",
-      "project": null,
-      "ts": "2026-11-11T10:50:34.930Z",
-      "handled": true,
-      "handledAt": "2026-11-11T10:51:30.552Z"
-    },
-    {
-      "id": "n202611111102-9a90",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Site update ready to go live",
-      "project": "alikatreed",
-      "ts": "2026-11-11T11:02:52.922Z",
-      "handled": true,
-      "handledAt": "2026-11-11T11:04:45.447Z"
-    },
-    {
-      "id": "n202611111118-1035",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Menu and page fixes ready to go live",
-      "project": "alikatreed",
-      "ts": "2026-11-11T11:18:30.508Z",
-      "handled": true,
-      "handledAt": "2026-11-11T11:22:02.752Z"
-    },
-    {
-      "id": "n202611111158-3cb9",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Music upload method",
-      "project": "alikatreed",
-      "ts": "2026-11-11T11:58:25.459Z",
-      "handled": true,
-      "handledAt": "2026-11-11T12:00:22.164Z"
-    },
-    {
-      "id": "n202611111959-8b30",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Dragon video test paste ready",
-      "project": "Dragon game",
-      "ts": "2026-11-11T19:59:23.963Z",
-      "handled": true,
-      "handledAt": "2026-11-11T20:19:43.376Z"
-    },
-    {
       "id": "n202611112136-ea46",
       "bot": "robotemplate",
       "kind": "question",
@@ -581,26 +231,6 @@
       "ts": "2026-11-11T21:36:13.365Z",
       "handled": true,
       "handledAt": "2026-11-13T03:44:34.505Z"
-    },
-    {
-      "id": "n202611112312-a494",
-      "bot": "larry-h-robot",
-      "kind": "question",
-      "text": "VD letter blanks",
-      "project": null,
-      "ts": "2026-11-11T23:12:05.793Z",
-      "handled": true,
-      "handledAt": "2026-11-11T23:14:59.788Z"
-    },
-    {
-      "id": "n202611120038-7bdb",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Phone call request: OK exception?",
-      "project": null,
-      "ts": "2026-11-12T00:38:15.687Z",
-      "handled": true,
-      "handledAt": "2026-11-12T00:41:14.972Z"
     },
     {
       "id": "n202611121044-5ceb",
@@ -3731,6 +3361,16 @@
       "ts": "2026-12-07T11:35:41.642Z",
       "handled": true,
       "handledAt": "2026-12-07T11:37:35.869Z"
+    },
+    {
+      "id": "n202612120602-096d",
+      "bot": "hustle-bot",
+      "kind": "question",
+      "text": "Resume income strategy routine?",
+      "project": null,
+      "ts": "2026-12-12T06:02:25.403Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
