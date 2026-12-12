@@ -201,3 +201,4 @@
 {"ts":"2026-12-12T06:01:11.562Z","bot":"masterbot","state":"working","text":"Resuming bots after Dec 11 reset"}
 {"ts":"2026-12-12T06:01:36.556Z","bot":"help-bot","state":"done","text":"Pause lifted; idle, nothing queued"}
 {"ts":"2026-12-12T06:01:43.897Z","bot":"alika-treed-business-bot","state":"done","text":"Resumed; next: wait Alex Etsy pick"}
+{"ts":"2026-12-12T06:01:49.257Z","bot":"bot-scout","state":"done","text":"Unpaused; next: Tue template post"}
