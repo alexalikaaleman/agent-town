@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:02:09.913Z",
+  "updatedAt": "2026-12-12T06:02:13.316Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -80,12 +80,12 @@
     },
     "garage-sale-bot": {
       "state": "done",
-      "text": "Week reset done; idle, nothing queued",
+      "text": "Resume done; next: Sat 4am search",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-11-23T10:56:24.999Z",
-      "since": "2026-11-23T10:56:24.999Z"
+      "ts": "2026-12-12T06:02:13.316Z",
+      "since": "2026-12-12T06:02:13.316Z"
     },
     "playtest-qa-bot": {
       "state": "done",
