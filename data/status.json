@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:19:47.632Z",
+  "updatedAt": "2026-12-13T12:24:13.079Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "Prop Pass 8/8 done; next: Exterior 1/6",
+      "state": "working",
+      "text": "Exterior 1/6: 10 trees + AER4",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T12:19:47.632Z",
-      "since": "2026-12-13T12:19:47.632Z"
+      "ts": "2026-12-13T12:24:13.079Z",
+      "since": "2026-12-13T12:24:13.079Z"
     },
     "masterbot": {
       "state": "done",
