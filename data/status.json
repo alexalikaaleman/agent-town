@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T19:26:45.124Z",
+  "updatedAt": "2026-12-13T20:40:48.444Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "v47 round 1 critique written",
+      "state": "done",
+      "text": "R3 map critique done; next: relay to GW",
       "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T19:26:45.124Z",
-      "since": "2026-12-13T18:32:35.949Z"
+      "ts": "2026-12-13T20:40:48.444Z",
+      "since": "2026-12-13T20:40:48.444Z"
     },
     "garage-sale-bot": {
       "state": "done",
