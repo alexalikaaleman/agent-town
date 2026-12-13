@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T04:35:10.132Z",
+  "updatedAt": "2026-12-13T04:36:40.185Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "P3 gateways done; next: Pass 2 critique",
+      "state": "working",
+      "text": "Direct WTF Pass 3 art & placement",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T03:34:08.512Z",
-      "since": "2026-12-13T03:34:08.512Z"
+      "ts": "2026-12-13T04:36:40.185Z",
+      "since": "2026-12-13T04:36:40.185Z"
     },
     "garage-sale-bot": {
       "state": "done",
