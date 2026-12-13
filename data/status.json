@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:58:57.850Z",
+  "updatedAt": "2026-12-13T12:59:28.044Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Ext Polish P3/6 critique",
+      "state": "done",
+      "text": "Ext Polish P3/6 done; next: P4/6",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T12:58:57.850Z",
-      "since": "2026-12-13T12:58:57.850Z"
+      "ts": "2026-12-13T12:59:28.044Z",
+      "since": "2026-12-13T12:59:28.044Z"
     },
     "garage-sale-bot": {
       "state": "done",
