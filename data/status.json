@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T08:15:05.127Z",
+  "updatedAt": "2026-12-13T08:39:01.198Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "Pass6 sheets done; next: Pass 7",
+      "state": "working",
+      "text": "splitting 5-pile treasure GLB",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T08:12:11.900Z",
-      "since": "2026-12-13T08:12:11.900Z"
+      "ts": "2026-12-13T08:39:01.198Z",
+      "since": "2026-12-13T08:39:01.198Z"
     },
     "masterbot": {
       "state": "done",
