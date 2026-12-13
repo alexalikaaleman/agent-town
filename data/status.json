@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T22:04:11.507Z",
+  "updatedAt": "2026-12-13T22:05:10.381Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "R5 critique done; next: await round 6",
+      "state": "working",
+      "text": "Watching for round 6 WTF shots",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T22:04:11.507Z",
-      "since": "2026-12-13T22:04:11.507Z"
+      "ts": "2026-12-13T22:05:10.381Z",
+      "since": "2026-12-13T22:05:10.381Z"
     },
     "garage-sale-bot": {
       "state": "done",
