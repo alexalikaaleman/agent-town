@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T20:41:25.841Z",
+  "updatedAt": "2026-12-13T21:10:12.761Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,11 +71,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Watching for round 4 shots",
+      "text": "Waiting on round 4 shots",
       "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T20:41:25.841Z",
+      "ts": "2026-12-13T21:10:12.761Z",
       "since": "2026-12-13T20:41:25.841Z"
     },
     "garage-sale-bot": {
