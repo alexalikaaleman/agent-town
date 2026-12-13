@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T10:13:21.018Z",
+  "updatedAt": "2026-12-13T10:27:01.005Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -8,11 +8,11 @@
   "bots": {
     "gitwriter-3d-bot": {
       "state": "working",
-      "text": "Prop Pass 1/5: rock fix + 12 kits",
+      "text": "extra FBX trees: convert to GLB",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T10:13:21.018Z",
+      "ts": "2026-12-13T10:27:01.005Z",
       "since": "2026-12-13T10:13:21.018Z"
     },
     "masterbot": {
