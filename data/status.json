@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T02:37:14.897Z",
+  "updatedAt": "2026-12-13T02:52:40.638Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Build WTF P1 terracing & anchor kits",
+      "state": "done",
+      "text": "P1 kits done; next: Pass 1 critique",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T02:37:10.820Z",
-      "since": "2026-12-13T02:37:10.820Z"
+      "ts": "2026-12-13T02:52:40.638Z",
+      "since": "2026-12-13T02:52:40.638Z"
     },
     "garage-sale-bot": {
       "state": "done",
