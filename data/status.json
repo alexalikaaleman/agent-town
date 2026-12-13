@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:45:26.107Z",
+  "updatedAt": "2026-12-13T09:46:54.637Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "3 biome prop v2 sheets",
+      "state": "done",
+      "text": "3 v2 prop refs done; next: Pass 10",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T09:45:26.107Z",
-      "since": "2026-12-13T09:45:26.107Z"
+      "ts": "2026-12-13T09:46:54.637Z",
+      "since": "2026-12-13T09:46:54.637Z"
     },
     "garage-sale-bot": {
       "state": "done",
