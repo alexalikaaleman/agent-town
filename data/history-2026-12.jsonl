@@ -290,3 +290,4 @@
 {"ts":"2026-12-13T03:23:53.744Z","bot":"concept-art-bot","state":"working","text":"Build P3 gateway & vignette kit","project":"Bus Ninja 3D"}
 {"ts":"2026-12-13T03:29:09.513Z","bot":"gitwriter-3d-bot","state":"working","text":"Pass 2: fixes, groves, P1 kits, 28","project":"Bus Ninja 3D"}
 {"ts":"2026-12-13T03:34:08.512Z","bot":"concept-art-bot","state":"done","text":"P3 gateways done; next: Pass 2 critique","project":"Bus Ninja 3D"}
+{"ts":"2026-12-13T03:50:43.102Z","bot":"gitwriter-3d-bot","state":"done","text":"Pass 2 partial; next: fix merge+rerun","project":"Bus Ninja 3D"}
