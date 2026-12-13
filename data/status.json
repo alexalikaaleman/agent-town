@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T11:42:18.154Z",
+  "updatedAt": "2026-12-13T11:44:10.179Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,12 +71,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Prop Pass 4/8 critique done; next: P5",
+      "text": "Prop Pass 5/8 critique done; next: P6",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T11:31:00.490Z",
-      "since": "2026-12-13T11:31:00.490Z"
+      "ts": "2026-12-13T11:44:10.179Z",
+      "since": "2026-12-13T11:44:10.179Z"
     },
     "garage-sale-bot": {
       "state": "done",
