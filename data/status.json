@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T08:10:17.989Z",
+  "updatedAt": "2026-12-13T08:11:03.028Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Redoing Dragon's Lair cavern concept",
+      "state": "done",
+      "text": "Dragon cave v02 done; next: Pass 7",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T08:10:17.989Z",
-      "since": "2026-12-13T08:10:17.989Z"
+      "ts": "2026-12-13T08:11:03.028Z",
+      "since": "2026-12-13T08:11:03.028Z"
     },
     "garage-sale-bot": {
       "state": "done",
