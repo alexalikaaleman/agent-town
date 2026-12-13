@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:32:43.789Z",
+  "updatedAt": "2026-12-13T12:34:10.279Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Prop Pass 7/8 critique done; next: P8",
+      "state": "working",
+      "text": "Ext Polish Pass 1/6 critique",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T12:09:30.132Z",
-      "since": "2026-12-13T12:09:30.132Z"
+      "ts": "2026-12-13T12:34:10.279Z",
+      "since": "2026-12-13T12:34:10.279Z"
     },
     "garage-sale-bot": {
       "state": "done",
