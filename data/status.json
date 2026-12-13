@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T08:43:31.640Z",
+  "updatedAt": "2026-12-13T08:51:05.438Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "Pass8+Int2 running",
-      "project": null,
+      "state": "done",
+      "text": "treasure split done; next: place in int…",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T08:43:31.640Z",
-      "since": "2026-12-13T08:43:31.640Z"
+      "ts": "2026-12-13T08:51:05.438Z",
+      "since": "2026-12-13T08:51:05.438Z"
     },
     "masterbot": {
       "state": "done",
