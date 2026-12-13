@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T17:25:12.528Z",
+  "updatedAt": "2026-12-13T17:33:18.557Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -97,16 +97,16 @@
       "since": "2026-12-12T11:13:19.785Z"
     },
     "robo-maintenance-bot": {
-      "state": "done",
-      "text": "Daily sweep done; idle, nothing queued",
+      "state": "working",
+      "text": "Disk space audit",
       "project": null,
       "with": [],
       "needs": {
         "id": "n202611070624-3c1e",
         "kind": "question"
       },
-      "ts": "2026-11-28T16:09:27.218Z",
-      "since": "2026-11-28T16:09:27.218Z"
+      "ts": "2026-12-13T17:33:18.557Z",
+      "since": "2026-12-13T17:33:18.557Z"
     },
     "chief-of-staff": {
       "state": "done",
