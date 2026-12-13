@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T02:37:10.820Z",
+  "updatedAt": "2026-12-13T02:37:14.897Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "Pass 0 blueprint done; next: CAB/Alex s…",
+      "state": "working",
+      "text": "Pass 1: terrain, shaders & 28 shots",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T02:16:46.283Z",
-      "since": "2026-12-13T02:16:46.283Z"
+      "ts": "2026-12-13T02:37:14.897Z",
+      "since": "2026-12-13T02:37:14.897Z"
     },
     "masterbot": {
       "state": "done",
