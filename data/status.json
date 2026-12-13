@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T10:55:23.551Z",
+  "updatedAt": "2026-12-13T10:57:29.983Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "done",
-      "text": "Prop Pass 2/5 done; next: CAB critique",
+      "state": "working",
+      "text": "Prop Pass 3/8: dioramas, 1 render",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T10:53:11.953Z",
-      "since": "2026-12-13T10:53:11.953Z"
+      "ts": "2026-12-13T10:57:29.983Z",
+      "since": "2026-12-13T10:57:29.983Z"
     },
     "masterbot": {
       "state": "done",
