@@ -292,3 +292,4 @@
 {"ts":"2026-12-13T03:34:08.512Z","bot":"concept-art-bot","state":"done","text":"P3 gateways done; next: Pass 2 critique","project":"Bus Ninja 3D"}
 {"ts":"2026-12-13T03:50:43.102Z","bot":"gitwriter-3d-bot","state":"done","text":"Pass 2 partial; next: fix merge+rerun","project":"Bus Ninja 3D"}
 {"ts":"2026-12-13T04:02:16.681Z","bot":"gitwriter-3d-bot","state":"working","text":"Pass 2 rebake + draw-call fix","project":"Bus Ninja 3D"}
+{"ts":"2026-12-13T04:35:10.132Z","bot":"gitwriter-3d-bot","state":"working","text":"Pass 2 capture 18/28; draw calls over","project":"Bus Ninja 3D"}
