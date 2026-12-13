@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T03:08:08.824Z",
+  "updatedAt": "2026-12-13T03:22:58.384Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pass 1 critique & P2 harbor kit",
+      "state": "done",
+      "text": "P2 harbor kit done; next: Pass 1 critiq…",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T03:08:08.824Z",
-      "since": "2026-12-13T03:08:08.824Z"
+      "ts": "2026-12-13T03:22:58.384Z",
+      "since": "2026-12-13T03:22:58.384Z"
     },
     "garage-sale-bot": {
       "state": "done",
