@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T17:39:15.808Z",
+  "updatedAt": "2026-12-13T18:12:53.163Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
   },
   "bots": {
     "gitwriter-3d-bot": {
-      "state": "working",
-      "text": "v47: load, density, BBQ entry",
+      "state": "blocked",
+      "text": "v47 held: far-zone freeze unfixed",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-13T17:25:12.528Z",
-      "since": "2026-12-13T17:25:12.528Z"
+      "ts": "2026-12-13T18:12:53.163Z",
+      "since": "2026-12-13T18:12:53.163Z"
     },
     "masterbot": {
       "state": "done",
