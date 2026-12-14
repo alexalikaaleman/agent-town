@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T21:27:53.857Z",
+  "updatedAt": "2026-12-14T22:06:31.049Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-13T18:58:29.072Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "GW no-skip rule added; idle",
-      "project": null,
+      "state": "working",
+      "text": "GitWriter no-withhold rule",
+      "project": "GitWriter",
       "with": [],
       "needs": null,
-      "ts": "2026-12-14T08:57:36.304Z",
-      "since": "2026-12-14T08:57:36.304Z"
+      "ts": "2026-12-14T22:06:31.049Z",
+      "since": "2026-12-14T22:06:31.049Z"
     },
     "game-revision-logger": {
       "state": "done",
