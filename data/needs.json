@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:02:25.403Z",
+  "updatedAt": "2026-12-14T17:24:59.585Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -223,86 +223,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611112136-ea46",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Dragon plan check: 2 fixes to OK",
-      "project": "Dragon game",
-      "ts": "2026-11-11T21:36:13.365Z",
-      "handled": true,
-      "handledAt": "2026-11-13T03:44:34.505Z"
-    },
-    {
-      "id": "n202611121044-5ceb",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "OK to upload 3 MIDI tracks?",
-      "project": "alikatreed",
-      "ts": "2026-11-12T10:44:04.733Z",
-      "handled": true,
-      "handledAt": "2026-11-12T10:44:57.386Z"
-    },
-    {
-      "id": "n202611121130-9119",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "OK to build questionnaire form?",
-      "project": "alikatreed",
-      "ts": "2026-11-12T11:30:10.666Z",
-      "handled": true,
-      "handledAt": "2026-11-12T11:31:21.016Z"
-    },
-    {
-      "id": "n202611121136-2fcc",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Trash old checklist copy?",
-      "project": "alikatreed",
-      "ts": "2026-11-12T11:36:29.460Z",
-      "handled": true,
-      "handledAt": "2026-11-12T11:44:20.741Z"
-    },
-    {
-      "id": "n202611121144-13fc",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Trash updated checklist copy?",
-      "project": "alikatreed",
-      "ts": "2026-11-12T11:44:50.047Z",
-      "handled": true,
-      "handledAt": "2026-11-12T12:11:28.816Z"
-    },
-    {
-      "id": "n202611121147-2365",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Trash older Sabrina copy?",
-      "project": "alikatreed",
-      "ts": "2026-11-12T11:47:18.565Z",
-      "handled": true,
-      "handledAt": "2026-11-12T12:11:53.310Z"
-    },
-    {
-      "id": "n202611121210-b03e",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Checklist cleanup OK?",
-      "project": "alikatreed",
-      "ts": "2026-11-12T12:10:00.763Z",
-      "handled": true,
-      "handledAt": "2026-11-12T12:11:23.142Z"
-    },
-    {
-      "id": "n202611121212-91be",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Checklist: OK to trash old copy?",
-      "project": "alikatreed",
-      "ts": "2026-11-12T12:12:47.456Z",
-      "handled": true,
-      "handledAt": "2026-11-12T12:13:54.617Z"
-    },
-    {
       "id": "n202611121220-7314",
       "bot": "website-builder-bot",
       "kind": "question",
@@ -313,26 +233,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611121252-a9bb",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Website bot voice rule OK?",
-      "project": null,
-      "ts": "2026-11-12T12:52:19.242Z",
-      "handled": true,
-      "handledAt": "2026-11-12T12:53:25.978Z"
-    },
-    {
-      "id": "n202611121252-6dfe",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK Website Bot no-interrupt rule?",
-      "project": null,
-      "ts": "2026-11-12T12:52:36.215Z",
-      "handled": true,
-      "handledAt": "2026-11-12T12:53:44.629Z"
-    },
-    {
       "id": "n202611121814-2a8c",
       "bot": "playtest-qa-bot",
       "kind": "question",
@@ -341,36 +241,6 @@
       "ts": "2026-11-12T18:14:12.707Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611130504-6d1e",
-      "bot": "game-design-document-bot",
-      "kind": "question",
-      "text": "OK RoboTemplate dragon sync?",
-      "project": "Dragon",
-      "ts": "2026-11-13T05:04:48.860Z",
-      "handled": true,
-      "handledAt": "2026-11-13T05:05:13.707Z"
-    },
-    {
-      "id": "n202611130504-07d9",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Dragon art swap choice",
-      "project": "Dragon game",
-      "ts": "2026-11-13T05:04:55.726Z",
-      "handled": true,
-      "handledAt": "2026-11-13T05:07:53.558Z"
-    },
-    {
-      "id": "n202611130508-5196",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "OK tonight's push plan",
-      "project": "Dragon game",
-      "ts": "2026-11-13T05:08:01.786Z",
-      "handled": true,
-      "handledAt": "2026-11-13T05:21:13.419Z"
     },
     {
       "id": "n202611130521-e3f6",
@@ -393,16 +263,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611130536-0f89",
-      "bot": "game-design-document-bot",
-      "kind": "question",
-      "text": "OK dragon mode rename rows?",
-      "project": "Dragon",
-      "ts": "2026-11-13T05:36:09.090Z",
-      "handled": true,
-      "handledAt": "2026-11-13T05:46:07.237Z"
-    },
-    {
       "id": "n202611132024-1ff1",
       "bot": "hustle-bot",
       "kind": "question",
@@ -411,116 +271,6 @@
       "ts": "2026-11-13T20:24:42.843Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611132113-456a",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Dragon start: go?",
-      "project": "Dragon game",
-      "ts": "2026-11-13T21:13:35.803Z",
-      "handled": true,
-      "handledAt": "2026-11-13T21:14:25.418Z"
-    },
-    {
-      "id": "n202611132116-e894",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Dragon P2: go for bots?",
-      "project": "Dragon game",
-      "ts": "2026-11-13T21:16:25.740Z",
-      "handled": true,
-      "handledAt": "2026-11-13T21:34:59.485Z"
-    },
-    {
-      "id": "n202611132135-d014",
-      "bot": "game-design-document-bot",
-      "kind": "question",
-      "text": "OK P2 dragon docs + P6/P7 specs?",
-      "project": "Dragon",
-      "ts": "2026-11-13T21:35:34.334Z",
-      "handled": true,
-      "handledAt": "2026-11-13T21:40:14.736Z"
-    },
-    {
-      "id": "n202611132135-00a3",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "Dragon P2 check: usage over my cap",
-      "project": "dragon game",
-      "ts": "2026-11-13T21:35:53.051Z",
-      "handled": true,
-      "handledAt": "2026-11-13T21:38:15.989Z"
-    },
-    {
-      "id": "n202611132136-b126",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "GDD + GitWriter need Alex's yes",
-      "project": "Dragon game",
-      "ts": "2026-11-13T21:36:22.673Z",
-      "handled": true,
-      "handledAt": "2026-11-13T21:39:56.020Z"
-    },
-    {
-      "id": "n202611132140-c0e6",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Cutscene Arrival question",
-      "project": "Dragon game",
-      "ts": "2026-11-13T21:40:56.257Z",
-      "handled": true,
-      "handledAt": "2026-11-13T21:42:57.988Z"
-    },
-    {
-      "id": "n202611132145-c5a7",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Rambo vs UNKO question",
-      "project": "Dragon game",
-      "ts": "2026-11-13T21:45:52.513Z",
-      "handled": true,
-      "handledAt": "2026-11-13T21:53:20.735Z"
-    },
-    {
-      "id": "n202611132202-318e",
-      "bot": "cutscene-bot",
-      "kind": "question",
-      "text": "which mode?",
-      "project": "Dragon revamp",
-      "ts": "2026-11-13T22:02:59.825Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:12:50.449Z"
-    },
-    {
-      "id": "n202611132209-e253",
-      "bot": "chief-of-staff",
-      "kind": "question",
-      "text": "Cutscene: which mode for front end",
-      "project": "dragon game",
-      "ts": "2026-11-13T22:09:45.042Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:28:17.505Z"
-    },
-    {
-      "id": "n202611132211-0eaa",
-      "bot": "playtest-qa-bot",
-      "kind": "question",
-      "text": "Debug skip v2: 2 small questions",
-      "project": "Dragon game",
-      "ts": "2026-11-13T22:11:04.287Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:13:26.913Z"
-    },
-    {
-      "id": "n202611132214-7ad1",
-      "bot": "game-design-document-bot",
-      "kind": "question",
-      "text": "OK new P8 lair hub spec v1?",
-      "project": "Dragon",
-      "ts": "2026-11-13T22:14:22.064Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:15:42.927Z"
     },
     {
       "id": "n202611132214-7561",
@@ -533,36 +283,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611132214-bbd5",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "GDD needs yes for P8 spec",
-      "project": "Dragon game",
-      "ts": "2026-11-13T22:14:45.724Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:16:13.171Z"
-    },
-    {
-      "id": "n202611132217-3de9",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "GDD next job OK?",
-      "project": "Dragon game",
-      "ts": "2026-11-13T22:17:54.431Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:18:18.550Z"
-    },
-    {
-      "id": "n202611132220-997d",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "GDD next job OK?",
-      "project": "Dragon game",
-      "ts": "2026-11-13T22:20:26.640Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:21:01.497Z"
-    },
-    {
       "id": "n202611132221-b776",
       "bot": "robotemplate",
       "kind": "question",
@@ -571,26 +291,6 @@
       "ts": "2026-11-13T22:21:11.584Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611132222-5abd",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "GDD next job OK?",
-      "project": "Dragon game",
-      "ts": "2026-11-13T22:22:11.636Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:22:36.463Z"
-    },
-    {
-      "id": "n202611132222-4a72",
-      "bot": "cutscene-bot",
-      "kind": "question",
-      "text": "P7/P8 lists up; questions for Alex",
-      "project": "Dragon revamp",
-      "ts": "2026-11-13T22:22:26.020Z",
-      "handled": true,
-      "handledAt": "2026-11-13T22:23:27.367Z"
     },
     {
       "id": "n202611132228-0a19",
@@ -603,16 +303,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611132229-cebb",
-      "bot": "game-design-document-bot",
-      "kind": "question",
-      "text": "OK P2-P28 open questions list?",
-      "project": "Dragon",
-      "ts": "2026-11-13T22:29:23.765Z",
-      "handled": true,
-      "handledAt": "2026-11-14T05:26:48.559Z"
-    },
-    {
       "id": "n202611132250-38bb",
       "bot": "chief-of-staff",
       "kind": "question",
@@ -621,26 +311,6 @@
       "ts": "2026-11-13T22:50:47.400Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611140129-7cc2",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Which paste and republish?",
-      "project": "Dragon game",
-      "ts": "2026-11-14T01:29:39.317Z",
-      "handled": true,
-      "handledAt": "2026-11-14T01:30:13.206Z"
-    },
-    {
-      "id": "n202611140135-946d",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "P2 builder reply",
-      "project": "Dragon game",
-      "ts": "2026-11-14T01:35:54.723Z",
-      "handled": true,
-      "handledAt": "2026-11-14T01:42:12.257Z"
     },
     {
       "id": "n202611140148-cd2d",
@@ -653,56 +323,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611140205-ad88",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Bus Ninja 3D map plan",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T02:05:45.066Z",
-      "handled": true,
-      "handledAt": "2026-11-14T02:12:07.447Z"
-    },
-    {
-      "id": "n202611140212-2366",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Bus Ninja 3D: when to start?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T02:12:19.362Z",
-      "handled": true,
-      "handledAt": "2026-11-14T02:13:34.616Z"
-    },
-    {
-      "id": "n202611140256-6fff",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Bus Ninja 3D: where to store?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T02:56:49.003Z",
-      "handled": true,
-      "handledAt": "2026-11-14T02:57:22.665Z"
-    },
-    {
-      "id": "n202611140301-87f2",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Copy map research to Drive?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T03:01:59.844Z",
-      "handled": true,
-      "handledAt": "2026-11-14T03:12:48.689Z"
-    },
-    {
-      "id": "n202611140314-9f10",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Save sand rule?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T03:14:06.323Z",
-      "handled": true,
-      "handledAt": "2026-11-14T03:14:50.853Z"
-    },
-    {
       "id": "n202611140316-0601",
       "bot": "game-build-bible",
       "kind": "question",
@@ -711,116 +331,6 @@
       "ts": "2026-11-14T03:16:33.837Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611140318-6df9",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Confirm new secrets rule",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T03:18:40.285Z",
-      "handled": true,
-      "handledAt": "2026-11-14T03:21:41.020Z"
-    },
-    {
-      "id": "n202611140321-722b",
-      "bot": "game-revision-logger",
-      "kind": "question",
-      "text": "Record Bible core v1.8?",
-      "project": null,
-      "ts": "2026-11-14T03:21:56.840Z",
-      "handled": true,
-      "handledAt": "2026-11-14T03:24:57.394Z"
-    },
-    {
-      "id": "n202611140322-731c",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Logger core questions",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T03:22:09.445Z",
-      "handled": true,
-      "handledAt": "2026-11-14T03:24:49.344Z"
-    },
-    {
-      "id": "n202611140341-a77c",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Save 2010 businesses rule?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T03:41:40.274Z",
-      "handled": true,
-      "handledAt": "2026-11-14T03:42:21.668Z"
-    },
-    {
-      "id": "n202611140342-80df",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Save Strand palms rule?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T03:42:47.811Z",
-      "handled": true,
-      "handledAt": "2026-11-14T03:44:27.659Z"
-    },
-    {
-      "id": "n202611140408-8023",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Save camera decision?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T04:08:06.836Z",
-      "handled": true,
-      "handledAt": "2026-11-14T04:08:52.016Z"
-    },
-    {
-      "id": "n202611140420-2997",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Save building detail rule?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T04:20:47.106Z",
-      "handled": true,
-      "handledAt": "2026-11-14T04:21:42.283Z"
-    },
-    {
-      "id": "n202611140528-0b91",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Copy map research to Drive?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T05:28:14.994Z",
-      "handled": true,
-      "handledAt": "2026-11-14T05:29:03.280Z"
-    },
-    {
-      "id": "n202611140808-0bc2",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "RoboTemplate paste gate rule: yes?",
-      "project": null,
-      "ts": "2026-11-14T08:08:47.557Z",
-      "handled": true,
-      "handledAt": "2026-11-14T08:35:40.336Z"
-    },
-    {
-      "id": "n202611141027-8d95",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Review dragon state file",
-      "project": "Dragon",
-      "ts": "2026-11-14T10:27:37.027Z",
-      "handled": true,
-      "handledAt": "2026-11-14T10:36:03.388Z"
-    },
-    {
-      "id": "n202611141036-ce3e",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Dragon blockers need Alex",
-      "project": "Dragon",
-      "ts": "2026-11-14T10:36:50.702Z",
-      "handled": true,
-      "handledAt": "2026-11-14T10:46:42.917Z"
     },
     {
       "id": "n202611141059-b913",
@@ -3369,6 +2879,16 @@
       "text": "Resume income strategy routine?",
       "project": null,
       "ts": "2026-12-12T06:02:25.403Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612141724-8e1b",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "v53 build needs Alex's usage cap",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-14T17:24:59.585Z",
       "handled": false,
       "handledAt": null
     }
