@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T15:59:05.888Z",
+  "updatedAt": "2026-12-14T16:12:23.364Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Video review done; next: Alex's call",
+      "state": "working",
+      "text": "v50 directive research",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-14T15:59:05.888Z",
-      "since": "2026-12-14T15:59:05.888Z"
+      "ts": "2026-12-14T16:12:23.364Z",
+      "since": "2026-12-14T16:12:23.364Z"
     },
     "garage-sale-bot": {
       "state": "done",
