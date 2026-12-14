@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T08:44:26.569Z",
+  "updatedAt": "2026-12-14T08:55:34.864Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,12 +17,12 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "Overnight check off; idle until Dec 18",
+      "text": "GW rule 35 added; idle, nothing queued",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-12T14:10:36.269Z",
-      "since": "2026-12-12T14:10:36.269Z"
+      "ts": "2026-12-14T08:55:34.864Z",
+      "since": "2026-12-14T08:55:34.864Z"
     },
     "game-revision-logger": {
       "state": "done",
