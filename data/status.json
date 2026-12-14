@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T18:22:14.556Z",
+  "updatedAt": "2026-12-14T20:47:32.341Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,16 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "v53 fix spec review with GitWriter",
+      "state": "needs-alex",
+      "text": "v53 LOD fallbacks + gate spot",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
-        "id": "n202612141724-8e1b",
+        "id": "n202612142047-8f04",
         "kind": "question"
       },
-      "ts": "2026-12-14T18:22:14.556Z",
-      "since": "2026-12-14T18:22:14.556Z"
+      "ts": "2026-12-14T20:47:32.341Z",
+      "since": "2026-12-14T20:47:32.341Z"
     },
     "garage-sale-bot": {
       "state": "done",

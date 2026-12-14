@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T17:24:59.585Z",
+  "updatedAt": "2026-12-14T20:47:32.341Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -331,116 +331,6 @@
       "ts": "2026-11-14T03:16:33.837Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611141059-b913",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Menu paste: font + scope",
-      "project": "Dragon",
-      "ts": "2026-11-14T10:59:04.296Z",
-      "handled": true,
-      "handledAt": "2026-11-14T18:13:10.656Z"
-    },
-    {
-      "id": "n202611141822-974a",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Save empty-lot decision?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T18:22:30.905Z",
-      "handled": true,
-      "handledAt": "2026-11-14T18:23:04.917Z"
-    },
-    {
-      "id": "n202611141827-5ae0",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Fix floor counts too?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T18:27:07.018Z",
-      "handled": true,
-      "handledAt": "2026-11-14T18:32:50.999Z"
-    },
-    {
-      "id": "n202611141832-170f",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Menu paste: 3 layout picks",
-      "project": "Dragon game",
-      "ts": "2026-11-14T18:32:03.952Z",
-      "handled": true,
-      "handledAt": "2026-11-14T19:21:35.260Z"
-    },
-    {
-      "id": "n202611141851-86b0",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Connect Hermosa and Redondo?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T18:51:11.485Z",
-      "handled": true,
-      "handledAt": "2026-11-14T18:57:47.506Z"
-    },
-    {
-      "id": "n202611141902-9947",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Extend map east of PCH?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T19:02:06.987Z",
-      "handled": true,
-      "handledAt": "2026-11-14T19:09:01.259Z"
-    },
-    {
-      "id": "n202611141909-3b42",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Save eastern edge decision?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T19:09:05.421Z",
-      "handled": true,
-      "handledAt": "2026-11-14T19:13:02.670Z"
-    },
-    {
-      "id": "n202611141917-c3ed",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "New usage cap for research?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-14T19:17:46.091Z",
-      "handled": true,
-      "handledAt": "2026-11-14T19:18:46.361Z"
-    },
-    {
-      "id": "n202611141938-5149",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "P2f v2 not a PASS; 2 scope Qs",
-      "project": "Dragon OG",
-      "ts": "2026-11-14T19:38:02.328Z",
-      "handled": true,
-      "handledAt": "2026-11-14T19:57:14.735Z"
-    },
-    {
-      "id": "n202611141945-b973",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Menu paste v3: 5/6 + re-check go",
-      "project": "Dragon game",
-      "ts": "2026-11-14T19:45:27.066Z",
-      "handled": true,
-      "handledAt": "2026-11-14T19:57:28.760Z"
-    },
-    {
-      "id": "n202611142005-c0eb",
-      "bot": "gitwriter-3d-bot",
-      "kind": "question",
-      "text": "P2f v4 ready; need go to check",
-      "project": "Dragon OG",
-      "ts": "2026-11-14T20:05:23.388Z",
-      "handled": true,
-      "handledAt": "2026-11-14T20:40:17.962Z"
     },
     {
       "id": "n202611142111-595e",
@@ -2889,6 +2779,16 @@
       "text": "v53 build needs Alex's usage cap",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-14T17:24:59.585Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612142047-8f04",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "v53 LOD fallbacks + gate spot",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-14T20:47:32.341Z",
       "handled": false,
       "handledAt": null
     }
