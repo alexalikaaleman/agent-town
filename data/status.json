@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:50:00.098Z",
+  "updatedAt": "2026-12-14T20:58:58.393Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,11 +71,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "v53 LOD and gate review",
+      "text": "v53 castle walk-up",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-14T20:50:00.098Z",
+      "ts": "2026-12-14T20:58:58.393Z",
       "since": "2026-12-14T20:50:00.098Z"
     },
     "garage-sale-bot": {
