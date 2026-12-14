@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:07:26.617Z",
+  "updatedAt": "2026-12-14T22:08:16.790Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-13T18:58:29.072Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "GW anti-dodge rule done; idle",
+      "state": "working",
+      "text": "GitWriter Rule 37 tightened",
       "project": "GitWriter",
       "with": [],
       "needs": null,
-      "ts": "2026-12-14T22:07:26.617Z",
-      "since": "2026-12-14T22:07:26.617Z"
+      "ts": "2026-12-14T22:08:16.790Z",
+      "since": "2026-12-14T22:08:16.790Z"
     },
     "game-revision-logger": {
       "state": "done",
