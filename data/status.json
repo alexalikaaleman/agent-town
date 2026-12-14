@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T17:59:13.383Z",
+  "updatedAt": "2026-12-14T18:22:14.556Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,16 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Phone hero audit done; idle",
+      "state": "working",
+      "text": "v53 fix spec review with GitWriter",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612141724-8e1b",
         "kind": "question"
       },
-      "ts": "2026-12-14T17:59:13.383Z",
-      "since": "2026-12-14T17:59:13.383Z"
+      "ts": "2026-12-14T18:22:14.556Z",
+      "since": "2026-12-14T18:22:14.556Z"
     },
     "garage-sale-bot": {
       "state": "done",
