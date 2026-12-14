@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T08:57:00.058Z",
+  "updatedAt": "2026-12-14T08:57:36.304Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,12 +17,12 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "GW no-lie rule added; idle",
+      "text": "GW no-skip rule added; idle",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-14T08:57:00.058Z",
-      "since": "2026-12-14T08:57:00.058Z"
+      "ts": "2026-12-14T08:57:36.304Z",
+      "since": "2026-12-14T08:57:36.304Z"
     },
     "game-revision-logger": {
       "state": "done",

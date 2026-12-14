@@ -399,3 +399,4 @@
 {"ts":"2026-12-14T08:55:34.864Z","bot":"masterbot","state":"done","text":"GW rule 35 added; idle, nothing queued"}
 {"ts":"2026-12-14T08:56:01.296Z","bot":"masterbot","state":"done","text":"GW rule 35 undone; idle, nothing queued"}
 {"ts":"2026-12-14T08:57:00.058Z","bot":"masterbot","state":"done","text":"GW no-lie rule added; idle"}
+{"ts":"2026-12-14T08:57:36.304Z","bot":"masterbot","state":"done","text":"GW no-skip rule added; idle"}
