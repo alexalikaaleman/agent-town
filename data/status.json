@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:47:32.341Z",
+  "updatedAt": "2026-12-14T20:50:00.098Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "v53 LOD fallbacks + gate spot",
+      "state": "working",
+      "text": "v53 LOD and gate review",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612142047-8f04",
-        "kind": "question"
-      },
-      "ts": "2026-12-14T20:47:32.341Z",
-      "since": "2026-12-14T20:47:32.341Z"
+      "needs": null,
+      "ts": "2026-12-14T20:50:00.098Z",
+      "since": "2026-12-14T20:50:00.098Z"
     },
     "garage-sale-bot": {
       "state": "done",

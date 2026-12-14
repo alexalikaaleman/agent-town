@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:47:32.341Z",
+  "updatedAt": "2026-12-14T20:50:00.098Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -2789,8 +2789,8 @@
       "text": "v53 LOD fallbacks + gate spot",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-14T20:47:32.341Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-14T20:50:00.098Z"
     }
   ]
 }
