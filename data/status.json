@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T13:46:50.541Z",
+  "updatedAt": "2026-12-15T13:51:51.748Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-12T06:02:20.859Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Castle walk-up done; next: report",
+      "state": "working",
+      "text": "WTF biome thinning review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-14T21:27:53.857Z",
-      "since": "2026-12-14T21:27:53.857Z"
+      "ts": "2026-12-15T13:51:51.748Z",
+      "since": "2026-12-15T13:51:51.748Z"
     },
     "garage-sale-bot": {
       "state": "done",
