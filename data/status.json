@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T00:13:58.580Z",
+  "updatedAt": "2026-12-15T00:49:04.678Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,16 @@
       "since": "2026-12-13T18:58:29.072Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "GitWriter replacement bot build",
+      "state": "needs-alex",
+      "text": "BusBot Agent Town roster OK?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-15T00:13:58.580Z",
-      "since": "2026-12-15T00:13:58.580Z"
+      "needs": {
+        "id": "n202612150049-09ac",
+        "kind": "question"
+      },
+      "ts": "2026-12-15T00:49:04.678Z",
+      "since": "2026-12-15T00:49:04.678Z"
     },
     "game-revision-logger": {
       "state": "done",

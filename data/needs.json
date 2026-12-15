@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:50:00.098Z",
+  "updatedAt": "2026-12-15T00:49:04.678Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -331,16 +331,6 @@
       "ts": "2026-11-14T03:16:33.837Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611142111-595e",
-      "bot": "robotemplate",
-      "kind": "question",
-      "text": "Paste P2f v6, then republish",
-      "project": "Dragon game",
-      "ts": "2026-11-14T21:11:43.509Z",
-      "handled": true,
-      "handledAt": "2026-11-14T22:35:40.489Z"
     },
     {
       "id": "n202611150126-03b1",
@@ -2791,6 +2781,16 @@
       "ts": "2026-12-14T20:47:32.341Z",
       "handled": true,
       "handledAt": "2026-12-14T20:50:00.098Z"
+    },
+    {
+      "id": "n202612150049-09ac",
+      "bot": "masterbot",
+      "kind": "question",
+      "text": "BusBot Agent Town roster OK?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-15T00:49:04.678Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

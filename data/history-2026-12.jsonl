@@ -422,3 +422,4 @@
 {"ts":"2026-12-14T22:08:54.411Z","bot":"masterbot","state":"working","text":"GitWriter Rule 37+38 locked","project":"GitWriter"}
 {"ts":"2026-12-14T22:09:08.244Z","bot":"masterbot","state":"done","text":"GW Rule 37+38 locked; idle","project":"GitWriter"}
 {"ts":"2026-12-15T00:13:58.580Z","bot":"masterbot","state":"working","text":"GitWriter replacement bot build","project":"Bus Ninja 3D"}
+{"ts":"2026-12-15T00:49:04.678Z","bot":"masterbot","needId":"n202612150049-09ac","state":"needs-alex","text":"BusBot Agent Town roster OK?","project":"Bus Ninja 3D","needs":"question"}
