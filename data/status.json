@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:05:13.567Z",
+  "updatedAt": "2026-12-19T16:23:27.263Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,16 @@
       "since": "2026-12-15T13:46:50.541Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "36 bots resumed; idle, nothing queued",
+      "state": "needs-alex",
+      "text": "Confirm adding busbot to Agent Town",
       "project": null,
       "with": [],
       "needs": {
-        "id": "n202612150049-09ac",
+        "id": "n202612191623-f215",
         "kind": "question"
       },
-      "ts": "2026-12-19T05:54:25.170Z",
-      "since": "2026-12-19T05:54:25.170Z"
+      "ts": "2026-12-19T16:23:27.263Z",
+      "since": "2026-12-19T16:23:27.263Z"
     },
     "game-revision-logger": {
       "state": "done",
