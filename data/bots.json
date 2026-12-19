@@ -626,5 +626,14 @@
         "link": false
       }
     ]
+  },
+  {
+    "id": "busbot",
+    "name": "BusBot",
+    "role": "Builds and ships Bus Ninja 3D",
+    "home": "workshop",
+    "color": "#2b9348",
+    "driveFolderUrl": "",
+    "folders": []
   }
 ]
