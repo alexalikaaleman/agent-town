@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:19:03.881Z",
+  "updatedAt": "2026-12-19T17:21:39.538Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "v63 R2 PASS + SJ lasers; idle",
+      "state": "working",
+      "text": "Human-scale SJ + diagonal lasers",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-19T17:19:03.881Z",
-      "since": "2026-12-19T17:19:03.881Z"
+      "ts": "2026-12-19T17:21:39.538Z",
+      "since": "2026-12-19T17:21:39.538Z"
     },
     "garage-sale-bot": {
       "state": "done",
