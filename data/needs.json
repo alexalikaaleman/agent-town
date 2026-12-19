@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:36:10.470Z",
+  "updatedAt": "2026-12-19T17:46:27.654Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1641,6 +1641,16 @@
       "ts": "2026-12-19T17:31:21.208Z",
       "handled": true,
       "handledAt": "2026-12-19T17:36:10.470Z"
+    },
+    {
+      "id": "n202612191746-a63e",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v63 R4 ready: approve to package & ship",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-19T17:46:27.654Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
