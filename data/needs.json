@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T16:40:28.266Z",
+  "updatedAt": "2026-12-19T16:40:46.898Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1579,8 +1579,8 @@
       "text": "BusBot Agent Town roster OK?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-15T00:49:04.678Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-19T16:40:46.898Z"
     },
     {
       "id": "n202612190802-7f84",
