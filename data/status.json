@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:37:15.304Z",
+  "updatedAt": "2026-12-19T19:00:50.364Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "v63 Phase 3: packaging & phone test",
+      "state": "needs-alex",
+      "text": "v63 R6 NAIP ground ready; ship or polis…",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-19T18:37:15.304Z",
-      "since": "2026-12-19T17:51:42.346Z"
+      "needs": {
+        "id": "n202612191900-eabe",
+        "kind": "question"
+      },
+      "ts": "2026-12-19T19:00:50.364Z",
+      "since": "2026-12-19T19:00:50.364Z"
     }
   }
 }
