@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:14:16.480Z",
+  "updatedAt": "2026-12-19T17:15:14.966Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Dual-wield Space Jesus vs sharks",
+      "state": "done",
+      "text": "Dual-wield SJ mural done; idle",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-19T17:14:16.480Z",
-      "since": "2026-12-19T17:14:16.480Z"
+      "ts": "2026-12-19T17:15:14.966Z",
+      "since": "2026-12-19T17:15:14.966Z"
     },
     "garage-sale-bot": {
       "state": "done",
