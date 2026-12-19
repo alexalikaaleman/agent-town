@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T16:55:02.809Z",
+  "updatedAt": "2026-12-19T16:55:23.539Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1609,8 +1609,8 @@
       "text": "v63 paused: what looks wrong?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-19T16:55:02.809Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-19T16:55:23.539Z"
     }
   ]
 }
