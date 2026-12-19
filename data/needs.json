@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:31:21.208Z",
+  "updatedAt": "2026-12-19T17:36:10.470Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1639,8 +1639,8 @@
       "text": "v63 R3 shots ready: confirm & pick mural",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-19T17:31:21.208Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-19T17:36:10.470Z"
     }
   ]
 }
