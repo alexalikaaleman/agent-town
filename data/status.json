@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:27:37.425Z",
+  "updatedAt": "2026-12-19T17:28:20.674Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "SJ battle v07 done; idle",
+      "state": "working",
+      "text": "Star Wars laser bolts mural v08",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-19T17:27:37.425Z",
-      "since": "2026-12-19T17:27:37.425Z"
+      "ts": "2026-12-19T17:28:20.674Z",
+      "since": "2026-12-19T17:28:20.674Z"
     },
     "garage-sale-bot": {
       "state": "done",
