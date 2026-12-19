@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T19:00:50.364Z",
+  "updatedAt": "2026-12-19T19:24:50.968Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "v63 R6 NAIP ground ready; ship or polis…",
+      "state": "working",
+      "text": "v63 R6b fleck fix, then CAB & ship",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612191900-eabe",
-        "kind": "question"
-      },
-      "ts": "2026-12-19T19:00:50.364Z",
-      "since": "2026-12-19T19:00:50.364Z"
+      "needs": null,
+      "ts": "2026-12-19T19:24:50.968Z",
+      "since": "2026-12-19T19:24:50.968Z"
     }
   }
 }
