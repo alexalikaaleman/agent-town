@@ -442,3 +442,4 @@
 {"ts":"2026-12-19T05:54:11.356Z","bot":"cutscene-bot","state":"done","text":"Pause done; idle, nothing queued"}
 {"ts":"2026-12-19T05:54:20.114Z","bot":"garage-sale-bot","state":"done","text":"Resume done; next: Sat 4am search"}
 {"ts":"2026-12-19T05:54:22.768Z","bot":"accounting-bot","state":"done","text":"Resumed; next: Sun receipt check-in"}
+{"ts":"2026-12-19T05:54:25.170Z","bot":"masterbot","state":"done","text":"36 bots resumed; idle, nothing queued"}
