@@ -441,3 +441,4 @@
 {"ts":"2026-12-19T05:54:06.822Z","bot":"bot-scout","state":"done","text":"Unpaused; next: Tue template post"}
 {"ts":"2026-12-19T05:54:11.356Z","bot":"cutscene-bot","state":"done","text":"Pause done; idle, nothing queued"}
 {"ts":"2026-12-19T05:54:20.114Z","bot":"garage-sale-bot","state":"done","text":"Resume done; next: Sat 4am search"}
+{"ts":"2026-12-19T05:54:22.768Z","bot":"accounting-bot","state":"done","text":"Resumed; next: Sun receipt check-in"}
