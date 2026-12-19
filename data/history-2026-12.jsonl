@@ -444,3 +444,4 @@
 {"ts":"2026-12-19T05:54:22.768Z","bot":"accounting-bot","state":"done","text":"Resumed; next: Sun receipt check-in"}
 {"ts":"2026-12-19T05:54:25.170Z","bot":"masterbot","state":"done","text":"36 bots resumed; idle, nothing queued"}
 {"ts":"2026-12-19T05:54:27.725Z","bot":"game-design-document-bot","state":"done","text":"Routines resumed; idle, nothing queued"}
+{"ts":"2026-12-19T05:54:32.128Z","bot":"chief-of-staff","state":"done","text":"Routines resumed; next: daily check"}
