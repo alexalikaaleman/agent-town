@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:16:21.222Z",
+  "updatedAt": "2026-12-19T17:16:45.126Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "v63: fixing west wall & plant roads",
+      "state": "needs-alex",
+      "text": "v63 R2 ready: check west wall & mural",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-19T16:57:06.239Z",
-      "since": "2026-12-19T16:57:06.239Z"
+      "needs": {
+        "id": "n202612191716-c4cd",
+        "kind": "question"
+      },
+      "ts": "2026-12-19T17:16:45.126Z",
+      "since": "2026-12-19T17:16:45.126Z"
     }
   }
 }
