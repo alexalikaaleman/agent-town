@@ -517,3 +517,4 @@
 {"ts":"2026-12-19T19:44:37.285Z","bot":"busbot","state":"done","text":"v63 done; next: Alex publishes v63","project":"Bus Ninja 3D"}
 {"ts":"2026-12-19T20:35:37.643Z","bot":"chief-of-staff","needId":"n202612192035-88b2","state":"needs-alex","text":"Weekly usage going fast","project":"Bus Ninja 3D","needs":"urgent"}
 {"ts":"2026-12-19T20:57:30.947Z","bot":"busbot","state":"working","text":"v64: diagnose 4 bugs","project":"Bus Ninja 3D"}
+{"ts":"2026-12-19T21:55:57.966Z","bot":"busbot","needId":"n202612192155-6248","state":"needs-alex","text":"v64: 20.9%/25%; ship 4 fixes or wait?","project":"Bus Ninja 3D","needs":"question"}
