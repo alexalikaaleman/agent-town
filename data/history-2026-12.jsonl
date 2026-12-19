@@ -495,3 +495,4 @@
 {"ts":"2026-12-19T17:29:22.041Z","bot":"concept-art-bot","state":"done","text":"Star Wars bolts v08 done; idle","project":"Bus Ninja 3D"}
 {"ts":"2026-12-19T17:29:52.464Z","bot":"concept-art-bot","state":"working","text":"Asymmetrical Star Wars battle v09","project":"Bus Ninja 3D"}
 {"ts":"2026-12-19T17:30:45.837Z","bot":"concept-art-bot","state":"done","text":"Star Wars battle v09 done; idle","project":"Bus Ninja 3D"}
+{"ts":"2026-12-19T17:31:21.208Z","bot":"busbot","needId":"n202612191731-7b0e","state":"needs-alex","text":"v63 R3 shots ready: confirm & pick mural","project":"Bus Ninja 3D","needs":"question"}
