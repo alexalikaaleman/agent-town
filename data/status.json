@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T13:56:56.713Z",
+  "updatedAt": "2026-12-19T14:05:13.567Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -82,13 +82,13 @@
       "since": "2026-12-19T09:33:03.297Z"
     },
     "garage-sale-bot": {
-      "state": "working",
-      "text": "Maui sale search Sat",
+      "state": "done",
+      "text": "Sale list updated; next: 6am run",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-19T13:56:56.713Z",
-      "since": "2026-12-19T13:56:56.713Z"
+      "ts": "2026-12-19T14:05:13.567Z",
+      "since": "2026-12-19T14:05:13.567Z"
     },
     "playtest-qa-bot": {
       "state": "done",

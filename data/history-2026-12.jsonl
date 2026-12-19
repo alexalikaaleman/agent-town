@@ -460,3 +460,4 @@
 {"ts":"2026-12-19T11:07:19.138Z","bot":"playtest-qa-bot","state":"working","text":"Nightly changelog check"}
 {"ts":"2026-12-19T11:13:46.214Z","bot":"playtest-qa-bot","state":"done","text":"Nightly check done; idle, nothing queued"}
 {"ts":"2026-12-19T13:56:56.713Z","bot":"garage-sale-bot","state":"working","text":"Maui sale search Sat"}
+{"ts":"2026-12-19T14:05:13.567Z","bot":"garage-sale-bot","state":"done","text":"Sale list updated; next: 6am run"}
