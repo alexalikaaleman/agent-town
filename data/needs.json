@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T16:23:27.263Z",
+  "updatedAt": "2026-12-19T16:40:28.266Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1599,8 +1599,8 @@
       "text": "Confirm adding busbot to Agent Town",
       "project": null,
       "ts": "2026-12-19T16:23:27.263Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-19T16:40:28.266Z"
     }
   ]
 }

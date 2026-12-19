@@ -462,3 +462,4 @@
 {"ts":"2026-12-19T13:56:56.713Z","bot":"garage-sale-bot","state":"working","text":"Maui sale search Sat"}
 {"ts":"2026-12-19T14:05:13.567Z","bot":"garage-sale-bot","state":"done","text":"Sale list updated; next: 6am run"}
 {"ts":"2026-12-19T16:23:27.263Z","bot":"masterbot","needId":"n202612191623-f215","state":"needs-alex","text":"Confirm adding busbot to Agent Town","needs":"question"}
+{"ts":"2026-12-19T16:40:28.266Z","bot":"masterbot","state":"working","text":"Adding busbot to Agent Town","handled":"n202612191623-f215"}
