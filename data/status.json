@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:24:07.049Z",
+  "updatedAt": "2026-12-20T13:18:59.553Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -199,13 +199,13 @@
       "since": "2026-11-20T19:22:26.352Z"
     },
     "context-bot": {
-      "state": "done",
-      "text": "Backup done; next: own chat next run",
-      "project": "Bot Context",
+      "state": "working",
+      "text": "Weekly backup tick",
+      "project": "bot-context",
       "with": [],
       "needs": null,
-      "ts": "2026-11-22T13:57:36.332Z",
-      "since": "2026-11-22T13:57:36.332Z"
+      "ts": "2026-12-20T13:18:59.553Z",
+      "since": "2026-12-20T13:18:59.553Z"
     },
     "accounting-bot": {
       "state": "done",
