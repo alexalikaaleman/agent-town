@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:32:41.499Z",
+  "updatedAt": "2026-12-20T12:13:24.517Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1741,6 +1741,16 @@
       "ts": "2026-12-20T11:31:01.098Z",
       "handled": true,
       "handledAt": "2026-12-20T11:32:41.499Z"
+    },
+    {
+      "id": "n202612201213-0db9",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v68 perf questions before continuing",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-20T12:13:24.517Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

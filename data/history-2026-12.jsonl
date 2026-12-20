@@ -551,3 +551,4 @@
 {"ts":"2026-12-20T12:06:40.720Z","bot":"busbot","state":"working","text":"Starting v68 perf build (cap 45%)","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T12:07:50.033Z","bot":"busbot","state":"done","text":"v68 stopped; next: wait GitWriter & Alex","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T12:10:14.005Z","bot":"busbot","state":"working","text":"v68 safe perf fixes (cap 45%)","project":"Bus Ninja 3D"}
+{"ts":"2026-12-20T12:13:24.517Z","bot":"busbot","needId":"n202612201213-0db9","state":"needs-alex","text":"v68 perf questions before continuing","project":"Bus Ninja 3D","needs":"question"}
