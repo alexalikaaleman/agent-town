@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T13:59:09.763Z",
+  "updatedAt": "2026-12-20T14:19:40.762Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -199,13 +199,13 @@
       "since": "2026-11-20T19:22:26.352Z"
     },
     "context-bot": {
-      "state": "working",
-      "text": "Weekly backup in progress",
+      "state": "done",
+      "text": "Backup done; idle, nothing queued",
       "project": "Bot Context",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T13:53:04.522Z",
-      "since": "2026-12-20T13:18:59.553Z"
+      "ts": "2026-12-20T14:19:40.762Z",
+      "since": "2026-12-20T14:19:40.762Z"
     },
     "accounting-bot": {
       "state": "done",
