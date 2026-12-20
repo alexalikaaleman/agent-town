@@ -521,3 +521,4 @@
 {"ts":"2026-12-19T23:54:15.038Z","bot":"busbot","state":"working","text":"v64: watching Alex's WTF flicker video","project":"Bus Ninja 3D","handled":"n202612192155-6248"}
 {"ts":"2026-12-20T00:12:00.873Z","bot":"busbot","state":"working","text":"v64 final polish, phone test & Drive","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T01:00:06.589Z","bot":"busbot","state":"done","text":"v64 passed & on Drive; next: v65","project":"Bus Ninja 3D"}
+{"ts":"2026-12-20T01:45:26.199Z","bot":"busbot","state":"done","text":"v64 live verified; next: v65 greenbelt","project":"Bus Ninja 3D"}
