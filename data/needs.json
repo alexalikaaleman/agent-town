@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T18:58:16.013Z",
+  "updatedAt": "2026-12-20T19:06:15.446Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1779,8 +1779,8 @@
       "text": "v70 dev ready; confirm final scope",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-20T18:58:16.013Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-20T19:06:15.446Z"
     }
   ]
 }
