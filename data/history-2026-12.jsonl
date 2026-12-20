@@ -561,3 +561,4 @@
 {"ts":"2026-12-20T14:19:40.762Z","bot":"context-bot","state":"done","text":"Backup done; idle, nothing queued","project":"Bot Context"}
 {"ts":"2026-12-20T15:01:19.828Z","bot":"cutscene-bot","state":"working","text":"Generating BN3D intro cutscene clips","project":"Bus Ninja 3D","handled":"n202612201224-d7f1"}
 {"ts":"2026-12-20T15:21:43.615Z","bot":"cutscene-bot","state":"working","text":"Uploading BN3D intro clips","project":"Bus Ninja 3D"}
+{"ts":"2026-12-20T15:22:32.970Z","bot":"cutscene-bot","needId":"n202612201522-1669","state":"needs-alex","text":"Review BN3D intro clips & edit plan?","project":"Bus Ninja 3D","needs":"question"}

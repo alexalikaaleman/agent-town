@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:01:19.828Z",
+  "updatedAt": "2026-12-20T15:22:32.970Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1761,6 +1761,16 @@
       "ts": "2026-12-20T12:24:07.049Z",
       "handled": true,
       "handledAt": "2026-12-20T15:01:19.828Z"
+    },
+    {
+      "id": "n202612201522-1669",
+      "bot": "cutscene-bot",
+      "kind": "question",
+      "text": "Review BN3D intro clips & edit plan?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-20T15:22:32.970Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
