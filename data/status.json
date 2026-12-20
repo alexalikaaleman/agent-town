@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:07:45.427Z",
+  "updatedAt": "2026-12-20T07:08:22.629Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -352,16 +352,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "Level editor export: v66 or v67?",
+      "state": "working",
+      "text": "Folding 2 WTF resizes into v66",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612200707-d689",
-        "kind": "question"
-      },
-      "ts": "2026-12-20T07:07:45.427Z",
-      "since": "2026-12-20T07:07:45.427Z"
+      "needs": null,
+      "ts": "2026-12-20T07:08:22.629Z",
+      "since": "2026-12-20T07:08:22.629Z"
     }
   }
 }

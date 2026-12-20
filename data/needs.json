@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:07:45.427Z",
+  "updatedAt": "2026-12-20T07:08:22.629Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1709,8 +1709,8 @@
       "text": "Level editor export: v66 or v67?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-20T07:07:45.427Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-20T07:08:22.629Z"
     }
   ]
 }
