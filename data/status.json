@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T20:28:15.047Z",
+  "updatedAt": "2026-12-20T21:26:35.688Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "v70 NOT READY: test now or fix 2 spots?",
+      "state": "working",
+      "text": "v70: fixing CVS lot + Valley Dr dips",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612201948-e3f8",
-        "kind": "question"
-      },
-      "ts": "2026-12-20T19:48:52.214Z",
-      "since": "2026-12-20T19:48:52.214Z"
+      "needs": null,
+      "ts": "2026-12-20T21:26:35.688Z",
+      "since": "2026-12-20T21:26:35.688Z"
     }
   }
 }
