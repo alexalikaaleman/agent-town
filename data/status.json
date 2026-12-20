@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T06:41:40.035Z",
+  "updatedAt": "2026-12-20T07:07:45.427Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -352,13 +352,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Fixing Plaza Hermosa lot floor v66",
+      "state": "needs-alex",
+      "text": "Level editor export: v66 or v67?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-20T06:41:40.035Z",
-      "since": "2026-12-20T06:41:40.035Z"
+      "needs": {
+        "id": "n202612200707-d689",
+        "kind": "question"
+      },
+      "ts": "2026-12-20T07:07:45.427Z",
+      "since": "2026-12-20T07:07:45.427Z"
     }
   }
 }

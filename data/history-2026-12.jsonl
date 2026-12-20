@@ -530,3 +530,4 @@
 {"ts":"2026-12-20T03:31:35.458Z","bot":"busbot","state":"working","text":"v66 Pier Ave & PCH biz + roads","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T06:14:38.907Z","bot":"busbot","needId":"n202612200614-8b75","state":"needs-alex","text":"Review v66 Plaza Hermosa aerials","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-20T06:41:40.035Z","bot":"busbot","state":"working","text":"Fixing Plaza Hermosa lot floor v66","project":"Bus Ninja 3D","handled":"n202612200614-8b75"}
+{"ts":"2026-12-20T07:07:45.427Z","bot":"busbot","needId":"n202612200707-d689","state":"needs-alex","text":"Level editor export: v66 or v67?","project":"Bus Ninja 3D","needs":"question"}
