@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:26:10.852Z",
+  "updatedAt": "2026-12-20T11:26:19.575Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -46,13 +46,16 @@
       "since": "2026-11-28T09:09:31.085Z"
     },
     "cutscene-bot": {
-      "state": "working",
-      "text": "Storyboard approved; checking C#",
+      "state": "needs-alex",
+      "text": "Need C-number for BN3D intro",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-20T11:26:10.852Z",
-      "since": "2026-12-20T11:26:10.852Z"
+      "needs": {
+        "id": "n202612201126-b63a",
+        "kind": "question"
+      },
+      "ts": "2026-12-20T11:26:19.575Z",
+      "since": "2026-12-20T11:26:19.575Z"
     },
     "robotemplate": {
       "state": "done",
