@@ -578,3 +578,4 @@
 {"ts":"2026-12-20T19:48:52.214Z","bot":"busbot","needId":"n202612201948-e3f8","state":"needs-alex","text":"v70 NOT READY: test now or fix 2 spots?","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-20T20:21:30.843Z","bot":"accounting-bot","state":"working","text":"Weekly receipt check-in","project":"accounting"}
 {"ts":"2026-12-20T20:23:00.156Z","bot":"accounting-bot","needId":"n202612202023-3c12","state":"needs-alex","text":"Weekly receipts check-in","project":"accounting","needs":"question"}
+{"ts":"2026-12-20T20:28:15.047Z","bot":"chief-of-staff","state":"done","text":"Daily check done; next: Mon rundown"}
