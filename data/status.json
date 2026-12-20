@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T02:22:13.491Z",
+  "updatedAt": "2026-12-20T02:22:39.507Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,12 +74,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "v65 Greenbelt refs done; next: BusBot r…",
-      "project": "bus-ninja-3d",
+      "text": "v65 Greenbelt refs done; idle",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T02:22:13.491Z",
-      "since": "2026-12-20T02:22:13.491Z"
+      "ts": "2026-12-20T02:22:39.507Z",
+      "since": "2026-12-20T02:22:39.507Z"
     },
     "garage-sale-bot": {
       "state": "done",
