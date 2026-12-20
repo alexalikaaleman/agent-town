@@ -564,3 +564,4 @@
 {"ts":"2026-12-20T15:22:32.970Z","bot":"cutscene-bot","needId":"n202612201522-1669","state":"needs-alex","text":"Review BN3D intro clips & edit plan?","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-20T15:45:31.885Z","bot":"cutscene-bot","state":"working","text":"Stitching BN3D intro cutscene v1","project":"Bus Ninja 3D","handled":"n202612201522-1669"}
 {"ts":"2026-12-20T15:49:43.257Z","bot":"cutscene-bot","state":"done","text":"BN3D intro v1 done; idle, nothing queued","project":"Bus Ninja 3D"}
+{"ts":"2026-12-20T15:55:36.567Z","bot":"cutscene-bot","state":"working","text":"Redo intro clips in drawn style","project":"Bus Ninja 3D"}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:49:43.257Z",
+  "updatedAt": "2026-12-20T15:55:36.567Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -46,13 +46,13 @@
       "since": "2026-12-20T11:32:41.499Z"
     },
     "cutscene-bot": {
-      "state": "done",
-      "text": "BN3D intro v1 done; idle, nothing queued",
+      "state": "working",
+      "text": "Redo intro clips in drawn style",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T15:49:43.257Z",
-      "since": "2026-12-20T15:49:43.257Z"
+      "ts": "2026-12-20T15:55:36.567Z",
+      "since": "2026-12-20T15:55:36.567Z"
     },
     "robotemplate": {
       "state": "done",
