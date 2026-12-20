@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:22:32.970Z",
+  "updatedAt": "2026-12-20T15:45:31.885Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -46,16 +46,13 @@
       "since": "2026-12-20T11:32:41.499Z"
     },
     "cutscene-bot": {
-      "state": "needs-alex",
-      "text": "Review BN3D intro clips & edit plan?",
+      "state": "working",
+      "text": "Stitching BN3D intro cutscene v1",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612201522-1669",
-        "kind": "question"
-      },
-      "ts": "2026-12-20T15:22:32.970Z",
-      "since": "2026-12-20T15:22:32.970Z"
+      "needs": null,
+      "ts": "2026-12-20T15:45:31.885Z",
+      "since": "2026-12-20T15:45:31.885Z"
     },
     "robotemplate": {
       "state": "done",
