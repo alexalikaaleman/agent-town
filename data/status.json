@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:06:15.446Z",
+  "updatedAt": "2026-12-20T19:10:05.730Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -46,13 +46,13 @@
       "since": "2026-12-20T11:32:41.499Z"
     },
     "cutscene-bot": {
-      "state": "done",
-      "text": "BN3D intro v2 done; idle, nothing queued",
+      "state": "working",
+      "text": "Reviewing BN3D intro v2 video",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T16:11:14.726Z",
-      "since": "2026-12-20T16:11:14.726Z"
+      "ts": "2026-12-20T19:10:05.730Z",
+      "since": "2026-12-20T19:10:05.730Z"
     },
     "robotemplate": {
       "state": "done",
