@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T21:58:51.166Z",
+  "updatedAt": "2026-12-20T22:09:58.269Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1809,8 +1809,8 @@
       "text": "v70 rebuilt: Drive swap yes + test now?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-20T21:58:51.166Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-20T22:09:58.269Z"
     }
   ]
 }
