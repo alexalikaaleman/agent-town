@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T13:18:59.553Z",
+  "updatedAt": "2026-12-20T13:40:06.843Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -200,11 +200,11 @@
     },
     "context-bot": {
       "state": "working",
-      "text": "Weekly backup tick",
-      "project": "bot-context",
+      "text": "Dec 20 backup: reading chats",
+      "project": "Bot Context",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T13:18:59.553Z",
+      "ts": "2026-12-20T13:40:06.843Z",
       "since": "2026-12-20T13:18:59.553Z"
     },
     "accounting-bot": {
