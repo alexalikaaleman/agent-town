@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:13:01.441Z",
+  "updatedAt": "2026-12-20T11:26:10.852Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1719,8 +1719,8 @@
       "text": "Approve BN3D intro storyboard?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-20T11:13:01.441Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-20T11:26:10.852Z"
     }
   ]
 }
