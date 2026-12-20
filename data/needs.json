@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T21:26:35.688Z",
+  "updatedAt": "2026-12-20T21:58:51.166Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1799,6 +1799,16 @@
       "text": "Weekly receipts check-in",
       "project": "accounting",
       "ts": "2026-12-20T20:23:00.156Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612202158-211c",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v70 rebuilt: Drive swap yes + test now?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-20T21:58:51.166Z",
       "handled": false,
       "handledAt": null
     }
