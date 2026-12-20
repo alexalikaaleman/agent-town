@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:13:24.517Z",
+  "updatedAt": "2026-12-20T12:18:29.938Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "v68 perf questions before continuing",
+      "state": "working",
+      "text": "v68 perf + Greenbelt LOD prototype",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612201213-0db9",
-        "kind": "question"
-      },
-      "ts": "2026-12-20T12:13:24.517Z",
-      "since": "2026-12-20T12:13:24.517Z"
+      "needs": null,
+      "ts": "2026-12-20T12:18:29.938Z",
+      "since": "2026-12-20T12:18:29.938Z"
     }
   }
 }
