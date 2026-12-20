@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:12:01.825Z",
+  "updatedAt": "2026-12-20T11:13:01.441Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -46,13 +46,16 @@
       "since": "2026-11-28T09:09:31.085Z"
     },
     "cutscene-bot": {
-      "state": "working",
-      "text": "Drafting BN3D intro storyboard",
+      "state": "needs-alex",
+      "text": "Approve BN3D intro storyboard?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-20T11:12:01.825Z",
-      "since": "2026-12-20T11:12:01.825Z"
+      "needs": {
+        "id": "n202612201113-fe45",
+        "kind": "question"
+      },
+      "ts": "2026-12-20T11:13:01.441Z",
+      "since": "2026-12-20T11:13:01.441Z"
     },
     "robotemplate": {
       "state": "done",

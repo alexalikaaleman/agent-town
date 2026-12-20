@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:06:06.933Z",
+  "updatedAt": "2026-12-20T11:13:01.441Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1711,6 +1711,16 @@
       "ts": "2026-12-20T07:07:45.427Z",
       "handled": true,
       "handledAt": "2026-12-20T07:08:22.629Z"
+    },
+    {
+      "id": "n202612201113-fe45",
+      "bot": "cutscene-bot",
+      "kind": "question",
+      "text": "Approve BN3D intro storyboard?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-20T11:13:01.441Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
