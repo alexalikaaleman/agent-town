@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T02:22:39.507Z",
+  "updatedAt": "2026-12-20T03:27:10.978Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -352,13 +352,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "v65 Hermosa Greenbelt & roads",
+      "state": "done",
+      "text": "v65 Greenbelt PASS; next: Pier/PCH biz",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T02:01:28.171Z",
-      "since": "2026-12-20T02:01:28.171Z"
+      "ts": "2026-12-20T03:27:10.978Z",
+      "since": "2026-12-20T03:27:10.978Z"
     }
   }
 }
