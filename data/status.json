@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:32:41.499Z",
+  "updatedAt": "2026-12-20T11:47:27.059Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Building v67 mobile freeze fix",
+      "state": "done",
+      "text": "v67 freeze fix uploaded; next: Alex pho…",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T10:50:10.600Z",
-      "since": "2026-12-20T10:50:10.600Z"
+      "ts": "2026-12-20T11:47:27.059Z",
+      "since": "2026-12-20T11:47:27.059Z"
     }
   }
 }
