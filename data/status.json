@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T03:31:35.458Z",
+  "updatedAt": "2026-12-20T06:14:38.907Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -352,13 +352,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "v66 Pier Ave & PCH biz + roads",
+      "state": "needs-alex",
+      "text": "Review v66 Plaza Hermosa aerials",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-20T03:31:35.458Z",
-      "since": "2026-12-20T03:31:35.458Z"
+      "needs": {
+        "id": "n202612200614-8b75",
+        "kind": "question"
+      },
+      "ts": "2026-12-20T06:14:38.907Z",
+      "since": "2026-12-20T06:14:38.907Z"
     }
   }
 }

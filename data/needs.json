@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T23:54:15.038Z",
+  "updatedAt": "2026-12-20T06:14:38.907Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1691,6 +1691,16 @@
       "ts": "2026-12-19T21:55:57.966Z",
       "handled": true,
       "handledAt": "2026-12-19T23:54:15.038Z"
+    },
+    {
+      "id": "n202612200614-8b75",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "Review v66 Plaza Hermosa aerials",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-20T06:14:38.907Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
