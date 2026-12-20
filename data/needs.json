@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:24:07.049Z",
+  "updatedAt": "2026-12-20T15:01:19.828Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1759,8 +1759,8 @@
       "text": "Confirm go & 55% cap for BN3D intro?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-20T12:24:07.049Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-20T15:01:19.828Z"
     }
   ]
 }
