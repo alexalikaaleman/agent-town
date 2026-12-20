@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:08:22.629Z",
+  "updatedAt": "2026-12-20T07:59:18.666Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -353,11 +353,11 @@
     },
     "busbot": {
       "state": "working",
-      "text": "Folding 2 WTF resizes into v66",
+      "text": "v66 poke-through fix",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T07:08:22.629Z",
+      "ts": "2026-12-20T07:59:18.666Z",
       "since": "2026-12-20T07:08:22.629Z"
     }
   }
