@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:08:22.629Z",
+  "updatedAt": "2026-12-20T11:06:06.933Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1679,8 +1679,8 @@
       "text": "Weekly usage going fast",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-19T20:35:37.643Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-20T11:06:06.933Z"
     },
     {
       "id": "n202612192155-6248",

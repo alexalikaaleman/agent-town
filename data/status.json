@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T10:50:10.600Z",
+  "updatedAt": "2026-12-20T11:06:06.933Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -112,16 +112,13 @@
       "since": "2026-12-13T17:39:15.808Z"
     },
     "chief-of-staff": {
-      "state": "needs-alex",
-      "text": "Weekly usage going fast",
-      "project": "Bus Ninja 3D",
+      "state": "done",
+      "text": "Usage call done; next: daily check",
+      "project": null,
       "with": [],
-      "needs": {
-        "id": "n202612192035-88b2",
-        "kind": "urgent"
-      },
-      "ts": "2026-12-19T20:35:37.643Z",
-      "since": "2026-12-19T20:35:37.643Z"
+      "needs": null,
+      "ts": "2026-12-20T11:06:06.933Z",
+      "since": "2026-12-20T11:06:06.933Z"
     },
     "brainstorm-bot": {
       "state": "done",
