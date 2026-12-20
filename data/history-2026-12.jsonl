@@ -553,3 +553,4 @@
 {"ts":"2026-12-20T12:10:14.005Z","bot":"busbot","state":"working","text":"v68 safe perf fixes (cap 45%)","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T12:13:24.517Z","bot":"busbot","needId":"n202612201213-0db9","state":"needs-alex","text":"v68 perf questions before continuing","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-20T12:18:29.938Z","bot":"busbot","state":"working","text":"v68 perf + Greenbelt LOD prototype","project":"Bus Ninja 3D","handled":"n202612201213-0db9"}
+{"ts":"2026-12-20T12:24:07.049Z","bot":"cutscene-bot","needId":"n202612201224-d7f1","state":"needs-alex","text":"Confirm go & 55% cap for BN3D intro?","project":"Bus Ninja 3D","needs":"question"}

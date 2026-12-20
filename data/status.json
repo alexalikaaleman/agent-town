@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:18:29.938Z",
+  "updatedAt": "2026-12-20T12:24:07.049Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -46,13 +46,16 @@
       "since": "2026-12-20T11:32:41.499Z"
     },
     "cutscene-bot": {
-      "state": "done",
-      "text": "C-num dropped; next: wait go & cap",
+      "state": "needs-alex",
+      "text": "Confirm go & 55% cap for BN3D intro?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-20T11:32:36.337Z",
-      "since": "2026-12-20T11:32:36.337Z"
+      "needs": {
+        "id": "n202612201224-d7f1",
+        "kind": "question"
+      },
+      "ts": "2026-12-20T12:24:07.049Z",
+      "since": "2026-12-20T12:24:07.049Z"
     },
     "robotemplate": {
       "state": "done",
