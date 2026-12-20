@@ -540,3 +540,4 @@
 {"ts":"2026-12-20T11:09:59.461Z","bot":"playtest-qa-bot","state":"working","text":"Nightly changelog check"}
 {"ts":"2026-12-20T11:12:01.825Z","bot":"cutscene-bot","state":"working","text":"Drafting BN3D intro storyboard","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T11:13:01.441Z","bot":"cutscene-bot","needId":"n202612201113-fe45","state":"needs-alex","text":"Approve BN3D intro storyboard?","project":"Bus Ninja 3D","needs":"question"}
+{"ts":"2026-12-20T11:18:47.689Z","bot":"playtest-qa-bot","state":"done","text":"Nightly check done; idle, nothing queued"}
