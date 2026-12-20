@@ -533,3 +533,4 @@
 {"ts":"2026-12-20T07:07:45.427Z","bot":"busbot","needId":"n202612200707-d689","state":"needs-alex","text":"Level editor export: v66 or v67?","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-20T07:08:22.629Z","bot":"busbot","state":"working","text":"Folding 2 WTF resizes into v66","project":"Bus Ninja 3D","handled":"n202612200707-d689"}
 {"ts":"2026-12-20T07:59:18.666Z","bot":"busbot","state":"working","text":"v66 poke-through fix","project":"Bus Ninja 3D"}
+{"ts":"2026-12-20T09:54:02.732Z","bot":"busbot","state":"done","text":"v66 uploaded; next: Alex review","project":"Bus Ninja 3D"}
