@@ -572,3 +572,4 @@
 {"ts":"2026-12-20T18:58:16.013Z","bot":"busbot","needId":"n202612201858-e7d8","state":"needs-alex","text":"v70 dev ready; confirm final scope","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-20T19:06:15.446Z","bot":"busbot","state":"working","text":"v70 final fixes, gates & Drive","project":"Bus Ninja 3D","handled":"n202612201858-e7d8"}
 {"ts":"2026-12-20T19:10:05.730Z","bot":"cutscene-bot","state":"working","text":"Reviewing BN3D intro v2 video","project":"Bus Ninja 3D"}
+{"ts":"2026-12-20T19:37:11.490Z","bot":"cutscene-bot","state":"working","text":"Rebuilding BN3D intro v3 (fixing v2)","project":"Bus Ninja 3D"}
