@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:07:50.033Z",
+  "updatedAt": "2026-12-20T12:10:14.005Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "v68 stopped; next: wait GitWriter & Alex",
+      "state": "working",
+      "text": "v68 safe perf fixes (cap 45%)",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T12:07:50.033Z",
-      "since": "2026-12-20T12:07:50.033Z"
+      "ts": "2026-12-20T12:10:14.005Z",
+      "since": "2026-12-20T12:10:14.005Z"
     }
   }
 }
