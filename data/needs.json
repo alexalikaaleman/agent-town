@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:06:15.446Z",
+  "updatedAt": "2026-12-20T19:48:52.214Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1781,6 +1781,16 @@
       "ts": "2026-12-20T18:58:16.013Z",
       "handled": true,
       "handledAt": "2026-12-20T19:06:15.446Z"
+    },
+    {
+      "id": "n202612201948-e3f8",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v70 NOT READY: test now or fix 2 spots?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-20T19:48:52.214Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

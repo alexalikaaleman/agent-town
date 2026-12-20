@@ -575,3 +575,4 @@
 {"ts":"2026-12-20T19:37:11.490Z","bot":"cutscene-bot","state":"working","text":"Rebuilding BN3D intro v3 (fixing v2)","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T19:43:59.670Z","bot":"cutscene-bot","state":"done","text":"BN3D intro v3 done; idle, nothing queued","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T19:47:49.690Z","bot":"busbot","state":"done","text":"v70 built; next: Alex loads, publishes","project":"Bus Ninja 3D"}
+{"ts":"2026-12-20T19:48:52.214Z","bot":"busbot","needId":"n202612201948-e3f8","state":"needs-alex","text":"v70 NOT READY: test now or fix 2 spots?","project":"Bus Ninja 3D","needs":"question"}
