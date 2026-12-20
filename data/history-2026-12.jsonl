@@ -549,3 +549,4 @@
 {"ts":"2026-12-20T11:47:27.059Z","bot":"busbot","state":"done","text":"v67 freeze fix uploaded; next: Alex pho…","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T11:57:41.150Z","bot":"busbot","state":"done","text":"v67 bug hunt done; idle, nothing queued","project":"Bus Ninja 3D"}
 {"ts":"2026-12-20T12:06:40.720Z","bot":"busbot","state":"working","text":"Starting v68 perf build (cap 45%)","project":"Bus Ninja 3D"}
+{"ts":"2026-12-20T12:07:50.033Z","bot":"busbot","state":"done","text":"v68 stopped; next: wait GitWriter & Alex","project":"Bus Ninja 3D"}
