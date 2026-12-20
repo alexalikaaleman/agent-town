@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:26:19.575Z",
+  "updatedAt": "2026-12-20T11:31:01.098Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1729,6 +1729,16 @@
       "text": "Need C-number for BN3D intro",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-20T11:26:19.575Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612201131-a795",
+      "bot": "game-build-bible",
+      "kind": "question",
+      "text": "Reply to Cutscene Bot on BN3D?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-20T11:31:01.098Z",
       "handled": false,
       "handledAt": null
     }

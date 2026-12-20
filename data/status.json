@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:26:19.575Z",
+  "updatedAt": "2026-12-20T11:31:01.098Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -37,13 +37,16 @@
       "since": "2026-11-28T06:07:46.842Z"
     },
     "game-build-bible": {
-      "state": "done",
-      "text": "BN3D list sent; idle, nothing queued",
+      "state": "needs-alex",
+      "text": "Reply to Cutscene Bot on BN3D?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-11-28T09:09:31.085Z",
-      "since": "2026-11-28T09:09:31.085Z"
+      "needs": {
+        "id": "n202612201131-a795",
+        "kind": "question"
+      },
+      "ts": "2026-12-20T11:31:01.098Z",
+      "since": "2026-12-20T11:31:01.098Z"
     },
     "cutscene-bot": {
       "state": "needs-alex",
