@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:31:01.098Z",
+  "updatedAt": "2026-12-20T11:32:36.337Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1729,8 +1729,8 @@
       "text": "Need C-number for BN3D intro",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-20T11:26:19.575Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-20T11:32:36.337Z"
     },
     {
       "id": "n202612201131-a795",

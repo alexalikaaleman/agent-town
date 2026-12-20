@@ -544,3 +544,4 @@
 {"ts":"2026-12-20T11:26:10.852Z","bot":"cutscene-bot","state":"working","text":"Storyboard approved; checking C#","project":"Bus Ninja 3D","handled":"n202612201113-fe45"}
 {"ts":"2026-12-20T11:26:19.575Z","bot":"cutscene-bot","needId":"n202612201126-b63a","state":"needs-alex","text":"Need C-number for BN3D intro","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-20T11:31:01.098Z","bot":"game-build-bible","needId":"n202612201131-a795","state":"needs-alex","text":"Reply to Cutscene Bot on BN3D?","project":"Bus Ninja 3D","needs":"question"}
+{"ts":"2026-12-20T11:32:36.337Z","bot":"cutscene-bot","state":"done","text":"C-num dropped; next: wait go & cap","project":"Bus Ninja 3D","handled":"n202612201126-b63a"}
