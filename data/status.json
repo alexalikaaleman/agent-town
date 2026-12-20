@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T22:30:34.939Z",
+  "updatedAt": "2026-12-20T23:14:29.225Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "v70 in Drive; next: Alex iPad test",
+      "state": "working",
+      "text": "v70: finishing Greenbelt crossings",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T22:30:34.939Z",
-      "since": "2026-12-20T22:30:34.939Z"
+      "ts": "2026-12-20T23:14:29.225Z",
+      "since": "2026-12-20T23:14:29.225Z"
     }
   }
 }
