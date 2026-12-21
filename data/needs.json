@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T04:21:56.515Z",
+  "updatedAt": "2026-12-21T05:28:25.913Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1819,8 +1819,8 @@
       "text": "v70: pick second-world load mode",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-21T03:01:09.847Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-21T05:28:25.913Z"
     },
     {
       "id": "n202612210421-b983",
