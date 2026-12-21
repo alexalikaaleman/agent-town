@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T21:32:07.641Z",
+  "updatedAt": "2026-12-21T21:34:24.225Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "v71 PCH-N done; next: Anita W refs",
-      "project": "Bus Ninja 3D",
+      "state": "working",
+      "text": "Anita west photo package",
+      "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-21T21:31:17.022Z",
-      "since": "2026-12-21T21:31:17.022Z"
+      "ts": "2026-12-21T21:34:24.225Z",
+      "since": "2026-12-21T21:34:24.225Z"
     },
     "garage-sale-bot": {
       "state": "done",
