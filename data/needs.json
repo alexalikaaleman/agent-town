@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T06:40:53.090Z",
+  "updatedAt": "2026-12-21T07:00:27.001Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1849,8 +1849,8 @@
       "text": "v70: ship now vs 1% final check",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-21T06:40:53.090Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-21T07:00:27.001Z"
     }
   ]
 }

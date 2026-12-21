@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T06:40:53.090Z",
+  "updatedAt": "2026-12-21T07:00:27.001Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "v70: ship now vs 1% final check",
+      "state": "working",
+      "text": "v70: fix 1.4s frame + 11.5cm probe",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612210640-8b52",
-        "kind": "question"
-      },
-      "ts": "2026-12-21T06:40:53.090Z",
-      "since": "2026-12-21T06:40:53.090Z"
+      "needs": null,
+      "ts": "2026-12-21T07:00:27.001Z",
+      "since": "2026-12-21T07:00:27.001Z"
     }
   }
 }
