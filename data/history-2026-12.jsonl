@@ -609,3 +609,4 @@
 {"ts":"2026-12-21T18:23:17.693Z","bot":"alika-treed-business-bot","state":"done","text":"Sales check done; idle, nothing queued","project":"Alika TreeD"}
 {"ts":"2026-12-21T19:20:38.731Z","bot":"chief-of-staff","state":"working","text":"Weekly bot rundown"}
 {"ts":"2026-12-21T19:22:07.337Z","bot":"chief-of-staff","state":"done","text":"Mon rundown done; next: daily check"}
+{"ts":"2026-12-21T19:22:58.784Z","bot":"chief-of-staff","state":"done","text":"Mon rundown sent; next: daily check"}
