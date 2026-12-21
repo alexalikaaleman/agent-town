@@ -597,3 +597,4 @@
 {"ts":"2026-12-21T06:40:53.090Z","bot":"busbot","needId":"n202612210640-8b52","state":"needs-alex","text":"v70: ship now vs 1% final check","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-21T07:00:27.001Z","bot":"busbot","state":"working","text":"v70: fix 1.4s frame + 11.5cm probe","project":"Bus Ninja 3D","handled":"n202612210640-8b52"}
 {"ts":"2026-12-21T08:50:57.790Z","bot":"brainstorm-bot","state":"working","text":"Capture Leimilia game pitch"}
+{"ts":"2026-12-21T08:51:43.497Z","bot":"brainstorm-bot","state":"done","text":"Pitch done; idle, nothing queued"}
