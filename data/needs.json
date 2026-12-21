@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T03:01:09.847Z",
+  "updatedAt": "2026-12-21T04:21:56.515Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1819,6 +1819,16 @@
       "text": "v70: pick second-world load mode",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-21T03:01:09.847Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612210421-b983",
+      "bot": "robo-helper-bot",
+      "kind": "question",
+      "text": "Weekly audit: 1 new proposal",
+      "project": null,
+      "ts": "2026-12-21T04:21:56.515Z",
       "handled": false,
       "handledAt": null
     }
