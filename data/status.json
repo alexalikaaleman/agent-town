@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T07:00:27.001Z",
+  "updatedAt": "2026-12-21T08:50:57.790Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -121,16 +121,16 @@
       "since": "2026-12-20T20:28:15.047Z"
     },
     "brainstorm-bot": {
-      "state": "done",
-      "text": "BN3D debate input done; idle",
-      "project": "Bus Ninja 3D",
+      "state": "working",
+      "text": "Capture Leimilia game pitch",
+      "project": null,
       "with": [],
       "needs": {
         "id": "n202611060327-1bb8",
         "kind": "question"
       },
-      "ts": "2026-11-22T05:11:50.365Z",
-      "since": "2026-11-22T05:11:50.365Z"
+      "ts": "2026-12-21T08:50:57.790Z",
+      "since": "2026-12-21T08:50:57.790Z"
     },
     "google-drive-manager": {
       "state": "blocked",
