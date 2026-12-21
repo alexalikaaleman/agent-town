@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T16:21:39.563Z",
+  "updatedAt": "2026-12-21T18:21:39.670Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -142,16 +142,16 @@
       "since": "2026-11-29T10:33:11.342Z"
     },
     "alika-treed-business-bot": {
-      "state": "done",
-      "text": "Resumed; next: wait Alex Etsy pick",
-      "project": null,
+      "state": "working",
+      "text": "Weekly sales check",
+      "project": "Alika TreeD",
       "with": [],
       "needs": {
         "id": "n202611031031-b755",
         "kind": "question"
       },
-      "ts": "2026-12-19T05:53:59.515Z",
-      "since": "2026-12-19T05:53:59.515Z"
+      "ts": "2026-12-21T18:21:39.670Z",
+      "since": "2026-12-21T18:21:39.670Z"
     },
     "bot-scout": {
       "state": "done",
