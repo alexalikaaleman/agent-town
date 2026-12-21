@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T02:57:11.949Z",
+  "updatedAt": "2026-12-21T03:01:09.847Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "v70: finishing Greenbelt crossings",
+      "state": "needs-alex",
+      "text": "v70: pick second-world load mode",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-20T23:14:29.225Z",
-      "since": "2026-12-20T23:14:29.225Z"
+      "needs": {
+        "id": "n202612210301-e482",
+        "kind": "question"
+      },
+      "ts": "2026-12-21T03:01:09.847Z",
+      "since": "2026-12-21T03:01:09.847Z"
     }
   }
 }
