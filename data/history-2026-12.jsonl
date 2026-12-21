@@ -600,3 +600,4 @@
 {"ts":"2026-12-21T08:51:43.497Z","bot":"brainstorm-bot","state":"done","text":"Pitch done; idle, nothing queued"}
 {"ts":"2026-12-21T08:51:59.875Z","bot":"busbot","state":"working","text":"Logging Mia the Maid idea","project":"Bus Ninja 3D"}
 {"ts":"2026-12-21T08:52:32.359Z","bot":"busbot","state":"done","text":"Mia the Maid logged; idle, nothing queu…","project":"Bus Ninja 3D"}
+{"ts":"2026-12-21T11:00:22.607Z","bot":"garage-sale-bot","state":"working","text":"Resetting weekly sale list"}

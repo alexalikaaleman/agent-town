@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:52:32.359Z",
+  "updatedAt": "2026-12-21T11:00:22.607Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -82,13 +82,13 @@
       "since": "2026-12-21T02:55:37.693Z"
     },
     "garage-sale-bot": {
-      "state": "done",
-      "text": "Sale list updated; next: 6am run",
+      "state": "working",
+      "text": "Resetting weekly sale list",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-19T14:05:13.567Z",
-      "since": "2026-12-19T14:05:13.567Z"
+      "ts": "2026-12-21T11:00:22.607Z",
+      "since": "2026-12-21T11:00:22.607Z"
     },
     "playtest-qa-bot": {
       "state": "done",
