@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T07:00:27.001Z",
+  "updatedAt": "2026-12-22T18:16:48.564Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -543,36 +543,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611210808-3802",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Detail levels for dense zones?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T08:08:57.220Z",
-      "handled": true,
-      "handledAt": "2026-11-21T08:10:59.905Z"
-    },
-    {
-      "id": "n202611210813-2f88",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Split big zones into cell batches?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T08:13:02.943Z",
-      "handled": true,
-      "handledAt": "2026-11-21T08:14:21.533Z"
-    },
-    {
-      "id": "n202611210820-2669",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "OK cell tracker setup?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T08:20:51.130Z",
-      "handled": true,
-      "handledAt": "2026-11-21T08:25:41.642Z"
-    },
-    {
       "id": "n202611210824-cc68",
       "bot": "game-build-bible",
       "kind": "question",
@@ -581,36 +551,6 @@
       "ts": "2026-11-21T08:24:28.040Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611210832-11a5",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "3 small map edge questions",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T08:32:24.526Z",
-      "handled": true,
-      "handledAt": "2026-11-21T08:45:54.076Z"
-    },
-    {
-      "id": "n202611210943-0b22",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Off-map roads: keep in data?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T09:43:24.980Z",
-      "handled": true,
-      "handledAt": "2026-11-21T17:29:44.647Z"
-    },
-    {
-      "id": "n202611212012-491e",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Tier A triangle budget choice",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T20:12:44.454Z",
-      "handled": true,
-      "handledAt": "2026-11-21T20:33:22.825Z"
     },
     {
       "id": "n202611212057-32be",
@@ -623,106 +563,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611212101-43a4",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "CAB speed-up option choice",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:01:43.653Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:04:09.004Z"
-    },
-    {
-      "id": "n202611212110-6d13",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Parallel rule vs old one-at-a-time",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:10:41.667Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:12:38.290Z"
-    },
-    {
-      "id": "n202611212114-f188",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "GBB v2.3 needs Alex yes",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:14:42.248Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:15:47.477Z"
-    },
-    {
-      "id": "n202611212115-cd09",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Say yes to MasterBot for core v2.3",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:15:05.603Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:16:11.886Z"
-    },
-    {
-      "id": "n202611212141-09ca",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Z_S6E4 houses look OK",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:41:12.765Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:44:06.728Z"
-    },
-    {
-      "id": "n202611212144-58b9",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Pick which tall buildings get detail",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:44:24.644Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:46:33.384Z"
-    },
-    {
-      "id": "n202611212148-de28",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Tree types side-by-side go-ahead",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:48:33.042Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:50:40.618Z"
-    },
-    {
-      "id": "n202611212151-386f",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Z_S6E4 storefront looks OK",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:51:38.584Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:53:05.577Z"
-    },
-    {
-      "id": "n202611212152-eda7",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Yard grass sample go-ahead",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T21:52:07.222Z",
-      "handled": true,
-      "handledAt": "2026-11-21T21:54:07.173Z"
-    },
-    {
-      "id": "n202611212219-4450",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Who edits the shared coast files?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T22:19:13.868Z",
-      "handled": true,
-      "handledAt": "2026-11-21T22:23:29.869Z"
-    },
-    {
       "id": "n202611212344-c01e",
       "bot": "game-build-bible",
       "kind": "question",
@@ -731,16 +571,6 @@
       "ts": "2026-11-21T23:44:30.396Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611212349-b4d6",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "House faces: guess rule and order",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-21T23:49:08.578Z",
-      "handled": true,
-      "handledAt": "2026-11-21T23:55:43.565Z"
     },
     {
       "id": "n202611212358-e3bc",
@@ -753,96 +583,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611220005-f432",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "OK new zone workflow plan?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:05:20.222Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:06:47.584Z"
-    },
-    {
-      "id": "n202611220007-ee28",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "OK workflow plan v2?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:07:09.223Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:08:07.433Z"
-    },
-    {
-      "id": "n202611220013-17c0",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Corner house photo dates?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:13:15.322Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:15:26.103Z"
-    },
-    {
-      "id": "n202611220013-ba2c",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Corner house photo dates?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:13:37.392Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:15:31.285Z"
-    },
-    {
-      "id": "n202611220016-1845",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK Bus Ninja core corrections?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:16:52.149Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:19:15.222Z"
-    },
-    {
-      "id": "n202611220017-41b4",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Rule bundle yes in MasterBot",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:17:15.026Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:20:16.698Z"
-    },
-    {
-      "id": "n202611220021-fb18",
-      "bot": "game-build-bible",
-      "kind": "urgent",
-      "text": "Zone cap block: raise or wait",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:21:20.648Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:22:06.512Z"
-    },
-    {
-      "id": "n202611220032-c2f9",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK GBB v2.5 relay rule?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:32:55.163Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:33:15.971Z"
-    },
-    {
-      "id": "n202611220043-9a5d",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Cap question from GitWriter",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:43:15.920Z",
-      "handled": true,
-      "handledAt": "2026-11-22T00:44:07.352Z"
-    },
-    {
       "id": "n202611220044-676f",
       "bot": "masterbot",
       "kind": "question",
@@ -851,26 +591,6 @@
       "ts": "2026-11-22T00:44:20.254Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611220045-9e8c",
-      "bot": "cutscene-bot",
-      "kind": "question",
-      "text": "OK judging fixes for my core?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T00:45:14.482Z",
-      "handled": true,
-      "handledAt": "2026-11-22T07:30:28.567Z"
-    },
-    {
-      "id": "n202611220124-a0c2",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "Track S look board yes/no",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T01:24:13.102Z",
-      "handled": true,
-      "handledAt": "2026-11-22T01:44:44.697Z"
     },
     {
       "id": "n202611220135-c02c",
@@ -883,16 +603,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611220153-3da9",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "OK for second wall photo sweep",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T01:53:52.396Z",
-      "handled": true,
-      "handledAt": "2026-11-22T01:54:15.148Z"
-    },
-    {
       "id": "n202611220309-9ce4",
       "bot": "concept-art-bot",
       "kind": "question",
@@ -901,66 +611,6 @@
       "ts": "2026-11-22T03:09:14.403Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611220455-e1f7",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK Bus Ninja bot redesign?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T04:55:29.690Z",
-      "handled": true,
-      "handledAt": "2026-11-22T04:57:27.605Z"
-    },
-    {
-      "id": "n202611220457-802e",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK Bus Ninja method v2?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T04:57:31.488Z",
-      "handled": true,
-      "handledAt": "2026-11-22T05:06:30.292Z"
-    },
-    {
-      "id": "n202611220506-da70",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK whole-map plan v05?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T05:06:20.262Z",
-      "handled": true,
-      "handledAt": "2026-11-22T05:16:55.214Z"
-    },
-    {
-      "id": "n202611220516-b634",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "BN3D top 10 plan: pick one",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T05:16:58.780Z",
-      "handled": true,
-      "handledAt": "2026-11-22T07:25:59.266Z"
-    },
-    {
-      "id": "n202611220726-e9f7",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "BN3D one plan: yes or no",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T07:26:51.050Z",
-      "handled": true,
-      "handledAt": "2026-11-22T07:31:10.723Z"
-    },
-    {
-      "id": "n202611220731-cb90",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Undo earlier core edits too?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T07:31:50.571Z",
-      "handled": true,
-      "handledAt": "2026-11-22T07:36:02.399Z"
     },
     {
       "id": "n202611222023-fd8d",
@@ -1851,6 +1501,16 @@
       "ts": "2026-12-21T06:40:53.090Z",
       "handled": true,
       "handledAt": "2026-12-21T07:00:27.001Z"
+    },
+    {
+      "id": "n202612221816-3da2",
+      "bot": "bot-scout",
+      "kind": "question",
+      "text": "Weekly picks await Alex review",
+      "project": "weekly-scout",
+      "ts": "2026-12-22T18:16:48.564Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

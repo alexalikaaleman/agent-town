@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T18:16:27.319Z",
+  "updatedAt": "2026-12-22T18:16:48.564Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -154,16 +154,16 @@
       "since": "2026-12-21T18:23:17.693Z"
     },
     "bot-scout": {
-      "state": "working",
-      "text": "Weekly template post",
+      "state": "needs-alex",
+      "text": "Weekly picks await Alex review",
       "project": "weekly-scout",
       "with": [],
       "needs": {
-        "id": "n202611241821-abf3",
+        "id": "n202612221816-3da2",
         "kind": "question"
       },
-      "ts": "2026-12-22T18:16:27.319Z",
-      "since": "2026-12-22T18:16:27.319Z"
+      "ts": "2026-12-22T18:16:48.564Z",
+      "since": "2026-12-22T18:16:48.564Z"
     },
     "hustle-bot": {
       "state": "needs-alex",
