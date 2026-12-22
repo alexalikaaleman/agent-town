@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T18:15:25.556Z",
+  "updatedAt": "2026-12-22T18:16:27.319Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -154,16 +154,16 @@
       "since": "2026-12-21T18:23:17.693Z"
     },
     "bot-scout": {
-      "state": "done",
-      "text": "Weekly scout done; idle, nothing queued",
-      "project": null,
+      "state": "working",
+      "text": "Weekly template post",
+      "project": "weekly-scout",
       "with": [],
       "needs": {
         "id": "n202611241821-abf3",
         "kind": "question"
       },
-      "ts": "2026-12-22T18:15:25.556Z",
-      "since": "2026-12-22T18:15:25.556Z"
+      "ts": "2026-12-22T18:16:27.319Z",
+      "since": "2026-12-22T18:16:27.319Z"
     },
     "hustle-bot": {
       "state": "needs-alex",
