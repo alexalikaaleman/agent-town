@@ -639,3 +639,4 @@
 {"ts":"2026-12-22T11:15:00.356Z","bot":"playtest-qa-bot","state":"done","text":"Changelog check done; idle, nothing que…"}
 {"ts":"2026-12-22T12:25:37.092Z","bot":"busbot","state":"done","text":"v72 checks: Anita holes found; next: fix","project":"Bus Ninja 3D"}
 {"ts":"2026-12-22T12:56:03.158Z","bot":"masterbot","state":"working","text":"FSD v15 vs v12 research"}
+{"ts":"2026-12-22T12:56:21.836Z","bot":"busbot","state":"done","text":"v72 ready on Drive; next: Alex publish","project":"Bus Ninja 3D"}
