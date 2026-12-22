@@ -636,3 +636,4 @@
 {"ts":"2026-12-22T09:35:57.088Z","bot":"busbot","state":"working","text":"Checking live version & profiling FPS","project":"Bus Ninja 3D"}
 {"ts":"2026-12-22T09:56:05.156Z","bot":"busbot","state":"working","text":"v72 FPS boost building","project":"Bus Ninja 3D"}
 {"ts":"2026-12-22T11:07:29.322Z","bot":"playtest-qa-bot","state":"working","text":"Nightly changelog check"}
+{"ts":"2026-12-22T11:15:00.356Z","bot":"playtest-qa-bot","state":"done","text":"Changelog check done; idle, nothing que…"}
