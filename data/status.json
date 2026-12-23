@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T20:04:28.148Z",
+  "updatedAt": "2026-12-23T20:11:18.358Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "Grok Build R2 declined; awaiting v73 go",
+      "state": "needs-alex",
+      "text": "Pick Grok+R2 or full Cloudflare",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-23T20:04:28.148Z",
-      "since": "2026-12-23T20:04:28.148Z"
+      "needs": {
+        "id": "n202612232011-6102",
+        "kind": "question"
+      },
+      "ts": "2026-12-23T20:11:18.358Z",
+      "since": "2026-12-23T20:11:18.358Z"
     }
   }
 }
