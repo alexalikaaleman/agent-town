@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:33:27.647Z",
+  "updatedAt": "2026-12-23T21:35:48.169Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "v72 R2 passed; ok drop git assets?",
+      "state": "working",
+      "text": "Trimming branch & generating Publish",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612232132-1e92",
-        "kind": "question"
-      },
-      "ts": "2026-12-23T21:32:58.948Z",
-      "since": "2026-12-23T21:32:58.948Z"
+      "needs": null,
+      "ts": "2026-12-23T21:35:48.169Z",
+      "since": "2026-12-23T21:35:48.169Z"
     }
   }
 }
