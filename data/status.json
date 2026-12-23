@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:33:10.717Z",
+  "updatedAt": "2026-12-23T08:31:04.497Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,16 @@
       "since": "2026-12-15T13:46:50.541Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "FSD v15 review done; idle, no queue",
+      "state": "working",
+      "text": "Animal-vision app handoff",
       "project": null,
       "with": [],
       "needs": {
         "id": "n202612191932-7090",
         "kind": "question"
       },
-      "ts": "2026-12-22T13:01:29.293Z",
-      "since": "2026-12-22T13:01:29.293Z"
+      "ts": "2026-12-23T08:31:04.497Z",
+      "since": "2026-12-23T08:31:04.497Z"
     },
     "game-revision-logger": {
       "state": "done",
