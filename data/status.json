@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T19:32:35.740Z",
+  "updatedAt": "2026-12-23T19:51:32.396Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Launching BN3D on Grok Build",
+      "state": "needs-alex",
+      "text": "Grok Build 50MB limit: use R2?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-23T19:32:35.740Z",
-      "since": "2026-12-23T19:24:22.965Z"
+      "needs": {
+        "id": "n202612231951-04f5",
+        "kind": "question"
+      },
+      "ts": "2026-12-23T19:51:32.396Z",
+      "since": "2026-12-23T19:51:32.396Z"
     }
   }
 }
