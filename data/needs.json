@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T18:16:48.564Z",
+  "updatedAt": "2026-12-23T18:58:21.104Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -633,16 +633,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611222028-bb4a",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "GitWriter photo rule: Alex OK?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T20:28:25.437Z",
-      "handled": true,
-      "handledAt": "2026-11-22T20:34:24.541Z"
-    },
-    {
       "id": "n202611222033-f2fd",
       "bot": "chief-of-staff",
       "kind": "urgent",
@@ -651,16 +641,6 @@
       "ts": "2026-11-22T20:33:01.087Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611222047-2a65",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Zone process ready for yes",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T20:47:38.047Z",
-      "handled": true,
-      "handledAt": "2026-11-22T20:50:31.328Z"
     },
     {
       "id": "n202611222100-4de0",
@@ -683,46 +663,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611222139-5cf2",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Legal photo sources pick",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T21:39:42.383Z",
-      "handled": true,
-      "handledAt": "2026-11-22T21:45:15.815Z"
-    },
-    {
-      "id": "n202611222146-84eb",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Source rules + Drive zip OK",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T21:46:47.756Z",
-      "handled": true,
-      "handledAt": "2026-11-22T21:48:38.222Z"
-    },
-    {
-      "id": "n202611222245-8dbc",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Loosen photo rule to Google-only?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T22:45:11.800Z",
-      "handled": true,
-      "handledAt": "2026-11-22T22:45:50.652Z"
-    },
-    {
-      "id": "n202611222245-f489",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Restore 24 REDO buildings + walls?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-22T22:45:36.593Z",
-      "handled": true,
-      "handledAt": "2026-11-22T22:47:46.792Z"
-    },
-    {
       "id": "n202611230135-6a44",
       "bot": "masterbot",
       "kind": "question",
@@ -731,26 +671,6 @@
       "ts": "2026-11-23T01:35:32.324Z",
       "handled": true,
       "handledAt": "2026-11-24T01:36:21.533Z"
-    },
-    {
-      "id": "n202611230250-bcbd",
-      "bot": "cutscene-bot",
-      "kind": "question",
-      "text": "OK to make BN3D player anim clips?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-23T02:50:18.244Z",
-      "handled": true,
-      "handledAt": "2026-11-23T03:01:08.759Z"
-    },
-    {
-      "id": "n202611230339-d478",
-      "bot": "cutscene-bot",
-      "kind": "question",
-      "text": "Clip remake approval",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-23T03:39:51.734Z",
-      "handled": true,
-      "handledAt": "2026-11-23T03:41:51.603Z"
     },
     {
       "id": "n202611240136-17f6",
@@ -1509,6 +1429,16 @@
       "text": "Weekly picks await Alex review",
       "project": "weekly-scout",
       "ts": "2026-12-22T18:16:48.564Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612231858-e636",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v73 scope check: 71.5%/73% cap left",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-23T18:58:21.104Z",
       "handled": false,
       "handledAt": null
     }
