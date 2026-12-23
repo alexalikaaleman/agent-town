@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:41:10.750Z",
+  "updatedAt": "2026-12-23T21:51:21.857Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "v72 Grok Build ready to Publish",
+      "state": "done",
+      "text": "v72 live Grok Build; next: v73 map",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612232141-da61",
-        "kind": "urgent"
-      },
-      "ts": "2026-12-23T21:41:06.589Z",
-      "since": "2026-12-23T21:41:06.589Z"
+      "needs": null,
+      "ts": "2026-12-23T21:51:21.857Z",
+      "since": "2026-12-23T21:51:21.857Z"
     }
   }
 }
