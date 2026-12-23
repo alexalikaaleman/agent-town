@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T22:45:08.892Z",
+  "updatedAt": "2026-12-23T22:45:33.834Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,12 +74,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "v73.1 look check done; next: reply BusB…",
-      "project": "bus-ninja-3d",
+      "text": "v73.1 check done; next: v74.x scout",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-23T22:45:08.892Z",
-      "since": "2026-12-23T22:45:08.892Z"
+      "ts": "2026-12-23T22:45:33.834Z",
+      "since": "2026-12-23T22:45:33.834Z"
     },
     "garage-sale-bot": {
       "state": "done",
