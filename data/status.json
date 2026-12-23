@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T08:46:37.127Z",
+  "updatedAt": "2026-12-23T08:46:47.533Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,15 +17,15 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "Animal-vision sent GW; next: wait link",
+      "text": "Animal-vision ready; idle, no queue",
       "project": null,
       "with": [],
       "needs": {
         "id": "n202612191932-7090",
         "kind": "question"
       },
-      "ts": "2026-12-23T08:33:04.847Z",
-      "since": "2026-12-23T08:33:04.847Z"
+      "ts": "2026-12-23T08:46:47.533Z",
+      "since": "2026-12-23T08:46:47.533Z"
     },
     "game-revision-logger": {
       "state": "done",
