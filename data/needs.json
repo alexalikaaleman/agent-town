@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T18:58:21.104Z",
+  "updatedAt": "2026-12-23T19:24:22.965Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1439,8 +1439,8 @@
       "text": "v73 scope check: 71.5%/73% cap left",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-23T18:58:21.104Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-23T19:24:22.965Z"
     }
   ]
 }

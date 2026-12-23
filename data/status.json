@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T18:58:21.104Z",
+  "updatedAt": "2026-12-23T19:24:22.965Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "v73 scope check: 71.5%/73% cap left",
+      "state": "working",
+      "text": "v73 backup & 143-zone ground audit",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612231858-e636",
-        "kind": "question"
-      },
-      "ts": "2026-12-23T18:58:21.104Z",
-      "since": "2026-12-23T18:58:21.104Z"
+      "needs": null,
+      "ts": "2026-12-23T19:24:22.965Z",
+      "since": "2026-12-23T19:24:22.965Z"
     }
   }
 }
