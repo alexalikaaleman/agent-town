@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:43:00.244Z",
+  "updatedAt": "2026-12-24T01:51:31.623Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "v73.3 prepped; next: CAB look-check",
+      "state": "working",
+      "text": "v73.3 map dropdown fix verify",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-24T01:42:01.424Z",
-      "since": "2026-12-24T01:42:01.424Z"
+      "ts": "2026-12-24T01:51:31.623Z",
+      "since": "2026-12-24T01:51:31.623Z"
     }
   }
 }
