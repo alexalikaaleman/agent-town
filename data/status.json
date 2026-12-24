@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T07:33:48.712Z",
+  "updatedAt": "2026-12-24T08:13:29.022Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "Sandbox A/B done; next: Alex decision",
+      "state": "working",
+      "text": "v74.1 B01 Group 1/3 photo-match running",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-24T07:33:48.712Z",
-      "since": "2026-12-24T07:33:48.712Z"
+      "ts": "2026-12-24T08:13:29.022Z",
+      "since": "2026-12-24T08:13:29.022Z"
     }
   }
 }
