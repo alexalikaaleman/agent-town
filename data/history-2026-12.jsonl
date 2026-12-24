@@ -699,3 +699,4 @@
 {"ts":"2026-12-24T03:03:20.282Z","bot":"busbot","state":"done","text":"B01 ref pack on R2; next: Grok Build v7…","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T03:10:26.020Z","bot":"busbot","state":"done","text":"Float diagnosis done; next: decide fix","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T03:12:06.024Z","bot":"busbot","state":"working","text":"Grok Build v74.1 B01 + shadow fix","project":"Bus Ninja 3D"}
+{"ts":"2026-12-24T04:58:34.307Z","bot":"busbot","needId":"n202612240458-6a6a","state":"needs-alex","text":"v74.1 B01 NOT READY; rules review","project":"Bus Ninja 3D","needs":"question"}

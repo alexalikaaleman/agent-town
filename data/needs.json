@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T00:36:25.886Z",
+  "updatedAt": "2026-12-24T04:58:34.307Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -661,16 +661,6 @@
       "ts": "2026-11-22T21:03:47.640Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611230135-6a44",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Daily bot-review session",
-      "project": null,
-      "ts": "2026-11-23T01:35:32.324Z",
-      "handled": true,
-      "handledAt": "2026-11-24T01:36:21.533Z"
     },
     {
       "id": "n202611240136-17f6",
@@ -1491,6 +1481,16 @@
       "ts": "2026-12-24T00:28:03.973Z",
       "handled": true,
       "handledAt": "2026-12-24T00:36:25.886Z"
+    },
+    {
+      "id": "n202612240458-6a6a",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v74.1 B01 NOT READY; rules review",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-24T04:58:34.307Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
