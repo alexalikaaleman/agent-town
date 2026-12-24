@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:15:07.095Z",
+  "updatedAt": "2026-12-24T01:30:36.848Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "v73.2 coords HUD pushed; next: publish…",
+      "state": "working",
+      "text": "v73.3 R2 upload + phone verify",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-24T01:15:07.095Z",
-      "since": "2026-12-24T01:15:07.095Z"
+      "ts": "2026-12-24T01:30:36.848Z",
+      "since": "2026-12-24T01:30:36.848Z"
     }
   }
 }
