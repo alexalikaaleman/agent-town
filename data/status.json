@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T05:42:09.514Z",
+  "updatedAt": "2026-12-24T07:08:45.897Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "Grok Build repo rules done; next: sandb…",
+      "state": "working",
+      "text": "Sandbox B2 one-shot A/B test running",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-24T05:42:09.514Z",
-      "since": "2026-12-24T05:42:09.514Z"
+      "ts": "2026-12-24T07:08:45.897Z",
+      "since": "2026-12-24T07:08:45.897Z"
     }
   }
 }
