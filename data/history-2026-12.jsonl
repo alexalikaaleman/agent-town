@@ -723,3 +723,4 @@
 {"ts":"2026-12-24T12:33:45.547Z","bot":"busbot","state":"working","text":"Fixing B01 lots (removing dash grids)","project":"Bus Ninja 3D","handled":"n202612241045-ed89"}
 {"ts":"2026-12-24T13:03:27.297Z","bot":"busbot","state":"done","text":"Stopped at 99% cap; B01 gated saved","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T13:40:26.353Z","bot":"busbot","state":"working","text":"Verifying cc3e210 stall render","project":"Bus Ninja 3D"}
+{"ts":"2026-12-24T14:55:27.691Z","bot":"busbot","state":"done","text":"v74.1 B01 built; publish submitted","project":"Bus Ninja 3D"}
