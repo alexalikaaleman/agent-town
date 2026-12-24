@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T05:09:02.984Z",
+  "updatedAt": "2026-12-24T08:40:24.749Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1491,6 +1491,16 @@
       "ts": "2026-12-24T04:58:34.307Z",
       "handled": true,
       "handledAt": "2026-12-24T05:09:02.984Z"
+    },
+    {
+      "id": "n202612240840-438d",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "Switch B01 to 1-bldg passes?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-24T08:40:24.749Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

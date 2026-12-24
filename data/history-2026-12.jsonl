@@ -712,3 +712,4 @@
 {"ts":"2026-12-24T07:33:48.712Z","bot":"busbot","state":"done","text":"Sandbox A/B done; next: Alex decision","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T08:13:29.022Z","bot":"busbot","state":"working","text":"v74.1 B01 Group 1/3 photo-match running","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T08:23:11.240Z","bot":"busbot","state":"working","text":"Verifying v74.1 B01 draft PR","project":"Bus Ninja 3D"}
+{"ts":"2026-12-24T08:40:24.749Z","bot":"busbot","needId":"n202612240840-438d","state":"needs-alex","text":"Switch B01 to 1-bldg passes?","project":"Bus Ninja 3D","needs":"question"}

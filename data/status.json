@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T08:23:11.240Z",
+  "updatedAt": "2026-12-24T08:40:24.749Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Verifying v74.1 B01 draft PR",
+      "state": "needs-alex",
+      "text": "Switch B01 to 1-bldg passes?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-24T08:23:11.240Z",
-      "since": "2026-12-24T08:13:29.022Z"
+      "needs": {
+        "id": "n202612240840-438d",
+        "kind": "question"
+      },
+      "ts": "2026-12-24T08:40:24.749Z",
+      "since": "2026-12-24T08:40:24.749Z"
     }
   }
 }
