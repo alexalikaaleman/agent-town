@@ -727,3 +727,4 @@
 {"ts":"2026-12-24T14:58:09.552Z","bot":"busbot","state":"done","text":"v74.1 B01 live; idle, nothing queued","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T20:24:34.789Z","bot":"chief-of-staff","state":"done","text":"Daily check done; next: Fri check"}
 {"ts":"2026-12-24T21:14:12.908Z","bot":"busbot","state":"working","text":"B01 Step 4 re-check audit","project":"Bus Ninja 3D"}
+{"ts":"2026-12-24T23:57:56.181Z","bot":"busbot","needId":"n202612242357-57a0","state":"needs-alex","text":"v74.2 ship choice: hybrid or wait","project":"Bus Ninja 3D","needs":"question"}

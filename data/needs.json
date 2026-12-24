@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:33:45.547Z",
+  "updatedAt": "2026-12-24T23:57:56.181Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1501,6 +1501,16 @@
       "ts": "2026-12-24T10:45:36.461Z",
       "handled": true,
       "handledAt": "2026-12-24T12:33:45.547Z"
+    },
+    {
+      "id": "n202612242357-57a0",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v74.2 ship choice: hybrid or wait",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-24T23:57:56.181Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
