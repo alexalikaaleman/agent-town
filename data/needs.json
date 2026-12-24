@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T08:40:24.749Z",
+  "updatedAt": "2026-12-24T08:41:14.148Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1499,8 +1499,8 @@
       "text": "Switch B01 to 1-bldg passes?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-24T08:40:24.749Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-24T08:41:14.148Z"
     }
   ]
 }
