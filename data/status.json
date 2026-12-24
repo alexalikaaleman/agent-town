@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:33:45.547Z",
+  "updatedAt": "2026-12-24T13:03:27.297Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Fixing B01 lots (removing dash grids)",
+      "state": "done",
+      "text": "Stopped at 99% cap; B01 gated saved",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-24T12:33:45.547Z",
-      "since": "2026-12-24T12:33:45.547Z"
+      "ts": "2026-12-24T13:03:27.297Z",
+      "since": "2026-12-24T13:03:27.297Z"
     }
   }
 }

@@ -721,3 +721,4 @@
 {"ts":"2026-12-24T11:06:37.352Z","bot":"playtest-qa-bot","state":"done","text":"Changelog check done; idle, nothing que…"}
 {"ts":"2026-12-24T11:06:44.635Z","bot":"playtest-qa-bot","state":"done","text":"Changelog done; idle, nothing queued"}
 {"ts":"2026-12-24T12:33:45.547Z","bot":"busbot","state":"working","text":"Fixing B01 lots (removing dash grids)","project":"Bus Ninja 3D","handled":"n202612241045-ed89"}
+{"ts":"2026-12-24T13:03:27.297Z","bot":"busbot","state":"done","text":"Stopped at 99% cap; B01 gated saved","project":"Bus Ninja 3D"}
