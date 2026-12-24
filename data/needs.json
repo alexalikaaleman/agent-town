@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T08:41:14.148Z",
+  "updatedAt": "2026-12-24T10:45:36.461Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1501,6 +1501,16 @@
       "ts": "2026-12-24T08:40:24.749Z",
       "handled": true,
       "handledAt": "2026-12-24T08:41:14.148Z"
+    },
+    {
+      "id": "n202612241045-ed89",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v74.1 B01 verified+CAB READY; merge?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-24T10:45:36.461Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
