@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T07:08:45.897Z",
+  "updatedAt": "2026-12-24T07:10:32.221Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -46,13 +46,13 @@
       "since": "2026-12-20T11:32:41.499Z"
     },
     "cutscene-bot": {
-      "state": "done",
-      "text": "Haku Lei T-poses done; idle, no queue",
+      "state": "working",
+      "text": "Compile BN3D Building 01 video",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-21T03:05:25.597Z",
-      "since": "2026-12-21T03:05:25.597Z"
+      "ts": "2026-12-24T07:10:32.221Z",
+      "since": "2026-12-24T07:10:32.221Z"
     },
     "robotemplate": {
       "state": "done",
