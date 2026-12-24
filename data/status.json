@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T03:10:26.020Z",
+  "updatedAt": "2026-12-24T03:12:06.024Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "Float diagnosis done; next: decide fix",
+      "state": "working",
+      "text": "Grok Build v74.1 B01 + shadow fix",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-24T03:10:26.020Z",
-      "since": "2026-12-24T03:10:26.020Z"
+      "ts": "2026-12-24T03:12:06.024Z",
+      "since": "2026-12-24T03:12:06.024Z"
     }
   }
 }
