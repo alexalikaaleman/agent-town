@@ -708,3 +708,4 @@
 {"ts":"2026-12-24T07:10:32.221Z","bot":"cutscene-bot","state":"working","text":"Compile BN3D Building 01 video","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T07:13:14.421Z","bot":"cutscene-bot","state":"done","text":"BN3D B01 video done; idle, no queue","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T07:25:56.691Z","bot":"busbot","state":"working","text":"Verifying sandbox building 2","project":"Bus Ninja 3D"}
+{"ts":"2026-12-24T07:33:03.489Z","bot":"busbot","state":"done","text":"Building 2 check done; stairs fail found","project":"Bus Ninja 3D"}

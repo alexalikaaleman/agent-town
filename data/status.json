@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T07:25:56.691Z",
+  "updatedAt": "2026-12-24T07:33:03.489Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Verifying sandbox building 2",
+      "state": "done",
+      "text": "Building 2 check done; stairs fail found",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-24T07:25:56.691Z",
-      "since": "2026-12-24T07:08:45.897Z"
+      "ts": "2026-12-24T07:33:03.489Z",
+      "since": "2026-12-24T07:33:03.489Z"
     }
   }
 }
