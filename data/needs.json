@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:45:36.461Z",
+  "updatedAt": "2026-12-24T12:33:45.547Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -681,16 +681,6 @@
       "ts": "2026-11-24T10:45:32.299Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611241045-4d65",
-      "bot": "game-build-bible",
-      "kind": "question",
-      "text": "NPC rule conflict in plan",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-24T10:45:38.549Z",
-      "handled": true,
-      "handledAt": "2026-11-24T10:57:14.142Z"
     },
     {
       "id": "n202611241821-abf3",
@@ -1509,8 +1499,8 @@
       "text": "v74.1 B01 verified+CAB READY; merge?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-24T10:45:36.461Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-24T12:33:45.547Z"
     }
   ]
 }
