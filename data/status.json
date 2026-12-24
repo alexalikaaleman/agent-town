@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T05:09:02.984Z",
+  "updatedAt": "2026-12-24T05:36:00.783Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Shipping v73.5 terrain+shadow fix",
+      "state": "done",
+      "text": "v73.5 live; next: 1-bldg sandbox",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-24T05:09:02.984Z",
-      "since": "2026-12-24T05:09:02.984Z"
+      "ts": "2026-12-24T05:36:00.783Z",
+      "since": "2026-12-24T05:36:00.783Z"
     }
   }
 }

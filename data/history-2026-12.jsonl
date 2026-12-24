@@ -701,3 +701,4 @@
 {"ts":"2026-12-24T03:12:06.024Z","bot":"busbot","state":"working","text":"Grok Build v74.1 B01 + shadow fix","project":"Bus Ninja 3D"}
 {"ts":"2026-12-24T04:58:34.307Z","bot":"busbot","needId":"n202612240458-6a6a","state":"needs-alex","text":"v74.1 B01 NOT READY; rules review","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-24T05:09:02.984Z","bot":"busbot","state":"working","text":"Shipping v73.5 terrain+shadow fix","project":"Bus Ninja 3D","handled":"n202612240458-6a6a"}
+{"ts":"2026-12-24T05:36:00.783Z","bot":"busbot","state":"done","text":"v73.5 live; next: 1-bldg sandbox","project":"Bus Ninja 3D"}
