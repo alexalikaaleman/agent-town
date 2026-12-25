@@ -730,3 +730,4 @@
 {"ts":"2026-12-24T23:57:56.181Z","bot":"busbot","needId":"n202612242357-57a0","state":"needs-alex","text":"v74.2 ship choice: hybrid or wait","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-24T23:58:48.618Z","bot":"busbot","state":"working","text":"v74.2 hybrid build","project":"Bus Ninja 3D","handled":"n202612242357-57a0"}
 {"ts":"2026-12-25T00:06:02.397Z","bot":"busbot","state":"blocked","text":"B01 paused at cap; resume Fri reset","project":"Bus Ninja 3D"}
+{"ts":"2026-12-25T05:22:53.277Z","bot":"concept-art-bot","needId":"n202612250522-e829","state":"needs-alex","text":"Redondo playlist: how to use it?","project":"Bus Ninja 3D","needs":"question"}
