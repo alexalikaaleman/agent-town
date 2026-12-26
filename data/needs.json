@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:46:27.821Z",
+  "updatedAt": "2026-12-26T23:20:02.153Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1569,6 +1569,16 @@
       "text": "B01 v74.2 ready for Alex look",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-26T19:46:27.821Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612262320-fd15",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Review Set 02 ready; Pass 2 ok?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-26T23:20:02.153Z",
       "handled": false,
       "handledAt": null
     }
