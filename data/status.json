@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:25:22.744Z",
+  "updatedAt": "2026-12-26T05:59:18.037Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Redondo playlist capture",
+      "text": "Redondo playlist mapping",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-25T05:33:09.912Z",
+      "ts": "2026-12-26T05:59:18.037Z",
       "since": "2026-12-25T05:33:09.912Z"
     },
     "garage-sale-bot": {
