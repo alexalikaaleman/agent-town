@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T05:33:09.912Z",
+  "updatedAt": "2026-12-26T08:21:30.408Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1521,6 +1521,16 @@
       "ts": "2026-12-25T05:22:53.277Z",
       "handled": true,
       "handledAt": "2026-12-25T05:33:09.912Z"
+    },
+    {
+      "id": "n202612260821-e318",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "B01 may not fit 15% cap",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-26T08:21:30.408Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
