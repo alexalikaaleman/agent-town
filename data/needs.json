@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:18:51.014Z",
+  "updatedAt": "2026-12-26T19:25:04.896Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1551,6 +1551,16 @@
       "ts": "2026-12-26T12:03:57.580Z",
       "handled": true,
       "handledAt": "2026-12-26T19:18:51.014Z"
+    },
+    {
+      "id": "n202612261925-81a6",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "#20 stuck: park or retry?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-26T19:25:04.896Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
