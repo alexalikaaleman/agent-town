@@ -777,3 +777,4 @@
 {"ts":"2026-12-26T19:25:04.896Z","bot":"busbot","needId":"n202612261925-81a6","state":"needs-alex","text":"#20 stuck: park or retry?","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-26T19:27:17.312Z","bot":"busbot","state":"working","text":"B01 final verify; #20 parked","project":"Bus Ninja 3D","handled":"n202612261925-81a6"}
 {"ts":"2026-12-26T19:31:07.041Z","bot":"concept-art-bot","state":"working","text":"Tuning 1 marina: fix promenade","project":"Bus Ninja 3D"}
+{"ts":"2026-12-26T19:40:37.630Z","bot":"concept-art-bot","state":"working","text":"Boardwalk method change: lock cameras","project":"Bus Ninja 3D"}
