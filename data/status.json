@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:01:16.113Z",
+  "updatedAt": "2026-12-26T21:07:38.184Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Triage new Fun Factory video",
-      "project": "Bus Ninja 3D",
+      "text": "Redondo tuning: wips saved",
+      "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T21:01:16.113Z",
+      "ts": "2026-12-26T21:07:38.184Z",
       "since": "2026-12-26T20:52:19.434Z"
     },
     "garage-sale-bot": {
