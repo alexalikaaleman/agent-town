@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:10:27.987Z",
+  "updatedAt": "2026-12-26T22:31:01.536Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,12 +74,12 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "Boardwalk variants done; next: review",
-      "project": "Bus Ninja 3D",
+      "text": "FF VR180 pass done; next: RS02 review",
+      "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T22:10:27.987Z",
-      "since": "2026-12-26T22:10:27.987Z"
+      "ts": "2026-12-26T22:31:01.536Z",
+      "since": "2026-12-26T22:31:01.536Z"
     },
     "garage-sale-bot": {
       "state": "done",
