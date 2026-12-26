@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:02:37.053Z",
+  "updatedAt": "2026-12-26T22:07:06.380Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Boardwalk variant finish",
+      "state": "done",
+      "text": "1V video triage done; next: idle",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T22:02:37.053Z",
-      "since": "2026-12-26T21:55:57.282Z"
+      "ts": "2026-12-26T22:07:06.380Z",
+      "since": "2026-12-26T22:07:06.380Z"
     },
     "garage-sale-bot": {
       "state": "done",
