@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:34:40.108Z",
+  "updatedAt": "2026-12-26T21:41:28.766Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Fun Factory tour video inventory",
+      "text": "Boardwalk shop-front year toggles",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T21:34:40.108Z",
+      "ts": "2026-12-26T21:41:28.766Z",
       "since": "2026-12-26T20:52:19.434Z"
     },
     "garage-sale-bot": {
