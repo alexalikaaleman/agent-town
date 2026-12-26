@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:40:37.630Z",
+  "updatedAt": "2026-12-26T19:46:27.821Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "B01 final verify; #20 parked",
+      "state": "needs-alex",
+      "text": "B01 v74.2 ready for Alex look",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-26T19:27:17.312Z",
-      "since": "2026-12-26T19:27:17.312Z"
+      "needs": {
+        "id": "n202612261946-5269",
+        "kind": "question"
+      },
+      "ts": "2026-12-26T19:46:27.821Z",
+      "since": "2026-12-26T19:46:27.821Z"
     }
   }
 }
