@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:26:12.666Z",
+  "updatedAt": "2026-12-26T20:27:06.743Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Redondo detail audit: summary",
+      "state": "done",
+      "text": "Redondo audit done; next: fix review",
       "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T20:26:12.666Z",
-      "since": "2026-12-26T20:26:12.666Z"
+      "ts": "2026-12-26T20:27:06.743Z",
+      "since": "2026-12-26T20:27:06.743Z"
     },
     "garage-sale-bot": {
       "state": "done",
