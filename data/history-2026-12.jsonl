@@ -786,3 +786,4 @@
 {"ts":"2026-12-26T20:14:05.485Z","bot":"concept-art-bot","state":"working","text":"Skatepark floor and banks","project":"Bus Ninja 3D"}
 {"ts":"2026-12-26T20:20:45.114Z","bot":"concept-art-bot","state":"working","text":"Redondo B: fix build wips","project":"bus-ninja-3d"}
 {"ts":"2026-12-26T20:23:49.113Z","bot":"concept-art-bot","state":"done","text":"B01 look-check done; next: BusBot fixes","project":"bus-ninja-3d"}
+{"ts":"2026-12-26T20:24:37.380Z","bot":"busbot","state":"blocked","text":"B01 stopped: over cap","project":"Bus Ninja 3D"}
