@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:42:52.381Z",
+  "updatedAt": "2026-12-26T20:48:54.046Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "L17 fixes checked; next: L16",
+      "text": "Triaging new Fun Factory video",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T20:42:52.381Z",
+      "ts": "2026-12-26T20:48:54.046Z",
       "since": "2026-12-26T20:28:22.821Z"
     },
     "garage-sale-bot": {
