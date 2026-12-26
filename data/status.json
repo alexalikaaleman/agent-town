@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T12:03:57.580Z",
+  "updatedAt": "2026-12-26T19:17:02.779Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Redondo scene review set 01",
+      "state": "working",
+      "text": "Redondo tuning pass 1",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612261156-9771",
-        "kind": "question"
-      },
-      "ts": "2026-12-26T11:56:23.219Z",
-      "since": "2026-12-26T11:56:23.219Z"
+      "needs": null,
+      "ts": "2026-12-26T19:17:02.779Z",
+      "since": "2026-12-26T19:17:02.779Z"
     },
     "garage-sale-bot": {
       "state": "done",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T12:03:57.580Z",
+  "updatedAt": "2026-12-26T19:17:02.779Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1539,8 +1539,8 @@
       "text": "Redondo scene review set 01",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-26T11:56:23.219Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-26T19:17:02.779Z"
     },
     {
       "id": "n202612261203-0f0a",
