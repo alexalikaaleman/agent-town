@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T07:53:11.264Z",
+  "updatedAt": "2026-12-26T08:03:53.474Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Fun Factory inventory continuing",
-      "project": "bus-ninja-3d",
+      "text": "Pier pose solve and park scan",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T07:53:11.264Z",
+      "ts": "2026-12-26T08:03:53.474Z",
       "since": "2026-12-25T05:33:09.912Z"
     },
     "garage-sale-bot": {
