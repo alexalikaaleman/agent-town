@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:51:08.270Z",
+  "updatedAt": "2026-12-26T21:54:04.687Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Triage 1V Fun Factory video",
+      "state": "done",
+      "text": "Q4N partial files done; next: recheck",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T21:51:08.270Z",
-      "since": "2026-12-26T20:52:19.434Z"
+      "ts": "2026-12-26T21:54:04.687Z",
+      "since": "2026-12-26T21:54:04.687Z"
     },
     "garage-sale-bot": {
       "state": "done",
