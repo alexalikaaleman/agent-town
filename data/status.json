@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T23:20:02.153Z",
+  "updatedAt": "2026-12-26T23:47:08.959Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Review Set 02 ready; Pass 2 ok?",
+      "state": "working",
+      "text": "Pass 2: all areas critical rebuild",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612262320-fd15",
-        "kind": "question"
-      },
-      "ts": "2026-12-26T23:20:02.153Z",
-      "since": "2026-12-26T23:20:02.153Z"
+      "needs": null,
+      "ts": "2026-12-26T23:47:08.959Z",
+      "since": "2026-12-26T23:47:08.959Z"
     },
     "garage-sale-bot": {
       "state": "done",
