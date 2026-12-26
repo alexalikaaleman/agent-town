@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:07:38.184Z",
+  "updatedAt": "2026-12-26T21:13:45.453Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Redondo tuning: wips saved",
-      "project": "bus-ninja-3d",
+      "text": "Boardwalk year toggles",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T21:07:38.184Z",
+      "ts": "2026-12-26T21:13:45.453Z",
       "since": "2026-12-26T20:52:19.434Z"
     },
     "garage-sale-bot": {
