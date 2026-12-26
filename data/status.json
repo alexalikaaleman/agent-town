@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T06:42:50.435Z",
+  "updatedAt": "2026-12-26T06:58:53.661Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "blocked",
-      "text": "B01 paused at cap; resume Fri reset",
+      "state": "working",
+      "text": "B01 Step 4 fixes, all 23",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-25T00:06:02.397Z",
-      "since": "2026-12-25T00:06:02.397Z"
+      "ts": "2026-12-26T06:58:53.661Z",
+      "since": "2026-12-26T06:58:53.661Z"
     }
   }
 }
