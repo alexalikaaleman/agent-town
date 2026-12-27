@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:19:25.761Z",
+  "updatedAt": "2026-12-27T11:22:49.243Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -217,13 +217,13 @@
       "since": "2026-12-20T20:23:00.156Z"
     },
     "website-builder-bot": {
-      "state": "working",
-      "text": "Build Redondo live gallery rev35",
+      "state": "done",
+      "text": "Redondo review built; next: publish yes",
       "project": "alikatreed",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T11:10:57.885Z",
-      "since": "2026-12-27T11:10:57.885Z"
+      "ts": "2026-12-27T11:22:49.243Z",
+      "since": "2026-12-27T11:22:49.243Z"
     },
     "release-marketing-bot": {
       "state": "done",
