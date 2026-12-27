@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:18:23.698Z",
+  "updatedAt": "2026-12-27T20:19:58.921Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,14 +74,14 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "King Harbor mole skyline",
+      "text": "KH promenade edges + ext 119-200",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T20:13:10.011Z",
+      "ts": "2026-12-27T20:19:58.921Z",
       "since": "2026-12-27T20:13:10.011Z"
     },
     "garage-sale-bot": {
