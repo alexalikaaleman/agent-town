@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:04:35.250Z",
+  "updatedAt": "2026-12-27T08:33:11.810Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pass 4 cleanup & zone batching",
+      "state": "needs-alex",
+      "text": "Pass 4: fix R3+stripes or render?",
       "project": "Redondo Pass 4",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-27T08:04:35.250Z",
-      "since": "2026-12-27T08:04:35.250Z"
+      "needs": {
+        "id": "n202612270833-988a",
+        "kind": "question"
+      },
+      "ts": "2026-12-27T08:33:11.810Z",
+      "since": "2026-12-27T08:33:11.810Z"
     },
     "garage-sale-bot": {
       "state": "done",
