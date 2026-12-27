@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:58:50.999Z",
+  "updatedAt": "2026-12-27T10:06:45.587Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Batch 1 photo audit on Pass 4",
-      "project": "Bus Ninja 3D",
+      "text": "Batch 1 audit written",
+      "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T09:58:50.999Z",
+      "ts": "2026-12-27T10:06:45.587Z",
       "since": "2026-12-27T08:36:08.540Z"
     },
     "garage-sale-bot": {
