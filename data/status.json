@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:51:08.931Z",
+  "updatedAt": "2026-12-27T20:51:42.780Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Anchor gate failed; next: relock cams",
+      "state": "working",
+      "text": "Esplanade 3-anchor gate",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612272039-6c27",
         "kind": "question"
       },
-      "ts": "2026-12-27T20:51:00.241Z",
-      "since": "2026-12-27T20:51:00.241Z"
+      "ts": "2026-12-27T20:51:42.780Z",
+      "since": "2026-12-27T20:51:42.780Z"
     },
     "garage-sale-bot": {
       "state": "done",
