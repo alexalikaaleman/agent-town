@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:39:09.757Z",
+  "updatedAt": "2026-12-27T20:51:08.931Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1759,6 +1759,16 @@
       "text": "Redondo 100x res: 1280x720 or 960x540?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-27T20:39:09.757Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612272051-8c86",
+      "bot": "masterbot",
+      "kind": "urgent",
+      "text": "CAB burning usage: pause or rescope?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-27T20:51:08.931Z",
       "handled": false,
       "handledAt": null
     }

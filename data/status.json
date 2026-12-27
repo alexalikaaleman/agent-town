@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:51:00.241Z",
+  "updatedAt": "2026-12-27T20:51:08.931Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,16 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "CAB 3-anchor gate set; idle, none queued",
+      "state": "needs-alex",
+      "text": "CAB burning usage: pause or rescope?",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
-        "id": "n202612191932-7090",
-        "kind": "question"
+        "id": "n202612272051-8c86",
+        "kind": "urgent"
       },
-      "ts": "2026-12-27T20:49:58.806Z",
-      "since": "2026-12-27T20:49:58.806Z"
+      "ts": "2026-12-27T20:51:08.931Z",
+      "since": "2026-12-27T20:51:08.931Z"
     },
     "game-revision-logger": {
       "state": "done",
