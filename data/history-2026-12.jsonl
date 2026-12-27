@@ -847,3 +847,4 @@
 {"ts":"2026-12-27T02:27:08.223Z","bot":"busbot","state":"working","text":"Publishing v75 to R2 + GitHub","project":"Bus Ninja 3D","handled":"n202612270225-7af6"}
 {"ts":"2026-12-27T02:33:21.060Z","bot":"concept-art-bot","state":"working","text":"Pass 3 finish: merge + verify","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T02:47:24.484Z","bot":"concept-art-bot","state":"working","text":"Pass 3 pier polish & new playlist","project":"Bus Ninja 3D"}
+{"ts":"2026-12-27T02:48:52.325Z","bot":"concept-art-bot","state":"done","text":"Pass 3 merged; next: flythrough","project":"Bus Ninja 3D"}
