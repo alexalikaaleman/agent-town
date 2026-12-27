@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:00:34.852Z",
+  "updatedAt": "2026-12-27T01:08:07.629Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Redondo old vs new photos",
+      "state": "needs-alex",
+      "text": "Pick old vs new Redondo buildings",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
-        "id": "n202612261946-5269",
+        "id": "n202612270108-62f7",
         "kind": "question"
       },
-      "ts": "2026-12-27T00:15:34.476Z",
-      "since": "2026-12-27T00:02:48.485Z"
+      "ts": "2026-12-27T01:08:07.629Z",
+      "since": "2026-12-27T01:08:07.629Z"
     }
   }
 }

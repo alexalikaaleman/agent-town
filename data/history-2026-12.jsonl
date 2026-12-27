@@ -825,3 +825,4 @@
 {"ts":"2026-12-27T00:26:50.696Z","bot":"concept-art-bot","state":"done","text":"FF Pass 2 done; next: Review Set 03","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T00:28:04.001Z","bot":"concept-art-bot","state":"working","text":"Pass 2 flythrough render","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T01:00:34.852Z","bot":"concept-art-bot","state":"working","text":"QS-FF junction research","project":"Bus Ninja 3D"}
+{"ts":"2026-12-27T01:08:07.629Z","bot":"busbot","needId":"n202612270108-62f7","state":"needs-alex","text":"Pick old vs new Redondo buildings","project":"Bus Ninja 3D","needs":"question"}
