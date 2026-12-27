@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:08:51.092Z",
+  "updatedAt": "2026-12-27T20:20:03.987Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1739,6 +1739,16 @@
       "text": "KH-W02 redo held at 3 fixes for review",
       "project": "Redondo",
       "ts": "2026-12-27T13:08:51.092Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612272020-7296",
+      "bot": "accounting-bot",
+      "kind": "question",
+      "text": "Any new receipts to file?",
+      "project": null,
+      "ts": "2026-12-27T20:20:03.987Z",
       "handled": false,
       "handledAt": null
     }

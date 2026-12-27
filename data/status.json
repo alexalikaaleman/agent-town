@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:19:58.921Z",
+  "updatedAt": "2026-12-27T20:20:03.987Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -209,15 +209,15 @@
     },
     "accounting-bot": {
       "state": "needs-alex",
-      "text": "Weekly receipts check-in",
-      "project": "accounting",
+      "text": "Any new receipts to file?",
+      "project": null,
       "with": [],
       "needs": {
-        "id": "n202612202023-3c12",
+        "id": "n202612272020-7296",
         "kind": "question"
       },
-      "ts": "2026-12-20T20:23:00.156Z",
-      "since": "2026-12-20T20:23:00.156Z"
+      "ts": "2026-12-27T20:20:03.987Z",
+      "since": "2026-12-27T20:20:03.987Z"
     },
     "website-builder-bot": {
       "state": "working",
