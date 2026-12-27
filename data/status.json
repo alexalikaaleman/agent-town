@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:47:33.819Z",
+  "updatedAt": "2026-12-27T12:49:10.412Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,15 +74,15 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "KH r5 done; next: ov1/ov8 check",
-      "project": "Bus Ninja 3D",
+      "text": "Zone 1 redo done; next: Alex review",
+      "project": "Redondo Zone 1",
       "with": [],
       "needs": {
         "id": "n202612271244-e87c",
         "kind": "question"
       },
-      "ts": "2026-12-27T12:47:33.819Z",
-      "since": "2026-12-27T12:47:33.819Z"
+      "ts": "2026-12-27T12:49:10.412Z",
+      "since": "2026-12-27T12:49:10.412Z"
     },
     "garage-sale-bot": {
       "state": "done",
