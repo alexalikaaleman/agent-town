@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:42:48.395Z",
+  "updatedAt": "2026-12-27T08:02:18.484Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pass 4 cleanup started",
-      "project": "Bus Ninja 3D",
+      "state": "needs-alex",
+      "text": "Usage cap: finish Pass 4 or stop?",
+      "project": "Redondo Pass 4",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-27T07:42:48.395Z",
-      "since": "2026-12-27T07:04:31.151Z"
+      "needs": {
+        "id": "n202612270802-4871",
+        "kind": "question"
+      },
+      "ts": "2026-12-27T08:02:18.484Z",
+      "since": "2026-12-27T08:02:18.484Z"
     },
     "garage-sale-bot": {
       "state": "done",
