@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:26:44.525Z",
+  "updatedAt": "2026-12-27T21:28:10.156Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "PMB v1.4 Hermosa rules synced; idle",
+      "state": "working",
+      "text": "Clearing failed R2 photo sets",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T21:26:44.525Z",
-      "since": "2026-12-27T21:26:44.525Z"
+      "ts": "2026-12-27T21:28:10.156Z",
+      "since": "2026-12-27T21:28:10.156Z"
     },
     "game-revision-logger": {
       "state": "done",
