@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:19:33.132Z",
+  "updatedAt": "2026-12-27T06:20:29.608Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Wave2 catches saved; next: photo match",
-      "project": "Bus Ninja 3D",
+      "state": "working",
+      "text": "Pass 4 photo-match A garage/plaza",
+      "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T06:19:33.132Z",
-      "since": "2026-12-27T06:19:33.132Z"
+      "ts": "2026-12-27T06:20:29.608Z",
+      "since": "2026-12-27T06:20:29.608Z"
     },
     "garage-sale-bot": {
       "state": "done",
