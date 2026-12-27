@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:51:42.780Z",
+  "updatedAt": "2026-12-27T20:53:14.059Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "needs-alex",
-      "text": "CAB burning usage: pause or rescope?",
+      "state": "working",
+      "text": "Auditing CAB photo-match scripts",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612272051-8c86",
-        "kind": "urgent"
-      },
-      "ts": "2026-12-27T20:51:08.931Z",
-      "since": "2026-12-27T20:51:08.931Z"
+      "needs": null,
+      "ts": "2026-12-27T20:53:14.059Z",
+      "since": "2026-12-27T20:53:14.059Z"
     },
     "game-revision-logger": {
       "state": "done",
