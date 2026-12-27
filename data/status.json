@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:53:56.893Z",
+  "updatedAt": "2026-12-27T20:59:53.489Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,16 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "CAB multilevel z+cap set; idle, none q'd",
+      "state": "needs-alex",
+      "text": "Build Photo Match Bot to take over?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-27T20:53:56.893Z",
-      "since": "2026-12-27T20:53:56.893Z"
+      "needs": {
+        "id": "n202612272059-fa19",
+        "kind": "question"
+      },
+      "ts": "2026-12-27T20:59:53.489Z",
+      "since": "2026-12-27T20:59:53.489Z"
     },
     "game-revision-logger": {
       "state": "done",
