@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:30:21.894Z",
+  "updatedAt": "2026-12-27T12:38:18.346Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "KH-B hoist and booth rebuild",
+      "state": "done",
+      "text": "KH red fence done; next: ov9 review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271208-04e0",
         "kind": "question"
       },
-      "ts": "2026-12-27T12:30:21.894Z",
-      "since": "2026-12-27T12:24:10.033Z"
+      "ts": "2026-12-27T12:38:18.346Z",
+      "since": "2026-12-27T12:38:18.346Z"
     },
     "garage-sale-bot": {
       "state": "done",
