@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:39:04.289Z",
+  "updatedAt": "2026-12-27T21:39:11.846Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Enforcing strict defect-first QA",
+      "state": "done",
+      "text": "Strict QA enforced; idle, no queue",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T21:39:04.289Z",
-      "since": "2026-12-27T21:39:04.289Z"
+      "ts": "2026-12-27T21:39:11.846Z",
+      "since": "2026-12-27T21:39:11.846Z"
     },
     "game-revision-logger": {
       "state": "done",
