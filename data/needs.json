@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:20:51.149Z",
+  "updatedAt": "2026-12-27T12:43:44.224Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1709,6 +1709,16 @@
       "text": "KH-W02 seawall 3-fix visual check",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-27T12:08:24.994Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612271243-ba4f",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Quality Seafood 3-fix fail",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-27T12:43:44.224Z",
       "handled": false,
       "handledAt": null
     }
