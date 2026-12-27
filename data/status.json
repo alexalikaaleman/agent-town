@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:20:03.987Z",
+  "updatedAt": "2026-12-27T20:20:10.980Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "KH promenade edges + ext 119-200",
+      "state": "done",
+      "text": "BW_L12 v7 done; next: site review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T20:19:58.921Z",
-      "since": "2026-12-27T20:13:10.011Z"
+      "ts": "2026-12-27T20:20:10.980Z",
+      "since": "2026-12-27T20:20:10.980Z"
     },
     "garage-sale-bot": {
       "state": "done",

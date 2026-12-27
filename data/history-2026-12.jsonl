@@ -1006,3 +1006,4 @@
 {"ts":"2026-12-27T20:18:23.698Z","bot":"website-builder-bot","state":"working","text":"Building rev38 gallery filter","project":"alikatreed"}
 {"ts":"2026-12-27T20:19:58.921Z","bot":"concept-art-bot","state":"working","text":"KH promenade edges + ext 119-200","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T20:20:03.987Z","bot":"accounting-bot","needId":"n202612272020-7296","state":"needs-alex","text":"Any new receipts to file?","needs":"question"}
+{"ts":"2026-12-27T20:20:10.980Z","bot":"concept-art-bot","state":"done","text":"BW_L12 v7 done; next: site review","project":"Bus Ninja 3D"}
