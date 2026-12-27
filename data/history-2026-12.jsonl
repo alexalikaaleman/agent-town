@@ -1030,3 +1030,4 @@
 {"ts":"2026-12-27T20:51:08.931Z","bot":"masterbot","needId":"n202612272051-8c86","state":"needs-alex","text":"CAB burning usage: pause or rescope?","project":"Bus Ninja 3D","needs":"urgent"}
 {"ts":"2026-12-27T20:51:42.780Z","bot":"concept-art-bot","state":"working","text":"Esplanade 3-anchor gate","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T20:53:14.059Z","bot":"masterbot","state":"working","text":"Auditing CAB photo-match scripts","project":"Bus Ninja 3D","handled":"n202612272051-8c86"}
+{"ts":"2026-12-27T20:53:56.893Z","bot":"masterbot","state":"done","text":"CAB multilevel z+cap set; idle, none q'd","project":"Bus Ninja 3D"}
