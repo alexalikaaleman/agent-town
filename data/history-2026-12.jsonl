@@ -840,3 +840,4 @@
 {"ts":"2026-12-27T02:15:55.359Z","bot":"concept-art-bot","state":"done","text":"FF pass 3 done; next: BusBot handoff","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T02:18:15.836Z","bot":"concept-art-bot","state":"working","text":"QS-FF dense frames","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T02:19:25.865Z","bot":"busbot","needId":"n202612270219-2e64","state":"needs-alex","text":"v75 Pass 2 + swim ready for review","project":"Bus Ninja 3D","needs":"question"}
+{"ts":"2026-12-27T02:20:00.700Z","bot":"busbot","state":"working","text":"Fixing v75 Pier Plaza slab collider","project":"Bus Ninja 3D","handled":"n202612270219-2e64"}
