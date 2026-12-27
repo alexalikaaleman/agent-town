@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:24:10.033Z",
+  "updatedAt": "2026-12-27T12:28:07.874Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -352,13 +352,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Redondo editor data sync & gate",
+      "state": "done",
+      "text": "Redondo editor sync done; idle",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T12:20:51.149Z",
-      "since": "2026-12-27T12:20:51.149Z"
+      "ts": "2026-12-27T12:28:07.874Z",
+      "since": "2026-12-27T12:28:07.874Z"
     }
   }
 }
