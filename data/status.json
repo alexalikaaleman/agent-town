@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:32:38.120Z",
+  "updatedAt": "2026-12-27T01:35:53.427Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pass 2 flythrough render",
+      "state": "done",
+      "text": "Pass 2 flythrough done; next: Pass 3",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T01:18:22.338Z",
-      "since": "2026-12-27T00:28:04.001Z"
+      "ts": "2026-12-27T01:35:53.427Z",
+      "since": "2026-12-27T01:35:53.427Z"
     },
     "garage-sale-bot": {
       "state": "done",
