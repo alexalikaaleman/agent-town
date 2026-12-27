@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:02:18.484Z",
+  "updatedAt": "2026-12-27T08:04:35.250Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1659,8 +1659,8 @@
       "text": "Usage cap: finish Pass 4 or stop?",
       "project": "Redondo Pass 4",
       "ts": "2026-12-27T08:02:18.484Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-27T08:04:35.250Z"
     }
   ]
 }

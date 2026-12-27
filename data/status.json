@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:02:18.484Z",
+  "updatedAt": "2026-12-27T08:04:35.250Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Usage cap: finish Pass 4 or stop?",
+      "state": "working",
+      "text": "Pass 4 cleanup & zone batching",
       "project": "Redondo Pass 4",
       "with": [],
-      "needs": {
-        "id": "n202612270802-4871",
-        "kind": "question"
-      },
-      "ts": "2026-12-27T08:02:18.484Z",
-      "since": "2026-12-27T08:02:18.484Z"
+      "needs": null,
+      "ts": "2026-12-27T08:04:35.250Z",
+      "since": "2026-12-27T08:04:35.250Z"
     },
     "garage-sale-bot": {
       "state": "done",
