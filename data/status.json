@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:45:40.718Z",
+  "updatedAt": "2026-12-27T12:46:40.419Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -220,13 +220,13 @@
       "since": "2026-12-20T20:23:00.156Z"
     },
     "website-builder-bot": {
-      "state": "done",
-      "text": "rev37 editor done; next: Alex preview",
-      "project": null,
+      "state": "working",
+      "text": "Adding live piece loading rev37",
+      "project": "website",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T12:45:40.718Z",
-      "since": "2026-12-27T12:45:40.718Z"
+      "ts": "2026-12-27T12:46:40.419Z",
+      "since": "2026-12-27T12:46:40.419Z"
     },
     "release-marketing-bot": {
       "state": "done",
