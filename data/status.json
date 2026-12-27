@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:28:10.156Z",
+  "updatedAt": "2026-12-27T21:30:06.268Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,14 +71,14 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Horseshoe 27 live; next: South Strand",
+      "text": "26 Seawall live; fixing South Pier",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612272039-6c27",
         "kind": "question"
       },
-      "ts": "2026-12-27T21:15:54.857Z",
+      "ts": "2026-12-27T21:30:06.268Z",
       "since": "2026-12-27T20:51:42.780Z"
     },
     "garage-sale-bot": {
