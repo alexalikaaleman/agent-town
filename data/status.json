@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:42:03.492Z",
+  "updatedAt": "2026-12-27T19:49:49.653Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,14 +74,14 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "BW_L12 fix round 1",
+      "text": "KH bollards camera realign",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T19:42:03.492Z",
+      "ts": "2026-12-27T19:49:49.653Z",
       "since": "2026-12-27T19:42:03.492Z"
     },
     "garage-sale-bot": {
