@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:33:11.810Z",
+  "updatedAt": "2026-12-27T08:36:08.540Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1669,8 +1669,8 @@
       "text": "Pass 4: fix R3+stripes or render?",
       "project": "Redondo Pass 4",
       "ts": "2026-12-27T08:33:11.810Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-27T08:36:08.540Z"
     }
   ]
 }

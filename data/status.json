@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:33:11.810Z",
+  "updatedAt": "2026-12-27T08:36:08.540Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Pass 4: fix R3+stripes or render?",
+      "state": "working",
+      "text": "Pass 4: R3+stripes & flythrough",
       "project": "Redondo Pass 4",
       "with": [],
-      "needs": {
-        "id": "n202612270833-988a",
-        "kind": "question"
-      },
-      "ts": "2026-12-27T08:33:11.810Z",
-      "since": "2026-12-27T08:33:11.810Z"
+      "needs": null,
+      "ts": "2026-12-27T08:36:08.540Z",
+      "since": "2026-12-27T08:36:08.540Z"
     },
     "garage-sale-bot": {
       "state": "done",
