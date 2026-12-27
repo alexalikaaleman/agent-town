@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:39:13.367Z",
+  "updatedAt": "2026-12-27T07:42:48.395Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Pass 4: full layout & Old Tonys routes",
+      "text": "Pass 4 cleanup started",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T07:04:31.151Z",
+      "ts": "2026-12-27T07:42:48.395Z",
       "since": "2026-12-27T07:04:31.151Z"
     },
     "garage-sale-bot": {
