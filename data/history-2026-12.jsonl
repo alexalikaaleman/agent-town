@@ -1059,3 +1059,4 @@
 {"ts":"2026-12-27T21:40:22.450Z","bot":"masterbot","state":"working","text":"Overseeing first Redondo sets","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T22:22:50.696Z","bot":"masterbot","state":"working","text":"Checking why PMB/CAB stalled","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T22:34:46.545Z","bot":"masterbot","needId":"n202612272234-c984","state":"needs-alex","text":"Need Alex to tap Stop in PMB","project":"Bus Ninja 3D","needs":"urgent"}
+{"ts":"2026-12-27T22:36:20.444Z","bot":"masterbot","state":"working","text":"Wiping unreviewed R2 & restarting PMB","project":"Bus Ninja 3D","handled":"n202612272234-c984"}

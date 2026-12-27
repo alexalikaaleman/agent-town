@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:34:46.545Z",
+  "updatedAt": "2026-12-27T22:36:20.444Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "needs-alex",
-      "text": "Need Alex to tap Stop in PMB",
+      "state": "working",
+      "text": "Wiping unreviewed R2 & restarting PMB",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612272234-c984",
-        "kind": "urgent"
-      },
-      "ts": "2026-12-27T22:34:46.545Z",
-      "since": "2026-12-27T22:34:46.545Z"
+      "needs": null,
+      "ts": "2026-12-27T22:36:20.444Z",
+      "since": "2026-12-27T22:36:20.444Z"
     },
     "game-revision-logger": {
       "state": "done",
