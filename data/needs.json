@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:48:32.055Z",
+  "updatedAt": "2026-12-27T22:50:21.855Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1799,8 +1799,8 @@
       "text": "OK to replace wrong base pier props?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-27T22:48:32.055Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-27T22:50:21.855Z"
     }
   ]
 }

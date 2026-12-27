@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:48:48.120Z",
+  "updatedAt": "2026-12-27T22:50:21.855Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "needs-alex",
-      "text": "OK to replace wrong base pier props?",
+      "state": "working",
+      "text": "Running PMB+CAB loop hands-off",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612272248-7b9a",
-        "kind": "question"
-      },
-      "ts": "2026-12-27T22:48:32.055Z",
-      "since": "2026-12-27T22:48:32.055Z"
+      "needs": null,
+      "ts": "2026-12-27T22:50:21.855Z",
+      "since": "2026-12-27T22:50:21.855Z"
     },
     "game-revision-logger": {
       "state": "done",
