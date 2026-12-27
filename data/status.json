@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:21:29.829Z",
+  "updatedAt": "2026-12-27T21:21:58.016Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Wiring CAB gatekeeper before R2 upload",
+      "state": "done",
+      "text": "CAB gatekeeper + PMB v1.3 live; idle",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T21:21:29.829Z",
-      "since": "2026-12-27T21:21:29.829Z"
+      "ts": "2026-12-27T21:21:58.016Z",
+      "since": "2026-12-27T21:21:58.016Z"
     },
     "game-revision-logger": {
       "state": "done",
