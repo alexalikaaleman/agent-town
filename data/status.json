@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T04:54:01.480Z",
+  "updatedAt": "2026-12-27T05:03:27.905Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -239,10 +239,7 @@
       "text": "Weekly audit: 1 new proposal",
       "project": null,
       "with": [],
-      "needs": {
-        "id": "n202612210421-b983",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-12-21T04:21:56.515Z",
       "since": "2026-12-21T04:21:56.515Z"
     },

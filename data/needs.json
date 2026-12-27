@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T02:27:08.223Z",
+  "updatedAt": "2026-12-27T05:03:27.905Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1379,8 +1379,8 @@
       "text": "Weekly audit: 1 new proposal",
       "project": null,
       "ts": "2026-12-21T04:21:56.515Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-27T05:03:27.905Z"
     },
     {
       "id": "n202612210533-d203",
