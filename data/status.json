@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:26:03.949Z",
+  "updatedAt": "2026-12-27T11:32:21.220Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Pier P2 audit sheets 159-316",
-      "project": "Bus Ninja 3D",
+      "text": "King Harbor audit; add photo locations",
+      "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T11:26:03.949Z",
+      "ts": "2026-12-27T11:32:21.220Z",
       "since": "2026-12-27T11:13:22.389Z"
     },
     "garage-sale-bot": {
