@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:59:03.031Z",
+  "updatedAt": "2026-12-27T22:59:36.284Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "QA gate: horseshoe_outer_v1 p9",
+      "state": "done",
+      "text": "QA p9 horseshoe_outer: 4/6 PASS, wait MB",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612272039-6c27",
         "kind": "question"
       },
-      "ts": "2026-12-27T22:59:03.031Z",
-      "since": "2026-12-27T22:59:03.031Z"
+      "ts": "2026-12-27T22:59:36.284Z",
+      "since": "2026-12-27T22:59:36.284Z"
     },
     "garage-sale-bot": {
       "state": "done",
