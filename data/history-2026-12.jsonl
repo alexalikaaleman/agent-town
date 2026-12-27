@@ -868,3 +868,4 @@
 {"ts":"2026-12-27T05:03:27.905Z","bot":"robo-helper-bot","handled":"n202612210421-b983"}
 {"ts":"2026-12-27T05:03:30.721Z","bot":"robo-helper-bot","state":"working","text":"Creating BusBot subfolder"}
 {"ts":"2026-12-27T05:06:42.408Z","bot":"robo-helper-bot","state":"done","text":"BusBot folder done; next: changelog ok"}
+{"ts":"2026-12-27T05:06:45.281Z","bot":"robo-helper-bot","needId":"n202612270506-befe","state":"needs-alex","text":"Confirm BusBot CHANGELOG line","needs":"question"}
