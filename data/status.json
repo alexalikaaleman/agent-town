@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:06:40.389Z",
+  "updatedAt": "2026-12-27T19:07:13.384Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,16 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "Cap records done; idle, nothing queued",
+      "state": "working",
+      "text": "Locking call-transfer rule on bots",
       "project": null,
       "with": [],
       "needs": {
         "id": "n202612191932-7090",
         "kind": "question"
       },
-      "ts": "2026-12-27T01:32:38.120Z",
-      "since": "2026-12-27T01:32:38.120Z"
+      "ts": "2026-12-27T19:07:13.384Z",
+      "since": "2026-12-27T19:07:13.384Z"
     },
     "game-revision-logger": {
       "state": "done",
