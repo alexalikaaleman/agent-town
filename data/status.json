@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T23:03:24.464Z",
+  "updatedAt": "2026-12-27T23:04:19.463Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Restore Pass 4 flythrough build?",
+      "state": "working",
+      "text": "Restore Pass 4 & plan full flythrough",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612272303-7cac",
-        "kind": "question"
-      },
-      "ts": "2026-12-27T23:03:24.464Z",
-      "since": "2026-12-27T23:03:24.464Z"
+      "needs": null,
+      "ts": "2026-12-27T23:04:19.463Z",
+      "since": "2026-12-27T23:04:19.463Z"
     },
     "garage-sale-bot": {
       "state": "done",
