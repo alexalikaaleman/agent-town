@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:51:37.392Z",
+  "updatedAt": "2026-12-27T11:53:37.932Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -217,13 +217,13 @@
       "since": "2026-12-20T20:23:00.156Z"
     },
     "website-builder-bot": {
-      "state": "working",
-      "text": "Build Redondo Pass/Fail rev36",
-      "project": "alikatreed",
+      "state": "done",
+      "text": "rev36 Pass/Fail built; next: publish yes",
+      "project": "website",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T11:42:06.385Z",
-      "since": "2026-12-27T11:42:06.385Z"
+      "ts": "2026-12-27T11:53:37.932Z",
+      "since": "2026-12-27T11:53:37.932Z"
     },
     "release-marketing-bot": {
       "state": "done",
