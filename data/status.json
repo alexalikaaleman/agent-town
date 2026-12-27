@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:08:51.092Z",
+  "updatedAt": "2026-12-27T13:17:06.687Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -199,13 +199,13 @@
       "since": "2026-12-25T19:16:11.382Z"
     },
     "context-bot": {
-      "state": "done",
-      "text": "Backup done; idle, nothing queued",
-      "project": "Bot Context",
+      "state": "working",
+      "text": "Weekly backup tick",
+      "project": "bot-context",
       "with": [],
       "needs": null,
-      "ts": "2026-12-20T14:19:40.762Z",
-      "since": "2026-12-20T14:19:40.762Z"
+      "ts": "2026-12-27T13:17:06.687Z",
+      "since": "2026-12-27T13:17:06.687Z"
     },
     "accounting-bot": {
       "state": "needs-alex",
