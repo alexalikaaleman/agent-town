@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:34:31.796Z",
+  "updatedAt": "2026-12-27T06:47:52.843Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "Cloud jitter fixed; next: Pass 4 v77",
+      "state": "needs-alex",
+      "text": "Approve Redondo road perimeter",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-27T05:58:34.536Z",
-      "since": "2026-12-27T05:58:34.536Z"
+      "needs": {
+        "id": "n202612270647-fd1d",
+        "kind": "question"
+      },
+      "ts": "2026-12-27T06:47:52.843Z",
+      "since": "2026-12-27T06:47:52.843Z"
     }
   }
 }

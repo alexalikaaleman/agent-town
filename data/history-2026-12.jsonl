@@ -887,3 +887,4 @@
 {"ts":"2026-12-27T06:19:33.132Z","bot":"concept-art-bot","state":"done","text":"Wave2 catches saved; next: photo match","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T06:20:29.608Z","bot":"concept-art-bot","state":"working","text":"Pass 4 photo-match A garage/plaza","project":"bus-ninja-3d"}
 {"ts":"2026-12-27T06:34:31.796Z","bot":"concept-art-bot","state":"working","text":"Pass 4: photo-match A & B eye-check","project":"Bus Ninja 3D"}
+{"ts":"2026-12-27T06:47:52.843Z","bot":"busbot","needId":"n202612270647-fd1d","state":"needs-alex","text":"Approve Redondo road perimeter","project":"Bus Ninja 3D","needs":"question"}
