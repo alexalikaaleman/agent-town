@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:32:16.266Z",
+  "updatedAt": "2026-12-27T19:33:01.924Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Pass5 W1 v2 compares done; next: parent…",
-      "project": "Bus Ninja 3D",
+      "state": "working",
+      "text": "Pass 5 W1 polish + W2 floor pass",
+      "project": "Redondo Pass 5",
       "with": [],
       "needs": {
         "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T19:32:16.266Z",
-      "since": "2026-12-27T19:32:16.266Z"
+      "ts": "2026-12-27T19:33:01.924Z",
+      "since": "2026-12-27T19:33:01.924Z"
     },
     "garage-sale-bot": {
       "state": "done",
