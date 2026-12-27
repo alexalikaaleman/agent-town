@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:33:27.676Z",
+  "updatedAt": "2026-12-27T20:35:38.961Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -220,16 +220,13 @@
       "since": "2026-12-27T20:20:03.987Z"
     },
     "website-builder-bot": {
-      "state": "needs-alex",
-      "text": "Approve rev38 live publish",
+      "state": "working",
+      "text": "Publishing rev38 gallery filter",
       "project": "alikatreed",
       "with": [],
-      "needs": {
-        "id": "n202612272024-ba57",
-        "kind": "question"
-      },
-      "ts": "2026-12-27T20:24:23.571Z",
-      "since": "2026-12-27T20:24:23.571Z"
+      "needs": null,
+      "ts": "2026-12-27T20:35:38.961Z",
+      "since": "2026-12-27T20:35:38.961Z"
     },
     "release-marketing-bot": {
       "state": "done",
