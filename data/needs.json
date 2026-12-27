@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:35:38.961Z",
+  "updatedAt": "2026-12-27T20:39:09.757Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -701,16 +701,6 @@
       "ts": "2026-11-25T20:21:23.570Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611271750-597f",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Resume paused bots: when?",
-      "project": null,
-      "ts": "2026-11-27T17:50:44.801Z",
-      "handled": true,
-      "handledAt": "2026-11-27T20:35:48.050Z"
     },
     {
       "id": "n202611280604-eac4",
@@ -1761,6 +1751,16 @@
       "ts": "2026-12-27T20:24:23.571Z",
       "handled": true,
       "handledAt": "2026-12-27T20:35:38.961Z"
+    },
+    {
+      "id": "n202612272039-6c27",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Redondo 100x res: 1280x720 or 960x540?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-27T20:39:09.757Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

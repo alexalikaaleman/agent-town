@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:38:47.756Z",
+  "updatedAt": "2026-12-27T20:39:09.757Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "South Pier camera fix",
+      "state": "needs-alex",
+      "text": "Redondo 100x res: 1280x720 or 960x540?",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
-        "id": "n202612271308-8798",
+        "id": "n202612272039-6c27",
         "kind": "question"
       },
-      "ts": "2026-12-27T20:29:48.451Z",
-      "since": "2026-12-27T20:29:48.451Z"
+      "ts": "2026-12-27T20:39:09.757Z",
+      "since": "2026-12-27T20:39:09.757Z"
     },
     "garage-sale-bot": {
       "state": "done",
