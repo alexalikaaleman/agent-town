@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:38:18.346Z",
+  "updatedAt": "2026-12-27T12:40:14.465Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,15 +74,15 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "KH red fence done; next: ov9 review",
+      "text": "South Strand live; next: ov11 check",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271208-04e0",
         "kind": "question"
       },
-      "ts": "2026-12-27T12:38:18.346Z",
-      "since": "2026-12-27T12:38:18.346Z"
+      "ts": "2026-12-27T12:40:14.465Z",
+      "since": "2026-12-27T12:40:14.465Z"
     },
     "garage-sale-bot": {
       "state": "done",
