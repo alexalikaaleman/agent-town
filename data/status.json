@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:04:01.157Z",
+  "updatedAt": "2026-12-27T12:04:04.849Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -352,13 +352,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "Preserved Redondo slice exported; next:…",
+      "state": "needs-alex",
+      "text": "Need direct go for Redondo 3D map editor",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-27T07:39:13.367Z",
-      "since": "2026-12-27T07:39:13.367Z"
+      "needs": {
+        "id": "n202612271204-6546",
+        "kind": "question"
+      },
+      "ts": "2026-12-27T12:04:04.849Z",
+      "since": "2026-12-27T12:04:04.849Z"
     }
   }
 }

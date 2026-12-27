@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:04:01.157Z",
+  "updatedAt": "2026-12-27T12:04:04.849Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1689,6 +1689,16 @@
       "text": "Confirm Redondo map editor rev37",
       "project": "alikatreed",
       "ts": "2026-12-27T12:04:01.157Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612271204-6546",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "Need direct go for Redondo 3D map editor",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-27T12:04:04.849Z",
       "handled": false,
       "handledAt": null
     }
