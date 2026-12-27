@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:02:38.959Z",
+  "updatedAt": "2026-12-27T20:03:34.349Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,15 +74,15 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "BW_L12 v6 done; next: Alex review",
-      "project": "Bus Ninja 3D",
+      "text": "KH bollards cam done; next: parent revi…",
+      "project": "bus-ninja-3d",
       "with": [],
       "needs": {
         "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T20:02:38.959Z",
-      "since": "2026-12-27T20:02:38.959Z"
+      "ts": "2026-12-27T20:03:34.349Z",
+      "since": "2026-12-27T20:03:34.349Z"
     },
     "garage-sale-bot": {
       "state": "done",
