@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T02:23:34.379Z",
+  "updatedAt": "2026-12-27T02:25:58.493Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Fixing v75 Pier Plaza slab collider",
+      "state": "needs-alex",
+      "text": "v75 Pass 2 + swim ready to publish?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-27T02:20:00.700Z",
-      "since": "2026-12-27T02:20:00.700Z"
+      "needs": {
+        "id": "n202612270225-7af6",
+        "kind": "question"
+      },
+      "ts": "2026-12-27T02:25:58.493Z",
+      "since": "2026-12-27T02:25:58.493Z"
     }
   }
 }
