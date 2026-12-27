@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:06:45.582Z",
+  "updatedAt": "2026-12-27T12:07:36.408Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Redondo 4 photo-build streams running",
+      "state": "done",
+      "text": "KH-A sets done; next: Alex review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T12:06:45.582Z",
-      "since": "2026-12-27T11:57:10.498Z"
+      "ts": "2026-12-27T12:07:36.408Z",
+      "since": "2026-12-27T12:07:36.408Z"
     },
     "garage-sale-bot": {
       "state": "done",
