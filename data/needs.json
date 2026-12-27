@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:04:04.849Z",
+  "updatedAt": "2026-12-27T12:08:24.994Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1699,6 +1699,16 @@
       "text": "Need direct go for Redondo 3D map editor",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-27T12:04:04.849Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612271208-04e0",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "KH-W02 seawall 3-fix visual check",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-27T12:08:24.994Z",
       "handled": false,
       "handledAt": null
     }

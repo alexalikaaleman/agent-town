@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:08:03.306Z",
+  "updatedAt": "2026-12-27T12:08:24.994Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Colonnade+elevator FAIL; next: Alex rev…",
+      "state": "needs-alex",
+      "text": "KH-W02 seawall 3-fix visual check",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-27T12:08:03.306Z",
-      "since": "2026-12-27T12:08:03.306Z"
+      "needs": {
+        "id": "n202612271208-04e0",
+        "kind": "question"
+      },
+      "ts": "2026-12-27T12:08:24.994Z",
+      "since": "2026-12-27T12:08:24.994Z"
     },
     "garage-sale-bot": {
       "state": "done",
