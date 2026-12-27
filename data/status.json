@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:38:44.235Z",
+  "updatedAt": "2026-12-27T21:38:53.068Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,15 +71,15 @@
     },
     "concept-art-bot": {
       "state": "done",
-      "text": "South Pier v2 live; next: Pier Plaza",
+      "text": "Stopped per Alex; idle, nothing queued",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612272039-6c27",
         "kind": "question"
       },
-      "ts": "2026-12-27T21:37:36.097Z",
-      "since": "2026-12-27T21:37:36.097Z"
+      "ts": "2026-12-27T21:38:53.068Z",
+      "since": "2026-12-27T21:38:53.068Z"
     },
     "garage-sale-bot": {
       "state": "done",
