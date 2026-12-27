@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:56:50.120Z",
+  "updatedAt": "2026-12-27T13:04:04.155Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Aerial survivor check started",
+      "state": "done",
+      "text": "Aerial survivors done; next: CAB review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271244-e87c",
         "kind": "question"
       },
-      "ts": "2026-12-27T12:56:50.120Z",
-      "since": "2026-12-27T12:56:50.120Z"
+      "ts": "2026-12-27T13:04:04.155Z",
+      "since": "2026-12-27T13:04:04.155Z"
     },
     "garage-sale-bot": {
       "state": "done",
