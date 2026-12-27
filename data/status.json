@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T02:15:55.359Z",
+  "updatedAt": "2026-12-27T02:18:15.836Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "FF pass 3 done; next: BusBot handoff",
+      "state": "working",
+      "text": "QS-FF dense frames",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T02:15:55.359Z",
-      "since": "2026-12-27T02:15:55.359Z"
+      "ts": "2026-12-27T02:18:15.836Z",
+      "since": "2026-12-27T02:18:15.836Z"
     },
     "garage-sale-bot": {
       "state": "done",
