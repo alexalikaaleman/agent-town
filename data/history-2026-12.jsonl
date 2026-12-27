@@ -1058,3 +1058,4 @@
 {"ts":"2026-12-27T21:39:11.846Z","bot":"masterbot","state":"done","text":"Strict QA enforced; idle, no queue","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T21:40:22.450Z","bot":"masterbot","state":"working","text":"Overseeing first Redondo sets","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T22:22:50.696Z","bot":"masterbot","state":"working","text":"Checking why PMB/CAB stalled","project":"Bus Ninja 3D"}
+{"ts":"2026-12-27T22:34:46.545Z","bot":"masterbot","needId":"n202612272234-c984","state":"needs-alex","text":"Need Alex to tap Stop in PMB","project":"Bus Ninja 3D","needs":"urgent"}
