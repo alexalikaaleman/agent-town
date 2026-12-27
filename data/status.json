@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:41:46.865Z",
+  "updatedAt": "2026-12-27T12:43:21.128Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "KH-W04/W10 combined fix pass",
+      "state": "done",
+      "text": "W-05 QS held FAIL; next: CAB inspect",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271208-04e0",
         "kind": "question"
       },
-      "ts": "2026-12-27T12:41:46.865Z",
-      "since": "2026-12-27T12:41:46.865Z"
+      "ts": "2026-12-27T12:43:21.128Z",
+      "since": "2026-12-27T12:43:21.128Z"
     },
     "garage-sale-bot": {
       "state": "done",
