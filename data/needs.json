@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:44:29.278Z",
+  "updatedAt": "2026-12-27T13:08:51.092Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1729,6 +1729,16 @@
       "text": "Pier Deck W-20 3-fix fail",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-27T12:44:29.278Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612271308-8798",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "KH-W02 redo held at 3 fixes for review",
+      "project": "Redondo",
+      "ts": "2026-12-27T13:08:51.092Z",
       "handled": false,
       "handledAt": null
     }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:04:45.849Z",
+  "updatedAt": "2026-12-27T13:08:51.092Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Aerial anchor check done; next: KH-W02",
+      "state": "needs-alex",
+      "text": "KH-W02 redo held at 3 fixes for review",
       "project": "Redondo",
       "with": [],
       "needs": {
-        "id": "n202612271244-e87c",
+        "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T13:04:45.849Z",
-      "since": "2026-12-27T13:04:45.849Z"
+      "ts": "2026-12-27T13:08:51.092Z",
+      "since": "2026-12-27T13:08:51.092Z"
     },
     "garage-sale-bot": {
       "state": "done",
