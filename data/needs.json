@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:16:55.423Z",
+  "updatedAt": "2026-12-27T12:20:51.149Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1699,8 +1699,8 @@
       "text": "Need direct go for Redondo 3D map editor",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-27T12:04:04.849Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-27T12:20:51.149Z"
     },
     {
       "id": "n202612271208-04e0",
