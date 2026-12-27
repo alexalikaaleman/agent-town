@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:02:48.485Z",
+  "updatedAt": "2026-12-27T00:07:55.306Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pass 2: all areas critical rebuild",
+      "state": "done",
+      "text": "A/C pass 2 done; next: review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-26T23:47:08.959Z",
-      "since": "2026-12-26T23:47:08.959Z"
+      "ts": "2026-12-27T00:07:55.306Z",
+      "since": "2026-12-27T00:07:55.306Z"
     },
     "garage-sale-bot": {
       "state": "done",
