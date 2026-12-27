@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:30:18.168Z",
+  "updatedAt": "2026-12-27T21:34:10.263Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "R2 wiped, bots started; idle, no queue",
+      "state": "working",
+      "text": "Diagnosing Redondo photo fails",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T21:30:18.168Z",
-      "since": "2026-12-27T21:30:18.168Z"
+      "ts": "2026-12-27T21:34:10.263Z",
+      "since": "2026-12-27T21:34:10.263Z"
     },
     "game-revision-logger": {
       "state": "done",
