@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T03:06:28.278Z",
+  "updatedAt": "2026-12-27T03:13:02.931Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Playlist2 catalog + dense sheets",
+      "state": "done",
+      "text": "Playlist 2 catalog done; next: Pass 4",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T03:06:28.278Z",
-      "since": "2026-12-27T02:51:11.421Z"
+      "ts": "2026-12-27T03:13:02.931Z",
+      "since": "2026-12-27T03:13:02.931Z"
     },
     "garage-sale-bot": {
       "state": "done",
