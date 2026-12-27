@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:21:58.016Z",
+  "updatedAt": "2026-12-27T21:26:44.525Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,12 +17,12 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "CAB gatekeeper + PMB v1.3 live; idle",
+      "text": "PMB v1.4 Hermosa rules synced; idle",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T21:21:58.016Z",
-      "since": "2026-12-27T21:21:58.016Z"
+      "ts": "2026-12-27T21:26:44.525Z",
+      "since": "2026-12-27T21:26:44.525Z"
     },
     "game-revision-logger": {
       "state": "done",
