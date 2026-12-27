@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T02:18:15.836Z",
+  "updatedAt": "2026-12-27T02:19:25.865Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "v75 Redondo swap-in: building & collide…",
+      "state": "needs-alex",
+      "text": "v75 Pass 2 + swim ready for review",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-27T01:18:27.018Z",
-      "since": "2026-12-27T01:18:27.018Z"
+      "needs": {
+        "id": "n202612270219-2e64",
+        "kind": "question"
+      },
+      "ts": "2026-12-27T02:19:25.865Z",
+      "since": "2026-12-27T02:19:25.865Z"
     }
   }
 }
