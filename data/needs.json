@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:08:07.629Z",
+  "updatedAt": "2026-12-27T01:18:27.018Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1589,8 +1589,8 @@
       "text": "Pick old vs new Redondo buildings",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-27T01:08:07.629Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-27T01:18:27.018Z"
     }
   ]
 }
