@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:03:30.721Z",
+  "updatedAt": "2026-12-27T05:06:42.408Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -235,13 +235,13 @@
       "since": "2026-11-22T05:11:33.096Z"
     },
     "robo-helper-bot": {
-      "state": "working",
-      "text": "Creating BusBot subfolder",
+      "state": "done",
+      "text": "BusBot folder done; next: changelog ok",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T05:03:30.721Z",
-      "since": "2026-12-27T05:03:30.721Z"
+      "ts": "2026-12-27T05:06:42.408Z",
+      "since": "2026-12-27T05:06:42.408Z"
     },
     "ai-prompt-bot": {
       "state": "done",
