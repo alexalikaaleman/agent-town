@@ -844,3 +844,4 @@
 {"ts":"2026-12-27T02:20:31.137Z","bot":"concept-art-bot","state":"done","text":"QS-FF dense refs done; next: Pass 3","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T02:23:34.379Z","bot":"concept-art-bot","state":"working","text":"Cataloging new Redondo playlist","project":"Bus Ninja 3D"}
 {"ts":"2026-12-27T02:25:58.493Z","bot":"busbot","needId":"n202612270225-7af6","state":"needs-alex","text":"v75 Pass 2 + swim ready to publish?","project":"Bus Ninja 3D","needs":"question"}
+{"ts":"2026-12-27T02:27:08.223Z","bot":"busbot","state":"working","text":"Publishing v75 to R2 + GitHub","project":"Bus Ninja 3D","handled":"n202612270225-7af6"}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T02:25:58.493Z",
+  "updatedAt": "2026-12-27T02:27:08.223Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "v75 Pass 2 + swim ready to publish?",
+      "state": "working",
+      "text": "Publishing v75 to R2 + GitHub",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612270225-7af6",
-        "kind": "question"
-      },
-      "ts": "2026-12-27T02:25:58.493Z",
-      "since": "2026-12-27T02:25:58.493Z"
+      "needs": null,
+      "ts": "2026-12-27T02:27:08.223Z",
+      "since": "2026-12-27T02:27:08.223Z"
     }
   }
 }

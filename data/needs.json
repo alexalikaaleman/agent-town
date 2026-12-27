@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T02:25:58.493Z",
+  "updatedAt": "2026-12-27T02:27:08.223Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1619,8 +1619,8 @@
       "text": "v75 Pass 2 + swim ready to publish?",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-27T02:25:58.493Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-27T02:27:08.223Z"
     }
   ]
 }
