@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:12:51.560Z",
+  "updatedAt": "2026-12-27T19:14:27.364Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Running Pass 5 anchor & lidar lock",
+      "state": "done",
+      "text": "Anchor lock done; next: basin floor fix",
       "project": "Redondo Pass 5",
       "with": [],
       "needs": {
         "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T19:04:18.044Z",
-      "since": "2026-12-27T13:29:01.227Z"
+      "ts": "2026-12-27T19:14:27.364Z",
+      "since": "2026-12-27T19:14:27.364Z"
     },
     "garage-sale-bot": {
       "state": "done",
