@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:46:40.419Z",
+  "updatedAt": "2026-12-27T12:47:33.819Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Pier Deck W-20 3-fix fail",
+      "state": "done",
+      "text": "KH r5 done; next: ov1/ov8 check",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271244-e87c",
         "kind": "question"
       },
-      "ts": "2026-12-27T12:44:29.278Z",
-      "since": "2026-12-27T12:44:29.278Z"
+      "ts": "2026-12-27T12:47:33.819Z",
+      "since": "2026-12-27T12:47:33.819Z"
     },
     "garage-sale-bot": {
       "state": "done",
