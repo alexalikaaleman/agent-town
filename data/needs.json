@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:06:45.281Z",
+  "updatedAt": "2026-12-27T05:15:27.731Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1629,6 +1629,16 @@
       "text": "Confirm BusBot CHANGELOG line",
       "project": null,
       "ts": "2026-12-27T05:06:45.281Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612270515-fbf1",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "v76 Pass 3 review: ship or fix first?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-27T05:15:27.731Z",
       "handled": false,
       "handledAt": null
     }
