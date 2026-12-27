@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:15:19.694Z",
+  "updatedAt": "2026-12-27T19:26:09.583Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,14 +74,14 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Pass 5 W1: Basin & bikeway floors",
-      "project": "Redondo Pass 5",
+      "text": "Pass5 W1 terrain + camera fix",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T19:15:19.694Z",
+      "ts": "2026-12-27T19:26:09.583Z",
       "since": "2026-12-27T19:15:19.694Z"
     },
     "garage-sale-bot": {
