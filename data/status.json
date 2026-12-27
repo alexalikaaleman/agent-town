@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:04:59.201Z",
+  "updatedAt": "2026-12-27T21:15:54.857Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,14 +71,14 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Esplanade 10 live; next: Pier Plaza",
+      "text": "Horseshoe 27 live; next: South Strand",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612272039-6c27",
         "kind": "question"
       },
-      "ts": "2026-12-27T21:04:59.201Z",
+      "ts": "2026-12-27T21:15:54.857Z",
       "since": "2026-12-27T20:51:42.780Z"
     },
     "garage-sale-bot": {
