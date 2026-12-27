@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:39:01.146Z",
+  "updatedAt": "2026-12-27T05:39:32.916Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -350,12 +350,12 @@
     },
     "busbot": {
       "state": "done",
-      "text": "v76 live check done; next: sky path",
+      "text": "v76 Pass 3 live; next: CAB Pass 4",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T05:39:01.146Z",
-      "since": "2026-12-27T05:39:01.146Z"
+      "ts": "2026-12-27T05:39:32.916Z",
+      "since": "2026-12-27T05:39:32.916Z"
     }
   }
 }
