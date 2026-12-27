@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:10:43.755Z",
+  "updatedAt": "2026-12-27T20:13:10.011Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "W2 fix r2 done; next: L02 pass",
+      "state": "working",
+      "text": "King Harbor mole skyline",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271308-8798",
         "kind": "question"
       },
-      "ts": "2026-12-27T20:10:43.755Z",
-      "since": "2026-12-27T20:10:43.755Z"
+      "ts": "2026-12-27T20:13:10.011Z",
+      "since": "2026-12-27T20:13:10.011Z"
     },
     "garage-sale-bot": {
       "state": "done",
