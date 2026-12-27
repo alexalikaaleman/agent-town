@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:49:35.565Z",
+  "updatedAt": "2026-12-27T12:56:50.120Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "ov1 redo done; next: KH-W02 check",
-      "project": "Redondo Zone 1",
+      "state": "working",
+      "text": "Aerial survivor check started",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271244-e87c",
         "kind": "question"
       },
-      "ts": "2026-12-27T12:49:35.565Z",
-      "since": "2026-12-27T12:49:35.565Z"
+      "ts": "2026-12-27T12:56:50.120Z",
+      "since": "2026-12-27T12:56:50.120Z"
     },
     "garage-sale-bot": {
       "state": "done",
