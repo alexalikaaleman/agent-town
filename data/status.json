@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:59:59.896Z",
+  "updatedAt": "2026-12-27T23:03:24.464Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Redondo QA halted; idle, nothing queued",
+      "state": "needs-alex",
+      "text": "Restore Pass 4 flythrough build?",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
-        "id": "n202612272039-6c27",
+        "id": "n202612272303-7cac",
         "kind": "question"
       },
-      "ts": "2026-12-27T22:59:59.896Z",
-      "since": "2026-12-27T22:59:59.896Z"
+      "ts": "2026-12-27T23:03:24.464Z",
+      "since": "2026-12-27T23:03:24.464Z"
     },
     "garage-sale-bot": {
       "state": "done",
