@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:04:04.849Z",
+  "updatedAt": "2026-12-27T12:06:45.582Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,11 +74,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "KH-B rebuild failed photo match",
-      "project": "bus-ninja-3d",
+      "text": "Redondo 4 photo-build streams running",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T11:57:10.498Z",
+      "ts": "2026-12-27T12:06:45.582Z",
       "since": "2026-12-27T11:57:10.498Z"
     },
     "garage-sale-bot": {
