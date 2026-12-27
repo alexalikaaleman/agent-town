@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:26:11.634Z",
+  "updatedAt": "2026-12-27T13:28:37.457Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -220,13 +220,13 @@
       "since": "2026-12-20T20:23:00.156Z"
     },
     "website-builder-bot": {
-      "state": "working",
-      "text": "Publishing rev37 editor live",
+      "state": "done",
+      "text": "rev37 editor live; idle, nothing queued",
       "project": "alikatreed",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T13:26:11.634Z",
-      "since": "2026-12-27T13:26:11.634Z"
+      "ts": "2026-12-27T13:28:37.457Z",
+      "since": "2026-12-27T13:28:37.457Z"
     },
     "release-marketing-bot": {
       "state": "done",
