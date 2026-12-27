@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:28:07.874Z",
+  "updatedAt": "2026-12-27T12:30:21.894Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -74,14 +74,14 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Z4A W-02 veterans park build",
-      "project": "bus-ninja-3d",
+      "text": "KH-B hoist and booth rebuild",
+      "project": "Bus Ninja 3D",
       "with": [],
       "needs": {
         "id": "n202612271208-04e0",
         "kind": "question"
       },
-      "ts": "2026-12-27T12:24:10.033Z",
+      "ts": "2026-12-27T12:30:21.894Z",
       "since": "2026-12-27T12:24:10.033Z"
     },
     "garage-sale-bot": {
