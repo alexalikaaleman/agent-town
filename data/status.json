@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:44:29.278Z",
+  "updatedAt": "2026-12-27T12:45:40.718Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -220,13 +220,13 @@
       "since": "2026-12-20T20:23:00.156Z"
     },
     "website-builder-bot": {
-      "state": "working",
-      "text": "Build Redondo map editor rev37",
-      "project": "alikatreed",
+      "state": "done",
+      "text": "rev37 editor done; next: Alex preview",
+      "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T12:16:55.423Z",
-      "since": "2026-12-27T12:16:55.423Z"
+      "ts": "2026-12-27T12:45:40.718Z",
+      "since": "2026-12-27T12:45:40.718Z"
     },
     "release-marketing-bot": {
       "state": "done",
