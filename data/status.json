@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:04:32.017Z",
+  "updatedAt": "2026-12-27T11:04:46.637Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Redondo full 21.8k continuous pass",
+      "state": "done",
+      "text": "ov3 props done; next: CAB merge",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-27T11:04:32.017Z",
-      "since": "2026-12-27T10:39:14.889Z"
+      "ts": "2026-12-27T11:04:46.637Z",
+      "since": "2026-12-27T11:04:46.637Z"
     },
     "garage-sale-bot": {
       "state": "done",
