@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:23:25.328Z",
+  "updatedAt": "2026-12-28T10:50:18.869Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,11 +71,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Pass 6 audit: roads, paths, stairs",
+      "text": "Pass 6: Pier shops & 2F portals",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T10:20:24.920Z",
+      "ts": "2026-12-28T10:50:18.869Z",
       "since": "2026-12-28T10:20:24.920Z"
     },
     "garage-sale-bot": {
