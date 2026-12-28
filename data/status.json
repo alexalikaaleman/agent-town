@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:34:07.598Z",
+  "updatedAt": "2026-12-28T03:34:36.644Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Wall sand fix done; next: Czuleger",
+      "state": "working",
+      "text": "Fix garage opening & QS beam grid",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T03:34:07.598Z",
-      "since": "2026-12-28T03:34:07.598Z"
+      "ts": "2026-12-28T03:34:36.644Z",
+      "since": "2026-12-28T03:34:36.644Z"
     },
     "garage-sale-bot": {
       "state": "done",
