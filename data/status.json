@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:20:13.261Z",
+  "updatedAt": "2026-12-28T10:20:24.920Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Pass 5 flythrough done; next: Pass 6",
+      "state": "working",
+      "text": "Pass 6 audit: roads, paths, stairs",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T10:20:13.261Z",
-      "since": "2026-12-28T10:20:13.261Z"
+      "ts": "2026-12-28T10:20:24.920Z",
+      "since": "2026-12-28T10:20:24.920Z"
     },
     "garage-sale-bot": {
       "state": "done",
