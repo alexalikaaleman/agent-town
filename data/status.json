@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:45:33.657Z",
+  "updatedAt": "2026-12-28T03:46:14.404Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "2F garage fix done; next: marina slips",
+      "state": "working",
+      "text": "Check south marina slips vs NAIP",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T03:45:33.657Z",
-      "since": "2026-12-28T03:45:33.657Z"
+      "ts": "2026-12-28T03:46:14.404Z",
+      "since": "2026-12-28T03:46:14.404Z"
     },
     "garage-sale-bot": {
       "state": "done",
