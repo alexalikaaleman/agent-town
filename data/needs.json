@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:23:25.328Z",
+  "updatedAt": "2026-12-28T11:45:55.459Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1839,8 +1839,8 @@
       "text": "v78 NOT READY; need go/hold call",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-28T10:23:25.328Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-28T11:45:55.459Z"
     }
   ]
 }
