@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:41:41.303Z",
+  "updatedAt": "2026-12-28T03:42:15.774Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "FF wall & 2F done; next: Czuleger",
+      "state": "working",
+      "text": "Fix 2F garage beams & doorways",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T03:41:41.303Z",
-      "since": "2026-12-28T03:41:41.303Z"
+      "ts": "2026-12-28T03:42:15.774Z",
+      "since": "2026-12-28T03:42:15.774Z"
     },
     "garage-sale-bot": {
       "state": "done",
