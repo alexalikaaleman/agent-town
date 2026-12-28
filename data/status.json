@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:48:41.893Z",
+  "updatedAt": "2026-12-28T23:52:30.845Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Torrance Blvd rebuilt; next: streets",
+      "state": "done",
+      "text": "Photos gathered; next: parent review",
       "project": "Redondo",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T23:48:41.893Z",
-      "since": "2026-12-28T23:38:01.036Z"
+      "ts": "2026-12-28T23:52:30.845Z",
+      "since": "2026-12-28T23:52:30.845Z"
     },
     "garage-sale-bot": {
       "state": "done",
