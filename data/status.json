@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:56:16.127Z",
+  "updatedAt": "2026-12-28T17:58:47.706Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Overhead NAIP 1-to-1 footprint trace",
+      "state": "needs-alex",
+      "text": "Confirm overhead-first reset plan",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-28T17:56:16.127Z",
-      "since": "2026-12-28T17:56:16.127Z"
+      "needs": {
+        "id": "n202612281758-3efc",
+        "kind": "question"
+      },
+      "ts": "2026-12-28T17:58:47.706Z",
+      "since": "2026-12-28T17:58:47.706Z"
     },
     "garage-sale-bot": {
       "state": "done",

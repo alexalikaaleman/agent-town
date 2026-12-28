@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:45:55.459Z",
+  "updatedAt": "2026-12-28T17:58:47.706Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -711,66 +711,6 @@
       "ts": "2026-11-28T06:04:58.511Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611281149-c21f",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Pier Plaza: Mapillary token? list ok?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-28T11:49:48.321Z",
-      "handled": true,
-      "handledAt": "2026-11-28T11:54:01.344Z"
-    },
-    {
-      "id": "n202611281205-a8c5",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Pier Plaza: review 4 saved videos?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-28T12:05:53.901Z",
-      "handled": true,
-      "handledAt": "2026-11-28T12:37:01.974Z"
-    },
-    {
-      "id": "n202611281405-d8ff",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Pier Plaza: which meter cap?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-28T14:05:40.432Z",
-      "handled": true,
-      "handledAt": "2026-11-28T14:07:37.901Z"
-    },
-    {
-      "id": "n202611281407-7749",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Pier Plaza: research stop point?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-28T14:07:56.995Z",
-      "handled": true,
-      "handledAt": "2026-11-28T14:10:32.690Z"
-    },
-    {
-      "id": "n202611281410-38a5",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Bus Ninja: build budget past 19%?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-28T14:10:54.960Z",
-      "handled": true,
-      "handledAt": "2026-11-28T14:18:35.403Z"
-    },
-    {
-      "id": "n202611281418-203d",
-      "bot": "concept-art-bot",
-      "kind": "urgent",
-      "text": "Confirm v28 job cap",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-28T14:18:39.785Z",
-      "handled": true,
-      "handledAt": "2026-11-28T14:19:19.105Z"
     },
     {
       "id": "n202611282022-e91d",
@@ -1841,6 +1781,16 @@
       "ts": "2026-12-28T10:23:25.328Z",
       "handled": true,
       "handledAt": "2026-12-28T11:45:55.459Z"
+    },
+    {
+      "id": "n202612281758-3efc",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Confirm overhead-first reset plan",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-28T17:58:47.706Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
