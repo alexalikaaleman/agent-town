@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:58:47.706Z",
+  "updatedAt": "2026-12-28T18:04:15.069Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1789,8 +1789,8 @@
       "text": "Confirm overhead-first reset plan",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-28T17:58:47.706Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-28T18:04:15.069Z"
     }
   ]
 }
