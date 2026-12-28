@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T18:12:29.515Z",
+  "updatedAt": "2026-12-28T18:20:05.522Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -139,16 +139,16 @@
       "since": "2026-11-29T10:33:11.342Z"
     },
     "alika-treed-business-bot": {
-      "state": "done",
-      "text": "Sales check done; idle, nothing queued",
+      "state": "working",
+      "text": "Weekly sales check",
       "project": "Alika TreeD",
       "with": [],
       "needs": {
         "id": "n202611031031-b755",
         "kind": "question"
       },
-      "ts": "2026-12-21T18:23:17.693Z",
-      "since": "2026-12-21T18:23:17.693Z"
+      "ts": "2026-12-28T18:20:05.522Z",
+      "since": "2026-12-28T18:20:05.522Z"
     },
     "bot-scout": {
       "state": "needs-alex",
