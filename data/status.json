@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T13:13:04.227Z",
+  "updatedAt": "2026-12-28T17:22:46.240Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pier photo-match run (11th set)",
+      "state": "done",
+      "text": "Pier sets done; next: Alex review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T13:13:04.227Z",
-      "since": "2026-12-28T10:20:24.920Z"
+      "ts": "2026-12-28T17:22:46.240Z",
+      "since": "2026-12-28T17:22:46.240Z"
     },
     "garage-sale-bot": {
       "state": "done",
