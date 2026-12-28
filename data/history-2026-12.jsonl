@@ -1109,3 +1109,4 @@
 {"ts":"2026-12-28T08:22:09.901Z","bot":"busbot","state":"working","text":"Building v78 Redondo Pass 5","project":"Bus Ninja 3D"}
 {"ts":"2026-12-28T10:20:13.261Z","bot":"concept-art-bot","state":"done","text":"Pass 5 flythrough done; next: Pass 6","project":"Bus Ninja 3D"}
 {"ts":"2026-12-28T10:20:24.920Z","bot":"concept-art-bot","state":"working","text":"Pass 6 audit: roads, paths, stairs","project":"Bus Ninja 3D"}
+{"ts":"2026-12-28T10:23:25.328Z","bot":"busbot","needId":"n202612281023-0e40","state":"needs-alex","text":"v78 NOT READY; need go/hold call","project":"Bus Ninja 3D","needs":"question"}

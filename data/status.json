@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:20:24.920Z",
+  "updatedAt": "2026-12-28T10:23:25.328Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -346,13 +346,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Building v78 Redondo Pass 5",
+      "state": "needs-alex",
+      "text": "v78 NOT READY; need go/hold call",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-28T08:22:09.901Z",
-      "since": "2026-12-28T08:22:09.901Z"
+      "needs": {
+        "id": "n202612281023-0e40",
+        "kind": "question"
+      },
+      "ts": "2026-12-28T10:23:25.328Z",
+      "since": "2026-12-28T10:23:25.328Z"
     }
   }
 }
