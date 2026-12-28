@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:10:17.691Z",
+  "updatedAt": "2026-12-28T05:23:53.418Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "South arm match still in progress",
+      "state": "done",
+      "text": "Call fixes done; next: south arm",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T05:10:17.691Z",
-      "since": "2026-12-28T03:48:59.691Z"
+      "ts": "2026-12-28T05:23:53.418Z",
+      "since": "2026-12-28T05:23:53.418Z"
     },
     "garage-sale-bot": {
       "state": "done",
