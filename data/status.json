@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:43:53.430Z",
+  "updatedAt": "2026-12-28T13:01:18.480Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,11 +71,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "South Pier live; next Pelican7 & Pier",
+      "text": "Tudor Pier live; next Upper Pier W",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T12:43:53.430Z",
+      "ts": "2026-12-28T13:01:18.480Z",
       "since": "2026-12-28T10:20:24.920Z"
     },
     "garage-sale-bot": {
