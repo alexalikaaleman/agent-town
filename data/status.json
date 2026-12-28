@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:52:06.238Z",
+  "updatedAt": "2026-12-28T17:54:29.623Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Fix Basin 3 curved wall & rail align",
+      "state": "done",
+      "text": "Basin 3 curve aligned; next: reviews",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T17:52:06.238Z",
-      "since": "2026-12-28T17:52:06.238Z"
+      "ts": "2026-12-28T17:54:29.623Z",
+      "since": "2026-12-28T17:54:29.623Z"
     },
     "garage-sale-bot": {
       "state": "done",
