@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T04:15:13.460Z",
+  "updatedAt": "2026-12-28T04:18:38.100Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -232,16 +232,16 @@
       "since": "2026-11-22T05:11:33.096Z"
     },
     "robo-helper-bot": {
-      "state": "working",
-      "text": "Weekly library audit",
+      "state": "needs-alex",
+      "text": "New bots need subfolders?",
       "project": null,
       "with": [],
       "needs": {
-        "id": "n202612270506-befe",
+        "id": "n202612280418-11cf",
         "kind": "question"
       },
-      "ts": "2026-12-28T04:15:13.460Z",
-      "since": "2026-12-28T04:15:13.460Z"
+      "ts": "2026-12-28T04:18:38.100Z",
+      "since": "2026-12-28T04:18:38.100Z"
     },
     "ai-prompt-bot": {
       "state": "done",

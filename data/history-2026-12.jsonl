@@ -1099,3 +1099,4 @@
 {"ts":"2026-12-28T03:48:59.691Z","bot":"concept-art-bot","state":"working","text":"Narrow 2F garage doorway to 2.1m","project":"Bus Ninja 3D"}
 {"ts":"2026-12-28T03:56:57.667Z","bot":"concept-art-bot","state":"working","text":"Pass 5 flythrough fixes + spot check","project":"Bus Ninja 3D"}
 {"ts":"2026-12-28T04:15:13.460Z","bot":"robo-helper-bot","state":"working","text":"Weekly library audit"}
+{"ts":"2026-12-28T04:18:38.100Z","bot":"robo-helper-bot","needId":"n202612280418-11cf","state":"needs-alex","text":"New bots need subfolders?","needs":"question"}
