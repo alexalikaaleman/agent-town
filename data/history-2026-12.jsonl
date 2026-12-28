@@ -1118,3 +1118,4 @@
 {"ts":"2026-12-28T11:45:55.459Z","bot":"busbot","state":"working","text":"Publishing v78 to R2 and GitHub","project":"Bus Ninja 3D","handled":"n202612281023-0e40"}
 {"ts":"2026-12-28T11:49:22.927Z","bot":"busbot","state":"done","text":"v78 R2 and GitHub pushed; next: Grok Bu…","project":"Bus Ninja 3D"}
 {"ts":"2026-12-28T11:49:29.736Z","bot":"busbot","state":"done","text":"v78 on R2+GitHub; next: Grok Build","project":"Bus Ninja 3D"}
+{"ts":"2026-12-28T11:52:45.680Z","bot":"busbot","state":"done","text":"v78 live; next: v79 sky+Pass 6","project":"Bus Ninja 3D"}
