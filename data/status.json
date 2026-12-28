@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:45:55.459Z",
+  "updatedAt": "2026-12-28T11:49:22.927Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -346,13 +346,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Publishing v78 to R2 and GitHub",
+      "state": "done",
+      "text": "v78 R2 and GitHub pushed; next: Grok Bu…",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-28T11:45:55.459Z",
-      "since": "2026-12-28T11:45:55.459Z"
+      "ts": "2026-12-28T11:49:22.927Z",
+      "since": "2026-12-28T11:49:22.927Z"
     }
   }
 }
