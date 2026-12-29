@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:32:35.146Z",
+  "updatedAt": "2026-12-29T15:32:38.747Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Obj02 cameras wait approval",
+      "state": "working",
+      "text": "Obj02 read-only multi-face photo audit",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T15:30:59.995Z",
-      "since": "2026-12-29T15:30:59.995Z"
+      "ts": "2026-12-29T15:32:38.747Z",
+      "since": "2026-12-29T15:32:38.747Z"
     },
     "garage-sale-bot": {
       "state": "done",
