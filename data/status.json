@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:31:01.029Z",
+  "updatedAt": "2026-12-29T21:33:16.441Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pier deck step 1 outline",
+      "state": "done",
+      "text": "Pier step 1 outline done; next: approval",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T21:31:01.029Z",
-      "since": "2026-12-29T21:13:14.424Z"
+      "ts": "2026-12-29T21:33:16.441Z",
+      "since": "2026-12-29T21:33:16.441Z"
     },
     "garage-sale-bot": {
       "state": "done",
