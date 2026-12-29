@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:20:03.805Z",
+  "updatedAt": "2026-12-29T00:20:27.733Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1799,6 +1799,16 @@
       "text": "Archive preview ready; approve release",
       "project": "alikatreed",
       "ts": "2026-12-29T00:20:03.805Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612290020-41af",
+      "bot": "website-builder-bot",
+      "kind": "question",
+      "text": "Approve rev39 verdict archive",
+      "project": "alikatreed",
+      "ts": "2026-12-29T00:20:27.733Z",
       "handled": false,
       "handledAt": null
     }

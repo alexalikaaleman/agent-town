@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:20:03.805Z",
+  "updatedAt": "2026-12-29T00:20:27.733Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -215,15 +215,15 @@
     },
     "website-builder-bot": {
       "state": "needs-alex",
-      "text": "Archive preview ready; approve release",
+      "text": "Approve rev39 verdict archive",
       "project": "alikatreed",
       "with": [],
       "needs": {
-        "id": "n202612290020-2307",
+        "id": "n202612290020-41af",
         "kind": "question"
       },
-      "ts": "2026-12-29T00:20:03.805Z",
-      "since": "2026-12-29T00:20:03.805Z"
+      "ts": "2026-12-29T00:20:27.733Z",
+      "since": "2026-12-29T00:20:27.733Z"
     },
     "release-marketing-bot": {
       "state": "done",
