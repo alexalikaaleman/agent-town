@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:51:19.561Z",
+  "updatedAt": "2026-12-29T18:20:09.399Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1811,6 +1811,16 @@
       "ts": "2026-12-29T17:50:42.054Z",
       "handled": true,
       "handledAt": "2026-12-29T17:51:19.561Z"
+    },
+    {
+      "id": "n202612291820-f159",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "Go-ahead for Redondo floor audit?",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-29T18:20:09.399Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

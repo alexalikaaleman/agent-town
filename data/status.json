@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:20:05.261Z",
+  "updatedAt": "2026-12-29T18:20:09.399Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -346,13 +346,16 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "v79 video vs stills benchmark done; idle",
+      "state": "needs-alex",
+      "text": "Go-ahead for Redondo floor audit?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-29T10:24:43.429Z",
-      "since": "2026-12-29T10:24:43.429Z"
+      "needs": {
+        "id": "n202612291820-f159",
+        "kind": "question"
+      },
+      "ts": "2026-12-29T18:20:09.399Z",
+      "since": "2026-12-29T18:20:09.399Z"
     }
   }
 }
