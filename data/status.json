@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:44:39.895Z",
+  "updatedAt": "2026-12-29T12:45:27.165Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,16 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Old Tonys lacks 4 matched ground refs",
+      "state": "working",
+      "text": "Pass 7 Fresh obj02 switch business",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612291244-ad9d",
-        "kind": "question"
-      },
-      "ts": "2026-12-29T12:44:39.895Z",
-      "since": "2026-12-29T12:44:39.895Z"
+      "needs": null,
+      "ts": "2026-12-29T12:45:27.165Z",
+      "since": "2026-12-29T12:45:27.165Z"
     },
     "garage-sale-bot": {
       "state": "done",
