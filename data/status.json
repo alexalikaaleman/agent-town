@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:50:42.054Z",
+  "updatedAt": "2026-12-29T17:51:19.561Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "needs-alex",
-      "text": "Pick 3rd reviewer for floor pass",
+      "state": "working",
+      "text": "Assigned BusBot as 3rd reviewer",
       "project": "Redondo Pier",
       "with": [],
-      "needs": {
-        "id": "n202612291750-f0d8",
-        "kind": "question"
-      },
-      "ts": "2026-12-29T17:50:42.054Z",
-      "since": "2026-12-29T17:50:42.054Z"
+      "needs": null,
+      "ts": "2026-12-29T17:51:19.561Z",
+      "since": "2026-12-29T17:51:19.561Z"
     },
     "game-revision-logger": {
       "state": "done",
