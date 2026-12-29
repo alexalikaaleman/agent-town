@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:11:40.678Z",
+  "updatedAt": "2026-12-29T08:12:26.057Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pass 7 Wave 4 geometry fixes",
+      "state": "done",
+      "text": "Pier Plaza uploaded; next: Alex review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T08:09:53.853Z",
-      "since": "2026-12-29T08:09:53.853Z"
+      "ts": "2026-12-29T08:12:26.057Z",
+      "since": "2026-12-29T08:12:26.057Z"
     },
     "garage-sale-bot": {
       "state": "done",
