@@ -1227,3 +1227,4 @@
 {"ts":"2026-12-29T08:26:42.285Z","bot":"masterbot","state":"working","text":"Pass 7 upload check","project":"bus-ninja-3d"}
 {"ts":"2026-12-29T08:27:03.435Z","bot":"masterbot","state":"done","text":"P7 check done; next: matched uploads","project":"bus-ninja-3d"}
 {"ts":"2026-12-29T08:28:22.685Z","bot":"masterbot","state":"working","text":"Stopping CAB & checking Pass 7 diff","project":"bus-ninja-3d"}
+{"ts":"2026-12-29T08:28:50.520Z","bot":"masterbot","needId":"n202612290828-33d5","state":"needs-alex","text":"CAB stopped; roll back Pass 7?","project":"bus-ninja-3d","needs":"urgent"}

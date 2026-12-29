@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:28:22.685Z",
+  "updatedAt": "2026-12-29T08:28:50.520Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,16 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Stopping CAB & checking Pass 7 diff",
+      "state": "needs-alex",
+      "text": "CAB stopped; roll back Pass 7?",
       "project": "bus-ninja-3d",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-29T08:28:22.685Z",
-      "since": "2026-12-29T08:28:22.685Z"
+      "needs": {
+        "id": "n202612290828-33d5",
+        "kind": "urgent"
+      },
+      "ts": "2026-12-29T08:28:50.520Z",
+      "since": "2026-12-29T08:28:50.520Z"
     },
     "game-revision-logger": {
       "state": "done",
