@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:54:35.135Z",
+  "updatedAt": "2026-12-29T15:59:12.175Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pass7 obj02 Redondo Landing build",
+      "state": "done",
+      "text": "Obj02 cam check; next: MB cam fix ok",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T15:54:35.135Z",
-      "since": "2026-12-29T15:54:35.135Z"
+      "ts": "2026-12-29T15:59:12.175Z",
+      "since": "2026-12-29T15:59:12.175Z"
     },
     "garage-sale-bot": {
       "state": "done",
