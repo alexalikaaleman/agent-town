@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:21:53.990Z",
+  "updatedAt": "2026-12-29T18:21:58.962Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -346,16 +346,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "Go-ahead for Redondo floor audit?",
+      "state": "working",
+      "text": "Auditing Redondo floor & terrain pass",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202612291820-f159",
-        "kind": "question"
-      },
-      "ts": "2026-12-29T18:20:09.399Z",
-      "since": "2026-12-29T18:20:09.399Z"
+      "needs": null,
+      "ts": "2026-12-29T18:21:58.962Z",
+      "since": "2026-12-29T18:21:58.962Z"
     }
   }
 }
