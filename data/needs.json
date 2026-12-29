@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:45:27.165Z",
+  "updatedAt": "2026-12-29T15:30:59.995Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1791,6 +1791,16 @@
       "ts": "2026-12-29T12:44:39.895Z",
       "handled": true,
       "handledAt": "2026-12-29T12:45:27.165Z"
+    },
+    {
+      "id": "n202612291530-d8b4",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Obj02 cameras wait approval",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-29T15:30:59.995Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

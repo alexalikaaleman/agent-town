@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:16:44.777Z",
+  "updatedAt": "2026-12-29T15:30:59.995Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Pass7 obj02 fix round per MasterBot",
+      "state": "needs-alex",
+      "text": "Obj02 cameras wait approval",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-29T15:10:58.508Z",
-      "since": "2026-12-29T15:10:58.508Z"
+      "needs": {
+        "id": "n202612291530-d8b4",
+        "kind": "question"
+      },
+      "ts": "2026-12-29T15:30:59.995Z",
+      "since": "2026-12-29T15:30:59.995Z"
     },
     "garage-sale-bot": {
       "state": "done",
