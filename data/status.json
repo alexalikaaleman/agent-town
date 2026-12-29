@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:21:42.521Z",
+  "updatedAt": "2026-12-29T00:21:45.386Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -214,13 +214,13 @@
       "since": "2026-12-27T20:20:03.987Z"
     },
     "website-builder-bot": {
-      "state": "needs-alex",
-      "text": "Approve rev39 verdict archive",
+      "state": "working",
+      "text": "Publishing rev39",
       "project": "alikatreed",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T00:20:27.733Z",
-      "since": "2026-12-29T00:20:27.733Z"
+      "ts": "2026-12-29T00:21:45.386Z",
+      "since": "2026-12-29T00:21:45.386Z"
     },
     "release-marketing-bot": {
       "state": "done",
