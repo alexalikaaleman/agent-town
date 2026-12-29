@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T03:22:44.371Z",
+  "updatedAt": "2026-12-29T03:23:59.739Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "3 new sets live; Czuleger next",
+      "state": "done",
+      "text": "Pass ended; next: await Alex go",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T02:54:23.257Z",
-      "since": "2026-12-28T23:56:24.535Z"
+      "ts": "2026-12-29T03:23:59.739Z",
+      "since": "2026-12-29T03:23:59.739Z"
     },
     "garage-sale-bot": {
       "state": "done",
