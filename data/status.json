@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:03:33.613Z",
+  "updatedAt": "2026-12-29T07:03:37.853Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "Told CAB: parallel uploads; next: 9:14",
+      "state": "working",
+      "text": "Overseeing CAB Pass 7 uploads",
       "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T07:02:40.946Z",
-      "since": "2026-12-29T07:02:40.946Z"
+      "ts": "2026-12-29T07:03:37.853Z",
+      "since": "2026-12-29T07:03:37.853Z"
     },
     "game-revision-logger": {
       "state": "done",
