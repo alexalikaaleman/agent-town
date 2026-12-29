@@ -1170,3 +1170,4 @@
 {"ts":"2026-12-29T03:29:06.423Z","bot":"busbot","needId":"n202612290329-a83d","state":"needs-alex","text":"Need go in BusBot chat for v79","project":"Bus Ninja 3D","needs":"question"}
 {"ts":"2026-12-29T03:29:49.713Z","bot":"busbot","state":"working","text":"Building v79 Pass 6 + sky fix","project":"Bus Ninja 3D","handled":"n202612290329-a83d"}
 {"ts":"2026-12-29T03:48:25.670Z","bot":"masterbot","state":"working","text":"CAB progress check","project":"Bus Ninja 3D"}
+{"ts":"2026-12-29T03:52:05.823Z","bot":"masterbot","state":"done","text":"CAB check done; next: nudge CAB","project":"Bus Ninja 3D"}
