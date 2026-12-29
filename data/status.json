@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:42:49.513Z",
+  "updatedAt": "2026-12-29T07:44:02.282Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Uploading 9:40 PM review sets",
+      "state": "done",
+      "text": "Review upload done; next: Alex review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T07:42:01.560Z",
-      "since": "2026-12-29T07:42:01.560Z"
+      "ts": "2026-12-29T07:44:02.282Z",
+      "since": "2026-12-29T07:44:02.282Z"
     },
     "garage-sale-bot": {
       "state": "done",
