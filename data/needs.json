@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:32:14.438Z",
+  "updatedAt": "2026-12-29T21:14:41.348Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -731,16 +731,6 @@
       "ts": "2026-11-28T20:25:33.634Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611292046-da0f",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Item 1 photos: cap room or photos?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-29T20:46:21.795Z",
-      "handled": true,
-      "handledAt": "2026-11-29T20:48:13.196Z"
     },
     {
       "id": "n202611292259-59cc",
@@ -1829,6 +1819,16 @@
       "text": "Weekly picks await Alex review",
       "project": "weekly-scout",
       "ts": "2026-12-29T18:32:14.438Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202612292114-8668",
+      "bot": "masterbot",
+      "kind": "question",
+      "text": "Pier rebuild: after terrain or textures?",
+      "project": "Redondo Pier",
+      "ts": "2026-12-29T21:14:41.348Z",
       "handled": false,
       "handledAt": null
     }
