@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T05:28:11.689Z",
+  "updatedAt": "2026-12-29T05:40:23.911Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -346,13 +346,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "working",
-      "text": "Deep testing v79 sky jitter",
+      "state": "done",
+      "text": "v79 sky fix done; idle, nothing queued",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T05:05:57.741Z",
-      "since": "2026-12-29T05:05:57.741Z"
+      "ts": "2026-12-29T05:40:23.911Z",
+      "since": "2026-12-29T05:40:23.911Z"
     }
   }
 }
