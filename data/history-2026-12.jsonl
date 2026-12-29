@@ -1167,3 +1167,4 @@
 {"ts":"2026-12-29T03:22:44.371Z","bot":"masterbot","state":"working","text":"CAB progress check"}
 {"ts":"2026-12-29T03:23:59.739Z","bot":"concept-art-bot","state":"done","text":"Pass ended; next: await Alex go","project":"Bus Ninja 3D"}
 {"ts":"2026-12-29T03:24:46.864Z","bot":"masterbot","state":"done","text":"CAB check done; idle, nothing queued"}
+{"ts":"2026-12-29T03:29:06.423Z","bot":"busbot","needId":"n202612290329-a83d","state":"needs-alex","text":"Need go in BusBot chat for v79","project":"Bus Ninja 3D","needs":"question"}
