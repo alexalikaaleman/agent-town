@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:28:50.520Z",
+  "updatedAt": "2026-12-29T08:30:25.878Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1809,8 +1809,8 @@
       "text": "CAB stopped; roll back Pass 7?",
       "project": "bus-ninja-3d",
       "ts": "2026-12-29T08:28:50.520Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-29T08:30:25.878Z"
     }
   ]
 }
