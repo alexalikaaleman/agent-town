@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:23:03.446Z",
+  "updatedAt": "2026-12-29T07:24:57.869Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "Pass 7 watch live; next: 9:17 check",
-      "project": "bus-ninja-3d",
+      "state": "working",
+      "text": "Checking Pass 7 uploads",
+      "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T07:04:14.329Z",
-      "since": "2026-12-29T07:04:14.329Z"
+      "ts": "2026-12-29T07:24:57.869Z",
+      "since": "2026-12-29T07:24:57.869Z"
     },
     "game-revision-logger": {
       "state": "done",
