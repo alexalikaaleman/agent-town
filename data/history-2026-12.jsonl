@@ -1327,3 +1327,4 @@
 {"ts":"2026-12-29T20:24:40.121Z","bot":"chief-of-staff","state":"done","text":"Daily check done; next: Wed check"}
 {"ts":"2026-12-29T20:24:55.854Z","bot":"chief-of-staff","state":"done","text":"Usage note sent; next: daily check"}
 {"ts":"2026-12-29T20:25:06.941Z","bot":"masterbot","state":"done","text":"CAB check done; idle, nothing queued","project":"Redondo"}
+{"ts":"2026-12-29T21:12:51.396Z","bot":"masterbot","state":"working","text":"Pier deck rebuild handoff","project":"Redondo Pier"}
