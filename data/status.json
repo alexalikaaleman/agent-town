@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:04:12.130Z",
+  "updatedAt": "2026-12-29T19:05:02.400Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Ph2 Chunk 1: ray-grid & 12 renders",
+      "state": "done",
+      "text": "Floor C1 done; next: MB/BusBot audit",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T19:04:12.130Z",
-      "since": "2026-12-29T18:35:06.672Z"
+      "ts": "2026-12-29T19:05:02.400Z",
+      "since": "2026-12-29T19:05:02.400Z"
     },
     "garage-sale-bot": {
       "state": "done",
