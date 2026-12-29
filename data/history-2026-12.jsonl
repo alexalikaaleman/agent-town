@@ -1229,3 +1229,4 @@
 {"ts":"2026-12-29T08:28:22.685Z","bot":"masterbot","state":"working","text":"Stopping CAB & checking Pass 7 diff","project":"bus-ninja-3d"}
 {"ts":"2026-12-29T08:28:50.520Z","bot":"masterbot","needId":"n202612290828-33d5","state":"needs-alex","text":"CAB stopped; roll back Pass 7?","project":"bus-ninja-3d","needs":"urgent"}
 {"ts":"2026-12-29T08:30:25.878Z","bot":"masterbot","state":"working","text":"Rolling back Pass 7 to Pass 6","project":"bus-ninja-3d","handled":"n202612290828-33d5"}
+{"ts":"2026-12-29T08:31:23.556Z","bot":"masterbot","state":"done","text":"Pass 7 rolled back; idle, nothing queued","project":"bus-ninja-3d"}
