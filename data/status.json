@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:25:02.393Z",
+  "updatedAt": "2026-12-29T08:25:05.337Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Pier Plaza uploaded; next: Alex review",
+      "state": "working",
+      "text": "Checking failed Pier Plaza set",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T08:12:26.057Z",
-      "since": "2026-12-29T08:12:26.057Z"
+      "ts": "2026-12-29T08:25:05.337Z",
+      "since": "2026-12-29T08:25:05.337Z"
     },
     "garage-sale-bot": {
       "state": "done",
