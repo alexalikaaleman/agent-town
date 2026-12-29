@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:20:27.733Z",
+  "updatedAt": "2026-12-29T00:21:42.521Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -218,10 +218,7 @@
       "text": "Approve rev39 verdict archive",
       "project": "alikatreed",
       "with": [],
-      "needs": {
-        "id": "n202612290020-41af",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2026-12-29T00:20:27.733Z",
       "since": "2026-12-29T00:20:27.733Z"
     },
