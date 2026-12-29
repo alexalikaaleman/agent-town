@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:41:16.623Z",
+  "updatedAt": "2026-12-29T17:50:42.054Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,16 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Zone-wide floor/terrain pass",
+      "state": "needs-alex",
+      "text": "Pick 3rd reviewer for floor pass",
       "project": "Redondo Pier",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-29T17:40:34.790Z",
-      "since": "2026-12-29T17:40:34.790Z"
+      "needs": {
+        "id": "n202612291750-f0d8",
+        "kind": "question"
+      },
+      "ts": "2026-12-29T17:50:42.054Z",
+      "since": "2026-12-29T17:50:42.054Z"
     },
     "game-revision-logger": {
       "state": "done",

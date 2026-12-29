@@ -1295,3 +1295,4 @@
 {"ts":"2026-12-29T17:13:03.908Z","bot":"masterbot","state":"done","text":"Landing v2 live; next: Alex review","project":"Redondo Pier"}
 {"ts":"2026-12-29T17:40:34.790Z","bot":"masterbot","state":"working","text":"Zone-wide floor/terrain pass","project":"Redondo Pier"}
 {"ts":"2026-12-29T17:41:16.623Z","bot":"concept-art-bot","state":"working","text":"Redondo floor/terrain Phase 1 audit","project":"Bus Ninja 3D"}
+{"ts":"2026-12-29T17:50:42.054Z","bot":"masterbot","needId":"n202612291750-f0d8","state":"needs-alex","text":"Pick 3rd reviewer for floor pass","project":"Redondo Pier","needs":"question"}
