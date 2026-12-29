@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:44:26.674Z",
+  "updatedAt": "2026-12-29T06:45:28.470Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,13 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "P7 list+W1 done; next: W2 S1/9-11",
+      "state": "working",
+      "text": "Pass 7 Wave 2 fixes (S1-2, S9-11)",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T06:44:26.674Z",
-      "since": "2026-12-29T06:44:26.674Z"
+      "ts": "2026-12-29T06:45:28.470Z",
+      "since": "2026-12-29T06:45:28.470Z"
     },
     "garage-sale-bot": {
       "state": "done",
