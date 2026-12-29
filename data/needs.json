@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:30:59.995Z",
+  "updatedAt": "2026-12-29T15:32:35.146Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1799,8 +1799,8 @@
       "text": "Obj02 cameras wait approval",
       "project": "Bus Ninja 3D",
       "ts": "2026-12-29T15:30:59.995Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-29T15:32:35.146Z"
     }
   ]
 }
