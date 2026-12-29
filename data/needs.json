@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:14:41.348Z",
+  "updatedAt": "2026-12-29T21:14:58.967Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1829,8 +1829,8 @@
       "text": "Pier rebuild: after terrain or textures?",
       "project": "Redondo Pier",
       "ts": "2026-12-29T21:14:41.348Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2026-12-29T21:14:58.967Z"
     }
   ]
 }

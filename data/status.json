@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:14:41.348Z",
+  "updatedAt": "2026-12-29T21:14:58.967Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "needs-alex",
-      "text": "Pier rebuild: after terrain or textures?",
+      "state": "working",
+      "text": "Pier rebuild: terrain before textures",
       "project": "Redondo Pier",
       "with": [],
-      "needs": {
-        "id": "n202612292114-8668",
-        "kind": "question"
-      },
-      "ts": "2026-12-29T21:14:41.348Z",
-      "since": "2026-12-29T21:14:41.348Z"
+      "needs": null,
+      "ts": "2026-12-29T21:14:58.967Z",
+      "since": "2026-12-29T21:14:58.967Z"
     },
     "game-revision-logger": {
       "state": "done",
