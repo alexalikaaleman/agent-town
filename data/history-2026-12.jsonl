@@ -1201,3 +1201,4 @@
 {"ts":"2026-12-29T07:25:42.413Z","bot":"masterbot","state":"done","text":"Upload check done; next: recheck"}
 {"ts":"2026-12-29T07:27:29.594Z","bot":"concept-art-bot","state":"done","text":"P7 review uploaded; next: new renders","project":"Bus Ninja 3D"}
 {"ts":"2026-12-29T07:28:07.649Z","bot":"concept-art-bot","state":"working","text":"Wave 2 fixes partial; sheet saved","project":"Bus Ninja 3D"}
+{"ts":"2026-12-29T07:40:57.880Z","bot":"concept-art-bot","state":"done","text":"Wave 2 wrap-up done; next: upload","project":"Bus Ninja 3D"}
