@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:30:25.878Z",
+  "updatedAt": "2026-12-29T12:44:39.895Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -731,36 +731,6 @@
       "ts": "2026-11-28T20:25:33.634Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611291030-9065",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK GitWriter rewire?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-29T10:30:39.816Z",
-      "handled": true,
-      "handledAt": "2026-11-29T10:31:26.969Z"
-    },
-    {
-      "id": "n202611291036-d124",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "GitWriter cap: raise or wait?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-29T10:36:33.143Z",
-      "handled": true,
-      "handledAt": "2026-11-29T10:38:49.968Z"
-    },
-    {
-      "id": "n202611291147-4807",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "GitWriter cap-fit rule yes?",
-      "project": null,
-      "ts": "2026-11-29T11:47:32.738Z",
-      "handled": true,
-      "handledAt": "2026-11-29T11:49:24.130Z"
     },
     {
       "id": "n202611292046-da0f",
@@ -1811,6 +1781,16 @@
       "ts": "2026-12-29T08:28:50.520Z",
       "handled": true,
       "handledAt": "2026-12-29T08:30:25.878Z"
+    },
+    {
+      "id": "n202612291244-ad9d",
+      "bot": "concept-art-bot",
+      "kind": "question",
+      "text": "Old Tonys lacks 4 matched ground refs",
+      "project": "Bus Ninja 3D",
+      "ts": "2026-12-29T12:44:39.895Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

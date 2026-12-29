@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:37:46.713Z",
+  "updatedAt": "2026-12-29T12:44:39.895Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -70,13 +70,16 @@
       "since": "2026-12-19T05:54:27.725Z"
     },
     "concept-art-bot": {
-      "state": "working",
-      "text": "Old Tony cams; next: before renders",
+      "state": "needs-alex",
+      "text": "Old Tonys lacks 4 matched ground refs",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-29T12:37:46.713Z",
-      "since": "2026-12-29T09:52:36.111Z"
+      "needs": {
+        "id": "n202612291244-ad9d",
+        "kind": "question"
+      },
+      "ts": "2026-12-29T12:44:39.895Z",
+      "since": "2026-12-29T12:44:39.895Z"
     },
     "garage-sale-bot": {
       "state": "done",
