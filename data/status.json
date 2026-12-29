@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:03:49.346Z",
+  "updatedAt": "2026-12-29T11:08:23.534Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -89,11 +89,11 @@
     },
     "playtest-qa-bot": {
       "state": "working",
-      "text": "Audit Redondo Pass 6 flythrough",
-      "project": "Bus Ninja 3D",
+      "text": "Nightly changelog check",
+      "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T05:24:17.942Z",
+      "ts": "2026-12-29T11:08:23.534Z",
       "since": "2026-12-29T05:24:17.942Z"
     },
     "robo-maintenance-bot": {
