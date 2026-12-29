@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:51:53.800Z",
+  "updatedAt": "2026-12-29T07:01:19.827Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,12 +17,12 @@
     },
     "masterbot": {
       "state": "done",
-      "text": "Pass 6 audit held; next: fresh start",
-      "project": "Bus Ninja 3D",
+      "text": "CAB upload rule set; next: 9:14 check",
+      "project": "bus-ninja-3d",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T05:28:11.689Z",
-      "since": "2026-12-29T05:28:11.689Z"
+      "ts": "2026-12-29T07:01:19.827Z",
+      "since": "2026-12-29T07:01:19.827Z"
     },
     "game-revision-logger": {
       "state": "done",
