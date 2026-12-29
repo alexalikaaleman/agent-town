@@ -1226,3 +1226,4 @@
 {"ts":"2026-12-29T08:25:46.032Z","bot":"masterbot","state":"done","text":"Found P7 cam bug; next: 15m watch","project":"bus-ninja-3d"}
 {"ts":"2026-12-29T08:26:42.285Z","bot":"masterbot","state":"working","text":"Pass 7 upload check","project":"bus-ninja-3d"}
 {"ts":"2026-12-29T08:27:03.435Z","bot":"masterbot","state":"done","text":"P7 check done; next: matched uploads","project":"bus-ninja-3d"}
+{"ts":"2026-12-29T08:28:22.685Z","bot":"masterbot","state":"working","text":"Stopping CAB & checking Pass 7 diff","project":"bus-ninja-3d"}
