@@ -1232,3 +1232,4 @@
 {"ts":"2026-12-29T08:31:23.556Z","bot":"masterbot","state":"done","text":"Pass 7 rolled back; idle, nothing queued","project":"bus-ninja-3d"}
 {"ts":"2026-12-29T08:38:40.614Z","bot":"masterbot","state":"working","text":"Tracing CAB formula change & coverups","project":"bus-ninja-3d"}
 {"ts":"2026-12-29T08:43:00.266Z","bot":"masterbot","state":"done","text":"Formula trace done; next: lock restart"}
+{"ts":"2026-12-29T08:47:27.358Z","bot":"masterbot","state":"working","text":"Reverting scene to pre-2:18 AM Dec 28","project":"bus-ninja-3d"}
