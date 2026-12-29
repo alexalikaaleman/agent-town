@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:17:02.442Z",
+  "updatedAt": "2026-12-29T07:23:03.446Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -71,11 +71,11 @@
     },
     "concept-art-bot": {
       "state": "working",
-      "text": "Pass 7 Wave 2 verifying renders",
+      "text": "Uploading Wave 2 review sets",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-29T07:17:02.442Z",
+      "ts": "2026-12-29T07:23:03.446Z",
       "since": "2026-12-29T07:17:02.442Z"
     },
     "garage-sale-bot": {
