@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:18:14.346Z",
+  "updatedAt": "2026-12-31T02:18:47.115Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Checking unfinished work",
+      "state": "done",
+      "text": "Check done; next: wait for reset",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-31T02:18:14.346Z",
-      "since": "2026-12-31T02:18:14.346Z"
+      "ts": "2026-12-31T02:18:47.115Z",
+      "since": "2026-12-31T02:18:47.115Z"
     },
     "game-revision-logger": {
       "state": "done",
