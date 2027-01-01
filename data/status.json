@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:15:52.914Z",
+  "updatedAt": "2027-01-01T20:28:43.945Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -110,12 +110,12 @@
     },
     "chief-of-staff": {
       "state": "done",
-      "text": "Daily check done; next: Fri check",
+      "text": "Daily check done; next: Sat check",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2026-12-31T20:32:49.454Z",
-      "since": "2026-12-31T20:32:49.454Z"
+      "ts": "2027-01-01T20:28:43.945Z",
+      "since": "2027-01-01T20:28:43.945Z"
     },
     "brainstorm-bot": {
       "state": "done",
