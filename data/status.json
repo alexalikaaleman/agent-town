@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:15:26.987Z",
+  "updatedAt": "2027-01-01T19:15:52.914Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -184,13 +184,13 @@
       "since": "2026-11-11T23:23:55.789Z"
     },
     "game-additions-bot": {
-      "state": "working",
-      "text": "Weekly additions check",
+      "state": "done",
+      "text": "Check done; idle, nothing queued",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2027-01-01T19:15:26.987Z",
-      "since": "2027-01-01T19:15:26.987Z"
+      "ts": "2027-01-01T19:15:52.914Z",
+      "since": "2027-01-01T19:15:52.914Z"
     },
     "context-bot": {
       "state": "done",
