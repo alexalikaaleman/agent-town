@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:42:32.333Z",
+  "updatedAt": "2027-01-02T17:44:05.633Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -52,13 +52,13 @@
       "since": "2027-01-02T02:13:34.618Z"
     },
     "robotemplate": {
-      "state": "blocked",
-      "text": "Redondo Bot waits on MasterBot",
+      "state": "working",
+      "text": "Designing MasterBot replacement",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T17:40:32.866Z",
-      "since": "2027-01-02T17:40:32.866Z"
+      "ts": "2027-01-02T17:44:05.633Z",
+      "since": "2027-01-02T17:44:05.633Z"
     },
     "game-design-document-bot": {
       "state": "needs-alex",
