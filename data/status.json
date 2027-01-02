@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:46:30.190Z",
+  "updatedAt": "2027-01-02T10:49:22.707Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,13 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "done",
-      "text": "Sweep done; next: batch reviews",
+      "state": "working",
+      "text": "Rechecking sweep photo refs",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T10:46:30.190Z",
-      "since": "2027-01-02T10:46:30.190Z"
+      "ts": "2027-01-02T10:49:22.707Z",
+      "since": "2027-01-02T10:49:22.707Z"
     }
   }
 }
