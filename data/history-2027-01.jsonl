@@ -37,3 +37,4 @@
 {"ts":"2027-01-02T08:20:55.339Z","bot":"masterbot","state":"done","text":"CAB rules done; next: Redondo prep"}
 {"ts":"2027-01-02T08:22:01.472Z","bot":"masterbot","state":"working","text":"Storage consensus list","project":"Storage"}
 {"ts":"2027-01-02T08:27:16.334Z","bot":"masterbot","state":"done","text":"Storage consensus done; next: Alex revi…","project":"Storage"}
+{"ts":"2027-01-02T08:27:39.526Z","bot":"masterbot","needId":"n202701020827-7bd1","state":"needs-alex","text":"Approve storage cleanup list?","needs":"question"}

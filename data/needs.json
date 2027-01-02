@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:19:40.798Z",
+  "updatedAt": "2027-01-02T08:27:39.526Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1819,6 +1819,16 @@
       "text": "Approve shared honesty rules?",
       "project": null,
       "ts": "2027-01-02T08:10:30.619Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202701020827-7bd1",
+      "bot": "masterbot",
+      "kind": "question",
+      "text": "Approve storage cleanup list?",
+      "project": null,
+      "ts": "2027-01-02T08:27:39.526Z",
       "handled": false,
       "handledAt": null
     }
