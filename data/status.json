@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:55:43.515Z",
+  "updatedAt": "2027-01-02T02:12:06.529Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -43,13 +43,16 @@
       "since": "2026-12-20T11:32:41.499Z"
     },
     "cutscene-bot": {
-      "state": "done",
-      "text": "BN3D B01 video done; idle, no queue",
+      "state": "needs-alex",
+      "text": "Which BN3D scenes need variations?",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": null,
-      "ts": "2026-12-24T07:13:14.421Z",
-      "since": "2026-12-24T07:13:14.421Z"
+      "needs": {
+        "id": "n202701020212-848c",
+        "kind": "question"
+      },
+      "ts": "2027-01-02T02:12:06.529Z",
+      "since": "2027-01-02T02:12:06.529Z"
     },
     "robotemplate": {
       "state": "done",

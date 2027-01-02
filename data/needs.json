@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T23:37:05.591Z",
+  "updatedAt": "2027-01-02T02:12:06.529Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -743,26 +743,6 @@
       "handledAt": null
     },
     {
-      "id": "n202611300130-06b2",
-      "bot": "website-builder-bot",
-      "kind": "question",
-      "text": "Bus Ninja Progress: need yes",
-      "project": "alikatreed",
-      "ts": "2026-11-30T01:30:52.460Z",
-      "handled": true,
-      "handledAt": "2026-11-30T01:32:40.842Z"
-    },
-    {
-      "id": "n202611300132-c679",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Midwalk: Street View OK this once?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-30T01:32:17.079Z",
-      "handled": true,
-      "handledAt": "2026-11-30T02:30:05.909Z"
-    },
-    {
       "id": "n202611300141-29cf",
       "bot": "concept-art-bot",
       "kind": "question",
@@ -771,66 +751,6 @@
       "ts": "2026-11-30T01:41:34.927Z",
       "handled": false,
       "handledAt": null
-    },
-    {
-      "id": "n202611300218-16d2",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK to wire BN3D photo method?",
-      "project": null,
-      "ts": "2026-11-30T02:18:52.353Z",
-      "handled": true,
-      "handledAt": "2026-11-30T02:28:52.819Z"
-    },
-    {
-      "id": "n202611300222-c343",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "Photo method: fix rounds rule?",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-30T02:22:03.526Z",
-      "handled": true,
-      "handledAt": "2026-11-30T02:29:57.376Z"
-    },
-    {
-      "id": "n202611300237-6bd6",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK to wire photo section E?",
-      "project": null,
-      "ts": "2026-11-30T02:37:28.573Z",
-      "handled": true,
-      "handledAt": "2026-11-30T02:40:08.407Z"
-    },
-    {
-      "id": "n202611300240-486e",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "OK to wire photo section E?",
-      "project": null,
-      "ts": "2026-11-30T02:40:47.338Z",
-      "handled": true,
-      "handledAt": "2026-11-30T02:41:24.855Z"
-    },
-    {
-      "id": "n202611300436-476d",
-      "bot": "concept-art-bot",
-      "kind": "question",
-      "text": "R10E photo spot question",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-11-30T04:36:13.590Z",
-      "handled": true,
-      "handledAt": "2026-11-30T05:25:29.911Z"
-    },
-    {
-      "id": "n202612030151-7040",
-      "bot": "masterbot",
-      "kind": "question",
-      "text": "Zone rules plan: talk it through",
-      "project": "Bus Ninja 3D",
-      "ts": "2026-12-03T01:51:27.225Z",
-      "handled": true,
-      "handledAt": "2026-12-03T01:54:18.236Z"
     },
     {
       "id": "n202612030200-e9d2",
@@ -1841,6 +1761,16 @@
       "ts": "2026-12-29T22:13:04.203Z",
       "handled": true,
       "handledAt": "2026-12-29T23:37:05.591Z"
+    },
+    {
+      "id": "n202701020212-848c",
+      "bot": "cutscene-bot",
+      "kind": "question",
+      "text": "Which BN3D scenes need variations?",
+      "project": "Bus Ninja 3D",
+      "ts": "2027-01-02T02:12:06.529Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
