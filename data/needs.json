@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:50:37.930Z",
+  "updatedAt": "2027-01-02T17:53:36.257Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1909,8 +1909,8 @@
       "text": "Redondo Bot feature 1",
       "project": null,
       "ts": "2027-01-02T17:50:37.930Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T17:53:36.257Z"
     }
   ]
 }
