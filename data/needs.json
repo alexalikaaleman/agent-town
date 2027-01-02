@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T16:38:59.801Z",
+  "updatedAt": "2027-01-02T17:10:03.997Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1889,8 +1889,8 @@
       "text": "Redondo floors need a decision",
       "project": "Bus Ninja 3D",
       "ts": "2027-01-02T16:38:59.801Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T17:10:03.997Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T16:38:59.801Z",
+  "updatedAt": "2027-01-02T17:10:03.997Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,16 +73,13 @@
       "since": "2027-01-02T08:06:22.792Z"
     },
     "concept-art-bot": {
-      "state": "needs-alex",
-      "text": "Redondo floors need a decision",
+      "state": "done",
+      "text": "Redondo floors on hold",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202701021638-d989",
-        "kind": "question"
-      },
-      "ts": "2027-01-02T16:38:59.801Z",
-      "since": "2027-01-02T16:38:59.801Z"
+      "needs": null,
+      "ts": "2027-01-02T17:10:03.997Z",
+      "since": "2027-01-02T17:10:03.997Z"
     },
     "garage-sale-bot": {
       "state": "done",
