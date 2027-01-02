@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:06:01.051Z",
+  "updatedAt": "2027-01-02T08:06:04.929Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,16 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Activating 10 paused routines",
+      "state": "needs-alex",
+      "text": "Chunk 3 verdict needed",
       "project": "Redondo Pier",
       "with": [],
-      "needs": null,
-      "ts": "2027-01-02T08:05:11.600Z",
-      "since": "2027-01-02T08:05:11.600Z"
+      "needs": {
+        "id": "n202701020806-d622",
+        "kind": "question"
+      },
+      "ts": "2027-01-02T08:06:04.929Z",
+      "since": "2027-01-02T08:06:04.929Z"
     },
     "game-revision-logger": {
       "state": "done",
