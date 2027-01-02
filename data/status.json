@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:50:01.774Z",
+  "updatedAt": "2027-01-02T11:50:23.437Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Plaza r2 review",
+      "state": "done",
+      "text": "Plaza r2 done; next: F4 review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T11:50:01.774Z",
-      "since": "2027-01-02T11:50:01.774Z"
+      "ts": "2027-01-02T11:50:23.437Z",
+      "since": "2027-01-02T11:50:23.437Z"
     },
     "game-revision-logger": {
       "state": "done",
