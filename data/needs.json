@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:05:05.496Z",
+  "updatedAt": "2027-01-02T08:05:08.416Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1759,8 +1759,8 @@
       "text": "Post-reset list review with Alex",
       "project": "Bus Ninja 3D",
       "ts": "2027-01-02T06:22:17.096Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T08:05:08.416Z"
     },
     {
       "id": "n202701020622-bed7",
