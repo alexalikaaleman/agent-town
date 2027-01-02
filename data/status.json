@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:57:12.591Z",
+  "updatedAt": "2027-01-02T17:57:35.482Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -73,13 +73,13 @@
       "since": "2027-01-02T08:06:22.792Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "FD-08–12 measures done; next: review",
+      "state": "working",
+      "text": "Measuring replacements FD-06, FD-33",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T17:42:32.333Z",
-      "since": "2027-01-02T17:42:32.333Z"
+      "ts": "2027-01-02T17:57:35.482Z",
+      "since": "2027-01-02T17:57:35.482Z"
     },
     "garage-sale-bot": {
       "state": "done",
