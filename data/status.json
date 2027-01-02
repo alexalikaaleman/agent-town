@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:44:05.633Z",
+  "updatedAt": "2027-01-02T17:45:39.327Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -52,13 +52,16 @@
       "since": "2027-01-02T02:13:34.618Z"
     },
     "robotemplate": {
-      "state": "working",
-      "text": "Designing MasterBot replacement",
+      "state": "needs-alex",
+      "text": "MasterBot replacement feature 1",
       "project": null,
       "with": [],
-      "needs": null,
-      "ts": "2027-01-02T17:44:05.633Z",
-      "since": "2027-01-02T17:44:05.633Z"
+      "needs": {
+        "id": "n202701021745-6813",
+        "kind": "question"
+      },
+      "ts": "2027-01-02T17:45:39.327Z",
+      "since": "2027-01-02T17:45:39.327Z"
     },
     "game-design-document-bot": {
       "state": "needs-alex",
