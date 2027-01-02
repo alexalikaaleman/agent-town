@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:54:01.876Z",
+  "updatedAt": "2027-01-02T09:00:35.912Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1789,8 +1789,8 @@
       "text": "Chunk 3 verdict needed",
       "project": "Redondo Pier",
       "ts": "2027-01-02T08:06:04.929Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T09:00:35.912Z"
     },
     {
       "id": "n202701020806-1a3e",
