@@ -30,3 +30,4 @@
 {"ts":"2027-01-02T08:06:29.776Z","bot":"playtest-qa-bot","state":"done","text":"Storage poll done; idle, nothing queued"}
 {"ts":"2027-01-02T08:06:56.059Z","bot":"masterbot","needId":"n202701020806-25e4","state":"needs-alex","text":"OK to condense CAB core?","project":"Redondo Pier","needs":"question"}
 {"ts":"2027-01-02T08:10:30.619Z","bot":"masterbot","needId":"n202701020810-516c","state":"needs-alex","text":"Approve shared honesty rules?","needs":"question"}
+{"ts":"2027-01-02T08:19:40.798Z","bot":"masterbot","handled":"n202701020806-25e4"}
