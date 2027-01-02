@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:23:52.207Z",
+  "updatedAt": "2027-01-02T17:31:56.885Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -52,13 +52,13 @@
       "since": "2027-01-02T02:13:34.618Z"
     },
     "robotemplate": {
-      "state": "done",
-      "text": "Poll done; idle, nothing queued",
+      "state": "working",
+      "text": "Reviewing MasterBot and Concept Art",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T08:06:19.362Z",
-      "since": "2027-01-02T08:06:19.362Z"
+      "ts": "2027-01-02T17:31:56.885Z",
+      "since": "2027-01-02T17:31:56.885Z"
     },
     "game-design-document-bot": {
       "state": "needs-alex",
