@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:00:16.313Z",
+  "updatedAt": "2027-01-02T14:32:34.916Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "done",
-      "text": "Path r3 done; next: plaza r4",
+      "state": "working",
+      "text": "Plaza r4 failed; r5 stair fix",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T13:45:55.709Z",
-      "since": "2027-01-02T13:45:55.709Z"
+      "ts": "2027-01-02T14:32:34.916Z",
+      "since": "2027-01-02T14:32:34.916Z"
     },
     "game-revision-logger": {
       "state": "done",
