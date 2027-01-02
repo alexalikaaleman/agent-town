@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:53:36.257Z",
+  "updatedAt": "2027-01-02T17:53:39.019Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1899,8 +1899,8 @@
       "text": "MasterBot replacement feature 1",
       "project": null,
       "ts": "2027-01-02T17:45:39.327Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T17:53:39.019Z"
     },
     {
       "id": "n202701021750-f140",
