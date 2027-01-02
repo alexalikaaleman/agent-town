@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:45:39.327Z",
+  "updatedAt": "2027-01-02T17:50:37.930Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1899,6 +1899,16 @@
       "text": "MasterBot replacement feature 1",
       "project": null,
       "ts": "2027-01-02T17:45:39.327Z",
+      "handled": false,
+      "handledAt": null
+    },
+    {
+      "id": "n202701021750-f140",
+      "bot": "robotemplate",
+      "kind": "question",
+      "text": "Redondo Bot feature 1",
+      "project": null,
+      "ts": "2027-01-02T17:50:37.930Z",
       "handled": false,
       "handledAt": null
     }
