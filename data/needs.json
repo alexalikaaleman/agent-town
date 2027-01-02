@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:35:21.739Z",
+  "updatedAt": "2027-01-02T09:43:52.968Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1859,8 +1859,8 @@
       "text": "Overnight stall rules",
       "project": "Redondo floor pass",
       "ts": "2027-01-02T09:35:21.739Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T09:43:52.968Z"
     }
   ]
 }
