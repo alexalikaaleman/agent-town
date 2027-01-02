@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:06:56.059Z",
+  "updatedAt": "2027-01-02T08:10:30.619Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -17,15 +17,15 @@
     },
     "masterbot": {
       "state": "needs-alex",
-      "text": "OK to condense CAB core?",
-      "project": "Redondo Pier",
+      "text": "Approve shared honesty rules?",
+      "project": null,
       "with": [],
       "needs": {
-        "id": "n202701020806-25e4",
+        "id": "n202701020810-516c",
         "kind": "question"
       },
-      "ts": "2027-01-02T08:06:56.059Z",
-      "since": "2027-01-02T08:06:56.059Z"
+      "ts": "2027-01-02T08:10:30.619Z",
+      "since": "2027-01-02T08:10:30.619Z"
     },
     "game-revision-logger": {
       "state": "done",
