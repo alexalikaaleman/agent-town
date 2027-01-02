@@ -19,3 +19,4 @@
 {"ts":"2027-01-02T08:05:11.600Z","bot":"masterbot","state":"working","text":"Activating 10 paused routines","project":"Redondo Pier"}
 {"ts":"2027-01-02T08:05:54.312Z","bot":"alika-treed-business-bot","state":"working","text":"Storage poll"}
 {"ts":"2027-01-02T08:05:57.014Z","bot":"robotemplate","state":"working","text":"Answering storage poll"}
+{"ts":"2027-01-02T08:06:01.051Z","bot":"busbot","needId":"n202701020806-4832","state":"needs-alex","text":"Go-ahead for storage poll?","project":"Bus Ninja 3D","needs":"question"}

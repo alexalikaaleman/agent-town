@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:05:08.416Z",
+  "updatedAt": "2027-01-02T08:06:01.051Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1771,6 +1771,16 @@
       "ts": "2027-01-02T06:22:32.804Z",
       "handled": true,
       "handledAt": "2027-01-02T08:05:05.496Z"
+    },
+    {
+      "id": "n202701020806-4832",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "Go-ahead for storage poll?",
+      "project": "Bus Ninja 3D",
+      "ts": "2027-01-02T08:06:01.051Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }
