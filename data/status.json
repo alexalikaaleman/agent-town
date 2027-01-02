@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:19:44.067Z",
+  "updatedAt": "2027-01-02T08:20:18.934Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,16 +16,16 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Installing CAB countermeasures",
+      "state": "done",
+      "text": "CAB rules done; next: Redondo prep",
       "project": null,
       "with": [],
       "needs": {
         "id": "n202701020810-516c",
         "kind": "question"
       },
-      "ts": "2027-01-02T08:19:44.067Z",
-      "since": "2027-01-02T08:19:44.067Z"
+      "ts": "2027-01-02T08:20:18.934Z",
+      "since": "2027-01-02T08:20:18.934Z"
     },
     "game-revision-logger": {
       "state": "done",
