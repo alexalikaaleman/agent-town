@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:45:50.635Z",
+  "updatedAt": "2027-01-02T09:46:22.496Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1869,8 +1869,8 @@
       "text": "Redondo era rule",
       "project": "Redondo floor pass",
       "ts": "2027-01-02T09:45:50.635Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T09:46:22.496Z"
     }
   ]
 }
