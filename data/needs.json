@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:10:29.309Z",
+  "updatedAt": "2027-01-02T09:11:49.514Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1849,8 +1849,8 @@
       "text": "BusBot needs go for reviews",
       "project": null,
       "ts": "2027-01-02T09:10:29.309Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T09:11:49.514Z"
     }
   ]
 }
