@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:22:14.832Z",
+  "updatedAt": "2027-01-02T11:22:39.791Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Applying usage cuts",
+      "state": "done",
+      "text": "Cuts done; next: plaza review",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T11:22:14.832Z",
-      "since": "2027-01-02T11:22:14.832Z"
+      "ts": "2027-01-02T11:22:39.791Z",
+      "since": "2027-01-02T11:22:39.791Z"
     },
     "game-revision-logger": {
       "state": "done",
