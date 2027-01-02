@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:54:35.668Z",
+  "updatedAt": "2027-01-02T08:54:53.276Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,13 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Post-reset Redondo work",
+      "state": "done",
+      "text": "Honesty drafts done; next: review drafts",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T08:54:04.726Z",
-      "since": "2027-01-02T08:54:04.726Z"
+      "ts": "2027-01-02T08:54:53.276Z",
+      "since": "2027-01-02T08:54:53.276Z"
     },
     "game-revision-logger": {
       "state": "done",
