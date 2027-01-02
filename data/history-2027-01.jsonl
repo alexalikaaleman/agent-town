@@ -13,3 +13,4 @@
 {"ts":"2027-01-02T05:52:16.277Z","bot":"masterbot","state":"working","text":"Redondo hidden-piece review","project":"Bus Ninja 3D"}
 {"ts":"2027-01-02T05:57:27.418Z","bot":"masterbot","state":"done","text":"Hidden review done; next: Chunk 3","project":"Bus Ninja 3D"}
 {"ts":"2027-01-02T06:22:17.096Z","bot":"masterbot","needId":"n202701020622-c299","state":"needs-alex","text":"Post-reset list review with Alex","project":"Bus Ninja 3D","needs":"question"}
+{"ts":"2027-01-02T06:22:32.804Z","bot":"masterbot","needId":"n202701020622-bed7","state":"needs-alex","text":"Routines paused; turn all 10 back on?","needs":"question"}
