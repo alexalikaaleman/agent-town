@@ -72,3 +72,4 @@
 {"ts":"2027-01-02T09:46:30.203Z","bot":"busbot","state":"working","text":"Sweeping Redondo perimeter floors","project":"Bus Ninja 3D","handled":"n202701020806-4832"}
 {"ts":"2027-01-02T10:24:26.108Z","bot":"concept-art-bot","state":"blocked","text":"pose 09 camera evidence written","project":"Bus Ninja 3D"}
 {"ts":"2027-01-02T10:25:00.118Z","bot":"concept-art-bot","state":"working","text":"Redondo bike path terrain fixes","project":"Bus Ninja 3D"}
+{"ts":"2027-01-02T10:46:30.190Z","bot":"busbot","state":"done","text":"Sweep done; next: batch reviews","project":"Bus Ninja 3D"}
