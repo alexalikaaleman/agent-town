@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:27:31.690Z",
+  "updatedAt": "2027-01-02T09:35:21.739Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -16,13 +16,16 @@
       "since": "2026-12-23T22:18:24.249Z"
     },
     "masterbot": {
-      "state": "working",
-      "text": "Ground multi-angle perimeter sweep",
-      "project": null,
+      "state": "needs-alex",
+      "text": "Overnight stall rules",
+      "project": "Redondo floor pass",
       "with": [],
-      "needs": null,
-      "ts": "2027-01-02T09:27:31.690Z",
-      "since": "2027-01-02T09:27:31.690Z"
+      "needs": {
+        "id": "n202701020935-e585",
+        "kind": "question"
+      },
+      "ts": "2027-01-02T09:35:21.739Z",
+      "since": "2027-01-02T09:35:21.739Z"
     },
     "game-revision-logger": {
       "state": "done",

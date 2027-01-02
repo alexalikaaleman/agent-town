@@ -62,3 +62,4 @@
 {"ts":"2027-01-02T09:17:37.043Z","bot":"concept-art-bot","state":"working","text":"Redondo perimeter floor map","project":"Bus Ninja 3D"}
 {"ts":"2027-01-02T09:21:19.025Z","bot":"masterbot","state":"done","text":"Perimeter sweep done; next: floor fixes"}
 {"ts":"2027-01-02T09:27:31.690Z","bot":"masterbot","state":"working","text":"Ground multi-angle perimeter sweep"}
+{"ts":"2027-01-02T09:35:21.739Z","bot":"masterbot","needId":"n202701020935-e585","state":"needs-alex","text":"Overnight stall rules","project":"Redondo floor pass","needs":"question"}
