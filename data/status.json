@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:11:49.514Z",
+  "updatedAt": "2027-01-02T09:12:02.781Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -349,16 +349,13 @@
       "since": "2026-11-29T10:32:33.485Z"
     },
     "busbot": {
-      "state": "needs-alex",
-      "text": "Go-ahead for business check?",
+      "state": "working",
+      "text": "Checking Redondo businesses",
       "project": "Bus Ninja 3D",
       "with": [],
-      "needs": {
-        "id": "n202701020910-3e6c",
-        "kind": "question"
-      },
-      "ts": "2027-01-02T09:10:11.236Z",
-      "since": "2027-01-02T09:10:11.236Z"
+      "needs": null,
+      "ts": "2027-01-02T09:12:02.781Z",
+      "since": "2027-01-02T09:12:02.781Z"
     }
   }
 }
