@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:06:16.393Z",
+  "updatedAt": "2027-01-02T08:06:19.362Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -55,13 +55,13 @@
       "since": "2027-01-02T02:13:34.618Z"
     },
     "robotemplate": {
-      "state": "working",
-      "text": "Answering storage poll",
+      "state": "done",
+      "text": "Poll done; idle, nothing queued",
       "project": null,
       "with": [],
       "needs": null,
-      "ts": "2027-01-02T08:05:57.014Z",
-      "since": "2027-01-02T08:05:57.014Z"
+      "ts": "2027-01-02T08:06:19.362Z",
+      "since": "2027-01-02T08:06:19.362Z"
     },
     "game-design-document-bot": {
       "state": "done",
