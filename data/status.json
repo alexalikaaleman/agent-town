@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:47:20.722Z",
+  "updatedAt": "2027-01-02T17:50:19.084Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -52,16 +52,16 @@
       "since": "2027-01-02T02:13:34.618Z"
     },
     "robotemplate": {
-      "state": "working",
-      "text": "Improving Redondo Bot design",
-      "project": null,
+      "state": "done",
+      "text": "Redondo Bot design done; next: Alex fea…",
+      "project": "Redondo Bot",
       "with": [],
       "needs": {
         "id": "n202701021745-6813",
         "kind": "question"
       },
-      "ts": "2027-01-02T17:47:20.722Z",
-      "since": "2027-01-02T17:47:20.722Z"
+      "ts": "2027-01-02T17:50:19.084Z",
+      "since": "2027-01-02T17:50:19.084Z"
     },
     "game-design-document-bot": {
       "state": "needs-alex",
