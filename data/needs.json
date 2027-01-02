@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T02:12:06.529Z",
+  "updatedAt": "2027-01-02T02:13:34.618Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1769,8 +1769,8 @@
       "text": "Which BN3D scenes need variations?",
       "project": "Bus Ninja 3D",
       "ts": "2027-01-02T02:12:06.529Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T02:13:34.618Z"
     }
   ]
 }
