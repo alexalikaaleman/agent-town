@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:06:22.792Z",
+  "updatedAt": "2027-01-02T08:06:27.175Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -76,13 +76,13 @@
       "since": "2027-01-02T08:06:22.792Z"
     },
     "concept-art-bot": {
-      "state": "done",
-      "text": "Chunk 3 fixes done; next: Live Review",
+      "state": "blocked",
+      "text": "Core full; rules saved to memory",
       "project": "Bus Ninja 3D",
       "with": [],
       "needs": null,
-      "ts": "2026-12-30T00:00:39.478Z",
-      "since": "2026-12-30T00:00:39.478Z"
+      "ts": "2027-01-02T08:06:27.175Z",
+      "since": "2027-01-02T08:06:27.175Z"
     },
     "garage-sale-bot": {
       "state": "done",
