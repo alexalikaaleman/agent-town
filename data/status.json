@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:06:04.929Z",
+  "updatedAt": "2027-01-02T08:06:07.498Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -142,16 +142,16 @@
       "since": "2026-11-29T10:33:11.342Z"
     },
     "alika-treed-business-bot": {
-      "state": "working",
-      "text": "Storage poll",
+      "state": "done",
+      "text": "Storage poll done; idle, nothing queued",
       "project": null,
       "with": [],
       "needs": {
         "id": "n202611031031-b755",
         "kind": "question"
       },
-      "ts": "2027-01-02T08:05:54.312Z",
-      "since": "2027-01-02T08:05:54.312Z"
+      "ts": "2027-01-02T08:06:07.498Z",
+      "since": "2027-01-02T08:06:07.498Z"
     },
     "bot-scout": {
       "state": "needs-alex",
