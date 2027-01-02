@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:41:43.119Z",
+  "updatedAt": "2027-01-02T08:44:08.443Z",
   "usage": {
     "weeklyPct": 28.4,
     "ts": "2026-12-05T22:11:36.433Z"
@@ -20,10 +20,7 @@
       "text": "Backing up old Bus Ninja builds",
       "project": null,
       "with": [],
-      "needs": {
-        "id": "n202701020827-7bd1",
-        "kind": "question"
-      },
+      "needs": null,
       "ts": "2027-01-02T08:41:43.119Z",
       "since": "2027-01-02T08:41:43.119Z"
     },

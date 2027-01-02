@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:27:39.526Z",
+  "updatedAt": "2027-01-02T08:44:08.443Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1829,8 +1829,8 @@
       "text": "Approve storage cleanup list?",
       "project": null,
       "ts": "2027-01-02T08:27:39.526Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T08:44:08.443Z"
     }
   ]
 }
