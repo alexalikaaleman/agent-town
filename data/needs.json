@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:20:11.330Z",
+  "updatedAt": "2027-01-02T11:22:12.015Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1879,8 +1879,8 @@
       "text": "Pick Redondo usage cuts",
       "project": "Bus Ninja 3D",
       "ts": "2027-01-02T11:20:11.330Z",
-      "handled": false,
-      "handledAt": null
+      "handled": true,
+      "handledAt": "2027-01-02T11:22:12.015Z"
     }
   ]
 }
