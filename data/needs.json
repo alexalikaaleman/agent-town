@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:00:35.912Z",
+  "updatedAt": "2027-01-02T09:10:11.236Z",
   "items": [
     {
       "id": "n202611031031-b755",
@@ -1831,6 +1831,16 @@
       "ts": "2027-01-02T08:27:39.526Z",
       "handled": true,
       "handledAt": "2027-01-02T08:44:08.443Z"
+    },
+    {
+      "id": "n202701020910-3e6c",
+      "bot": "busbot",
+      "kind": "question",
+      "text": "Go-ahead for business check?",
+      "project": "Bus Ninja 3D",
+      "ts": "2027-01-02T09:10:11.236Z",
+      "handled": false,
+      "handledAt": null
     }
   ]
 }

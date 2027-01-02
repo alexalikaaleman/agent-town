@@ -51,3 +51,4 @@
 {"ts":"2027-01-02T09:00:35.912Z","bot":"masterbot","handled":"n202701020806-d622"}
 {"ts":"2027-01-02T09:00:38.765Z","bot":"masterbot","state":"working","text":"CAB working on plaza height","project":"Redondo"}
 {"ts":"2027-01-02T09:09:13.587Z","bot":"masterbot","state":"working","text":"Redondo scope: 35 businesses","project":"Redondo"}
+{"ts":"2027-01-02T09:10:11.236Z","bot":"busbot","needId":"n202701020910-3e6c","state":"needs-alex","text":"Go-ahead for business check?","project":"Bus Ninja 3D","needs":"question"}
